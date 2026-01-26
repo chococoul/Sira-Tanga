@@ -1,0 +1,145 @@
+import React from "react";
+import { useForm, Controller } from "react-hook-form";
+import Select from "react-select";
+
+interface FormModalProps {
+    id: string;
+    fields: Field[];
+    isOpen: boolean;
+    onClose: () => void;
+    onSubmit: (data: any) => void;
+}
+
+const FormModal: React.FC<FormModalProps> = ({ fields, isOpen, id, onClose, onSubmit }) => {
+
+    const { control, handleSubmit, reset } = useForm();
+
+    const handleFormSubmit = (data: any) => {
+        onSubmit(data);
+        reset();
+        onClose();
+    };
+
+    return (
+        <div
+            className={`modal fade ${isOpen ? 'show d-block' : ''}`}
+            id={id} tabIndex={-1}
+            role="dialog"
+            aria-labelledby={`${id}Title`}
+            // aria-modal="true"
+            aria-hidden="true"
+            data-bs-backdrop="static"
+            data-bs-keyboard="false"
+        >
+            <div className="modal-dialog modal-dialog-centered" role="document">
+                <div className="modal-content border-0">
+                    <div className="modal-header text-bg-primary">
+                        <h6 className="modal-title text-white">Formulaire</h6>
+                        <button type="button" className="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close" onClick={onClose}></button>
+                    </div>
+                    <div className="modal-body">
+                        <form onSubmit={handleSubmit(handleFormSubmit)} id={`${id}Title`}>
+                            <div className="row">
+                                {fields.map((field) => (
+                                    <div key={field.name} className="col-md-12 mb-3">
+                                        <label className="form-label">{field.label}</label>
+                                        <Controller
+                                            name={field.name}
+                                            control={control}
+                                            defaultValue=""
+                                            rules={{ required: field.required }}
+                                            render={({ field }) => {
+                                                const fieldType = fields.find(f => f.name === field.name)?.type;
+                                                const fieldTyOptions = fields.find(f => f.name === field.name)?.options;
+                                                const isMulti = fields.find(f => f.name === field.name)?.isMulti;
+                                                return (
+                                                    fieldType === "select" ? (
+                                                        <Select
+                                                            {...field}
+                                                            isMulti={isMulti}
+                                                            options={fieldTyOptions}
+                                                        />
+                                                    ) : fieldType === "textarea" ? (
+                                                        <textarea {...field} className="form-control" rows={3}></textarea>
+                                                    ) : (
+                                                        <input {...field} type={fieldType} className="form-control" />
+                                                    )
+                                                )
+                                            }}
+                                        />
+                                    </div>
+                                ))}
+                            </div>
+                        </form>
+                    </div>
+                    <div className="modal-footer">
+                        <button className="btn bg-danger-subtle text-danger" data-bs-dismiss="modal" onClick={onClose}>Annuler</button>
+                        <button type="submit" className="btn btn-primary" onClick={handleSubmit(handleFormSubmit)}>Soumettre</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    );
+};
+
+export default FormModal;
+
+
+
+******************************       Exemple d'utilisation ************************************
+
+const fields: Field[] = [
+    { name: "firstName", label: "Prénom", type: "text", required: true },
+    { name: "lastName", label: "Nom", type: "text", required: true },
+    { name: "email", label: "Email", type: "text", required: true },
+    { name: "phoneNumber1", label: "Télépnone N°1", type: "text", required: true },
+    { name: "phoneNumber2", label: "Télépnone N°2", type: "text", required: true },
+    { name: "address", label: "Adresse", type: "text", required: true },
+    { name: "password", label: "Mot de pass", type: "text", required: true },
+    { name: "confirmePassword", label: "Confirmé le mot de passe", type: "text", required: true },
+    {
+      name: "roles",
+      label: "Rôles",
+      type: "select",
+      isMulti: true,
+      required: true,
+      options: roles?.map((role) => ({ label: role.name, value: role.id }))
+    }
+  ];
+
+  const generateFormFields = (model: Record<string, any>, roles?: { id: string; name: string }[]): Field[] => {
+    const fieldMappings: Record<string, Partial<Field>> = {
+      email: { type: "email", label: "Email", required: true },
+      password: { type: "text", label: "Mot de passe", required: true },
+      firstName: { type: "text", label: "Prénom", required: true },
+      lastName: { type: "text", label: "Nom", required: true },
+      phoneNumber1: { type: "text", label: "Téléphone N°1", required: true },
+      phoneNumber2: { type: "text", label: "Téléphone N°2" },
+      address: { type: "text", label: "Adresse" },
+      confirmePassword: { type: "text", label: "Confirmé le mot de passe", required: true },
+      roles: {
+        type: "select",
+        label: "Rôles",
+        isMulti: true,
+        required: true,
+        options: roles?.map((role) => ({ label: role.name, value: role.id })) || [],
+      }
+    };
+
+    return Object.keys(model).map((key) => ({
+      name: key,
+      ...fieldMappings[key],
+      type: fieldMappings[key]?.type || "text",
+      label: fieldMappings[key]?.label || key,
+    }));
+  };
+
+
+  <FormModal
+        fields={fields}
+        isOpen={isModalOpen}
+        id="modal"
+        onClose={() => setModalOpen(false)}
+        onSubmit={(data) => console.log(data)}
+      />;
+

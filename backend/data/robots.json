@@ -1,0 +1,189 @@
+[
+  {
+    "id": "009d6574-fc94-4be2-8ce0-0521cb66dc5d",
+    "created_at": "2026-01-25T20:20:42.649610",
+    "updated_at": "2026-01-25T20:20:42.649722",
+    "is_active": true,
+    "name": "Sira-Tanga Alpha",
+    "model": "Sira-Tanga V1",
+    "battery_level": 85.5,
+    "status": "idle",
+    "latitude": 12.65,
+    "longitude": -8.0,
+    "systems": {
+      "cleaning": "operational",
+      "navigation": "operational",
+      "communication": "operational",
+      "sensors": "operational"
+    },
+    "total_distance": 0.0,
+    "total_missions": 0,
+    "uptime_hours": 0.0,
+    "last_maintenance": null,
+    "last_mission_at": null,
+    "tags": [
+      "cleaning",
+      "surveillance"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "5822b29a-c486-4a0a-807e-2777ee1a3eed",
+    "created_at": "2026-01-25T20:20:42.652574",
+    "updated_at": "2026-01-25T20:20:42.652585",
+    "is_active": true,
+    "name": "Sira-Tanga Beta",
+    "model": "Sira-Tanga V1",
+    "battery_level": 42.0,
+    "status": "on_mission",
+    "latitude": 12.66,
+    "longitude": -8.01,
+    "systems": {
+      "cleaning": "operational",
+      "navigation": "degraded",
+      "communication": "operational",
+      "sensors": "operational"
+    },
+    "total_distance": 0.0,
+    "total_missions": 0,
+    "uptime_hours": 0.0,
+    "last_maintenance": null,
+    "last_mission_at": null,
+    "tags": [
+      "cleaning",
+      "watering"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "b0075532-7bba-4c3b-8815-ac9d1977229c",
+    "created_at": "2026-01-25T20:20:42.678081",
+    "updated_at": "2026-01-25T20:20:42.678100",
+    "is_active": true,
+    "name": "Sira-Tanga Gamma",
+    "model": "Sira-Tanga V1",
+    "battery_level": 100.0,
+    "status": "charging",
+    "latitude": 12.64,
+    "longitude": -7.99,
+    "systems": {
+      "cleaning": "maintenance",
+      "navigation": "operational",
+      "communication": "offline",
+      "sensors": "operational"
+    },
+    "total_distance": 0.0,
+    "total_missions": 0,
+    "uptime_hours": 0.0,
+    "last_maintenance": null,
+    "last_mission_at": null,
+    "tags": [
+      "surveillance",
+      "emergency"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "cea48f5a-d9e5-4947-9767-8b860d6ef2a2",
+    "created_at": "2026-01-25T20:51:52.397745",
+    "updated_at": "2026-01-25T20:51:52.398288",
+    "is_active": true,
+    "name": "Robot Test",
+    "model": "Sira-Tanga V1",
+    "battery_level": 85.5,
+    "status": "idle",
+    "latitude": 12.68672,
+    "longitude": -7.86378,
+    "systems": {
+      "cleaning": "operational",
+      "communication": "operational",
+      "navigation": "operational",
+      "sensors": "operational"
+    },
+    "total_distance": 0.0,
+    "total_missions": 0,
+    "uptime_hours": 0.0,
+    "last_maintenance": null,
+    "last_mission_at": null,
+    "tags": [
+      "test",
+      "demo"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "d4e69b19-c4f1-4862-9d2d-09efcab46ce5",
+    "created_at": "2026-01-25T22:05:45.673435",
+    "updated_at": "2026-01-25T22:05:45.682674",
+    "is_active": true,
+    "name": "Robot SV2",
+    "model": "siraTanga v1",
+    "battery_level": 99.0,
+    "status": "idle",
+    "latitude": 12.0,
+    "longitude": -7.86378,
+    "systems": {
+      "cleaning": "operational",
+      "navigation": "operational",
+      "communication": "operational",
+      "sensors": "operational"
+    },
+    "total_distance": 0.0,
+    "total_missions": 0,
+    "uptime_hours": 0.0,
+    "last_maintenance": null,
+    "last_mission_at": null,
+    "tags": [],
+    "metadata": {}
+  },
+  {
+    "id": "e4468107-42d3-4728-b722-de37b4d36dae",
+    "created_at": "2026-01-25T22:14:35.210651",
+    "updated_at": "2026-01-25T22:14:35.210750",
+    "is_active": true,
+    "name": "Robot Sira lakana",
+    "model": "sira-tanga v1",
+    "battery_level": 99.0,
+    "status": "idle",
+    "latitude": 12.7003867,
+    "longitude": -7.8589917,
+    "systems": {
+      "cleaning": "operational",
+      "navigation": "operational",
+      "communication": "operational",
+      "sensors": "operational"
+    },
+    "total_distance": 0.0,
+    "total_missions": 0,
+    "uptime_hours": 0.0,
+    "last_maintenance": null,
+    "last_mission_at": null,
+    "tags": [],
+    "metadata": {}
+  },
+  {
+    "id": "a99ad691-4e67-4b9c-a7fa-1ca68d4c02d6",
+    "created_at": "2026-01-25T22:17:08.801976",
+    "updated_at": "2026-01-25T22:17:08.802006",
+    "is_active": true,
+    "name": "Test Robot",
+    "model": "Sira-Tanga V1",
+    "battery_level": 100.0,
+    "status": "idle",
+    "latitude": 12.65,
+    "longitude": -8.0,
+    "systems": {
+      "cleaning": "operational",
+      "navigation": "operational",
+      "communication": "operational",
+      "sensors": "operational"
+    },
+    "total_distance": 0.0,
+    "total_missions": 0,
+    "uptime_hours": 0.0,
+    "last_maintenance": null,
+    "last_mission_at": null,
+    "tags": [],
+    "metadata": {}
+  }
+]

@@ -1,0 +1,118 @@
+/* // Side bar styles */
+
+/* Sidebar Styles */
+.sidebar-container {
+    height: calc(100vh - 2rem);
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Custom scrollbar for sidebar */
+.sidebar-container nav::-webkit-scrollbar {
+    width: 6px;
+}
+
+.sidebar-container nav::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+}
+
+.sidebar-container nav::-webkit-scrollbar-thumb {
+    background: rgba(59, 130, 246, 0.5);
+    border-radius: 10px;
+}
+
+.sidebar-container nav::-webkit-scrollbar-thumb:hover {
+    background: rgba(59, 130, 246, 0.7);
+}
+
+/* Active link glow effect */
+.bg-blue-600.bg-opacity-30 {
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.3);
+}
+
+/* Hover effects */
+.hover\:bg-gray-700:hover {
+    transform: translateX(4px);
+    transition: transform 0.2s ease;
+}
+
+/* Badge animation */
+@keyframes pulse-badge {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.7;
+    }
+}
+
+.bg-red-500 {
+    animation: pulse-badge 2s infinite;
+}
+
+/* System status indicator animation */
+@keyframes pulse-status {
+
+    0%,
+    100% {
+        opacity: 1;
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+    }
+
+    70% {
+        opacity: 0.8;
+        box-shadow: 0 0 0 10px rgba(34, 197, 94, 0);
+    }
+}
+
+.animate-pulse {
+    animation: pulse-status 2s infinite;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .sidebar-container {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 40;
+        height: 100vh;
+        margin: 0;
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+    }
+
+    .sidebar-container:not(.hidden) {
+        transform: translateX(0);
+    }
+
+    /* Overlay for mobile */
+    .sidebar-container:not(.hidden)::before {
+        content: '';
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 100vw;
+        height: 100vh;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: -1;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .sidebar-container {
+        background: linear-gradient(180deg, #1f2937 0%, #111827 100%);
+    }
+}
+
+/* Print styles */
+@media print {
+    .sidebar-container {
+        display: none;
+    }
+}

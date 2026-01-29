@@ -126,7 +126,7 @@ export async function updateRobot(
     data: IRobotUpdate
 ): Promise<IApiResponse<IRobot>> {
     try {
-        const res = await api.put<IRobot>(`/robots/${robotId}`, data);
+        const res = await api.patch<IRobot>(`/robots/${robotId}`, data);
         return {
             success: true,
             data: res.data, // Direct IRobot object

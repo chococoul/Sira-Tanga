@@ -1201,6 +1201,9 @@ export const fetchRobotAsync = createAsyncThunk(
 export const createRobotAsync = createAsyncThunk(
     "robot/create",
     async (robotData: IRobotCreate) => {
+        console.log('📡 API CALL - Sending data:', robotData);
+        console.log('📡 API CALL - Systems:', robotData.systems);
+        console.log('📡 API CALL - Tags:', robotData.tags);
         const response = await robotApi.createRobot(robotData);
         return handleApiResponse(response);
     }

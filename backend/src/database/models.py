@@ -1,135 +1,100 @@
+
 # backend/src/database/models.py
-from pydantic import BaseModel, Field, validator
+from pydantic import BaseModel, Field, field_validator
 from typing import Optional, List, Dict, Any
 from datetime import datetime
 import uuid
-import re
+
+
+# ========= PATTERNS REUTILISABLES =========
+STATUS_PATTERN = r"^(idle|on_mission|charging|maintenance|error)$"
+
+MISSION_TYPE_PATTERN = r"^(cleaning|surveillance|watering|emergency|nettoyage|arrosage|urgence)$"
+
+PRIORITY_PATTERN = r"^(low|medium|high|urgent|basse|normale|urgente|critique)$"
+
+MISSION_STATUS_PATTERN = r"^(pending|in_progress|completed|cancelled|failed)$"
+
+ALERT_TYPE_PATTERN = r"^(flood|waste|security|infrastructure|dechets|inondation|securite|robot|system)$"
+
+ALERT_SEVERITY_PATTERN = r"^(low|medium|high|critical|info|warning|error)$"
+
+ALERT_STATUS_PATTERN = r"^(active|acknowledged|resolved|closed)$"
+
+DEFAULT_SYSTEMS = {
+    "cleaning": "operational",
+    "navigation": "operational",
+    "communication": "operational",
+    "sensors": "operational"
+}
+DEFAULT_CAPABILITIES = ["cleaning", "surveillance", "watering"]
 
 class BaseDBModel(BaseModel):
-    """Modèle de base avec champs communs."""
-    
     id: str = Field(default_factory=lambda: str(uuid.uuid4()))
     created_at: datetime = Field(default_factory=datetime.utcnow)
     updated_at: datetime = Field(default_factory=datetime.utcnow)
     is_active: bool = True
-    
+
     class Config:
-        json_encoders = {
-            datetime: lambda dt: dt.isoformat()
-        }
         from_attributes = True
-    
-    @validator('updated_at', pre=True, always=True)
-    def update_timestamp(cls, v, values):
-        """Met à jour automatiquement le timestamp."""
+
+    @field_validator('updated_at', mode='before')
+    @classmethod
+    def _touch_updated_at(cls, v):
         return datetime.utcnow()
 
-
-# ============ PATTERNS RÉUTILISABLES ============
-
-STATUS_PATTERN = r"^(idle|on_mission|charging|maintenance|error)$"
-MISSION_TYPE_PATTERN = r"^(cleaning|surveillance|watering|emergency|nettoyage|arrosage|urgence)$"
-PRIORITY_PATTERN = r"^(low|medium|high|urgent|basse|normale|urgente|critique)$"
-MISSION_STATUS_PATTERN = r"^(pending|in_progress|completed|cancelled|failed)$"
-ALERT_TYPE_PATTERN = r"^(flood|waste|security|infrastructure|dechets|inondation|securite|robot|system)$"
-ALERT_SEVERITY_PATTERN = r"^(low|medium|high|critical|info|warning|error)$"
-ALERT_STATUS_PATTERN = r"^(active|acknowledged|resolved|closed)$"
-
-# ============ ROBOTS ============
-
-# class RobotDB(BaseDBModel):
-#     """Modèle de robot pour la base de données."""
-    
-#     name: str
-#     model: str = "Sira-Tanga V1"
-#     battery_level: float = Field(100.0, ge=0, le=100)
-#     status: str = Field("idle", pattern=STATUS_PATTERN)
-#     latitude: float = Field(12.65, ge=-90, le=90)
-#     longitude: float = Field(-8.0, ge=-180, le=180)
-    
-#     # Informations système
-#     systems: Dict[str, str] = Field(default_factory=lambda: {
-#         "cleaning": "operational",
-#         "navigation": "operational",
-#         "communication": "operational",
-#         "sensors": "operational"
-#     })
-    
-#     # Métriques
-#     total_distance: float = 0.0
-#     total_missions: int = 0
-#     uptime_hours: float = 0.0
-#     last_maintenance: Optional[datetime] = None
-#     last_mission_at: Optional[datetime] = None
-    
-#     # Métadonnées
-#     tags: List[str] = Field(default_factory=list)
-#     metadata: Dict[str, Any] = Field(default_factory=dict)
-# backend/src/database/models.py - AJOUTER DES CHAMPS OPTIONNELS
-
 class RobotDB(BaseDBModel):
-    """Modèle de robot pour la base de données."""
-    
     name: str
     model: str = "Sira-Tanga V1"
     battery_level: float = Field(100.0, ge=0, le=100)
-    status: str = Field("idle", pattern=STATUS_PATTERN)
+    status: str = "idle"
     latitude: float = Field(12.65, ge=-90, le=90)
     longitude: float = Field(-8.0, ge=-180, le=180)
-    
-    # Informations système
-    systems: Dict[str, str] = Field(default_factory=lambda: {
-        "cleaning": "operational",
-        "navigation": "operational",
-        "communication": "operational",
-        "sensors": "operational"
-    })
-    
-    # Métriques
+
+    systems: Dict[str, str] = Field(default_factory=lambda: DEFAULT_SYSTEMS.copy())
     total_distance: float = 0.0
     total_missions: int = 0
     uptime_hours: float = 0.0
     last_maintenance: Optional[datetime] = None
     last_mission_at: Optional[datetime] = None
-    
-    # Ajouter des champs pour la compatibilité avec le schéma API
-    capabilities: Optional[List[str]] = Field(default_factory=lambda: ["cleaning", "surveillance", "watering"])
-    
-    # Métadonnées
+
+    capabilities: List[str] = Field(default_factory=lambda: DEFAULT_CAPABILITIES.copy())
     tags: List[str] = Field(default_factory=list)
     metadata: Dict[str, Any] = Field(default_factory=dict)
 
-# class RobotCreateDB(BaseModel):
-#     """Modèle pour créer un robot."""
-    
-#     name: str
-#     model: Optional[str] = "Sira-Tanga V1"
-#     battery_level: Optional[float] = 100.0
-#     status: Optional[str] = "idle"
-#     latitude: Optional[float] = 12.65
-#     longitude: Optional[float] = -8.0
-#     systems: Optional[Dict[str, str]] = None
-#     tags: Optional[List[str]] = None
+    @field_validator("systems", mode="before")
+    @classmethod
+    def _db_coerce_systems(cls, v):
+        return v or DEFAULT_SYSTEMS.copy()
 
-# Just update RobotCreateDB for now
+    @field_validator("tags", "capabilities", mode="before")
+    @classmethod
+    def _db_coerce_lists(cls, v):
+        return v or []
+
 class RobotCreateDB(BaseModel):
     name: str
-    model: Optional[str] = "Sira-Tanga V1"
-    battery_level: Optional[float] = 100.0
-    status: Optional[str] = "idle"
-    latitude: Optional[float] = 12.65
-    longitude: Optional[float] = -8.0
-    systems: Optional[Dict[str, str]] = Field(default_factory=lambda: {
-        "cleaning": "operational",
-        "navigation": "operational",
-        "communication": "operational",
-        "sensors": "operational"
-    })
-    tags: Optional[List[str]] = Field(default_factory=list)
-    capabilities: Optional[List[str]] = Field(default_factory=lambda: ["cleaning", "surveillance", "watering"])
+    model: str = "Sira-Tanga V1"
+    battery_level: float = 100.0
+    status: str = "idle"
+    latitude: float = 12.65
+    longitude: float = -8.0
+
+    systems: Dict[str, str] = Field(default_factory=lambda: DEFAULT_SYSTEMS.copy())
+    tags: List[str] = Field(default_factory=list)
+    capabilities: List[str] = Field(default_factory=lambda: DEFAULT_CAPABILITIES.copy())
+
+    @field_validator("systems", mode="before")
+    @classmethod
+    def _coerce_systems(cls, v):
+        return v or DEFAULT_SYSTEMS.copy()
+
+    @field_validator("tags", "capabilities", mode="before")
+    @classmethod
+    def _coerce_lists(cls, v):
+        return v or []
+
 class RobotUpdateDB(BaseModel):
-    """Modèle pour mettre à jour un robot."""
-    
     name: Optional[str] = None
     model: Optional[str] = None
     battery_level: Optional[float] = None
@@ -143,6 +108,7 @@ class RobotUpdateDB(BaseModel):
     last_maintenance: Optional[datetime] = None
     last_mission_at: Optional[datetime] = None
     tags: Optional[List[str]] = None
+    capabilities: Optional[List[str]] = None
     metadata: Optional[Dict[str, Any]] = None
     is_active: Optional[bool] = None
 

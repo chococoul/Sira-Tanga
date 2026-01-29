@@ -324,6 +324,7 @@ interface IRobotCreate {
 }
 
 interface IRobotUpdate {
+    id?: string;
     name?: string;
     battery_level?: number;
     status?: IRobot['status'];
@@ -331,6 +332,17 @@ interface IRobotUpdate {
     longitude?: number;
     model?: string;
     last_maintenance?: string;
+    capabilities?: string[];
+    tags?: string[];
+    systems?: {
+        cleaning?: string;
+        navigation?: string;
+        communication?: string;
+        sensors?: string;
+        [key: string]: string; // For other systems
+    };
+    created_at?: string;
+    updated_at?: string;
 }
 
 interface IRobotCommand {

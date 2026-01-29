@@ -48224,3 +48224,21 @@ body .connect-sorting-content {
 .chevron-rotated {
     transform: rotate(90deg);
 }
+
+/* customs css */
+/* Make sure dropdowns can overflow the table area */
+.rdt_Table,
+.rdt_TableBody,
+.rdt_TableRow,
+.rdt_TableCell,
+.card.card-body,
+.data-table-actions,
+.data-table-actions .dropdown {
+    overflow: visible !important;
+}
+
+/* Ensure the menu appears above cards/modals/etc. */
+.data-table-actions .dropdown-menu {
+    z-index: 1060;
+    /* Above Bootstrap modal (1050) and cards */
+}

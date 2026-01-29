@@ -1,33 +1,5 @@
 [
   {
-    "id": "009d6574-fc94-4be2-8ce0-0521cb66dc5d",
-    "created_at": "2026-01-25T20:20:42.649610",
-    "updated_at": "2026-01-25T20:20:42.649722",
-    "is_active": true,
-    "name": "Sira-Tanga Alpha",
-    "model": "Sira-Tanga V1",
-    "battery_level": 85.5,
-    "status": "idle",
-    "latitude": 12.65,
-    "longitude": -8.0,
-    "systems": {
-      "cleaning": "operational",
-      "navigation": "operational",
-      "communication": "operational",
-      "sensors": "operational"
-    },
-    "total_distance": 0.0,
-    "total_missions": 0,
-    "uptime_hours": 0.0,
-    "last_maintenance": null,
-    "last_mission_at": null,
-    "tags": [
-      "cleaning",
-      "surveillance"
-    ],
-    "metadata": {}
-  },
-  {
     "id": "5822b29a-c486-4a0a-807e-2777ee1a3eed",
     "created_at": "2026-01-25T20:20:42.652574",
     "updated_at": "2026-01-25T20:20:42.652585",
@@ -86,7 +58,7 @@
   {
     "id": "cea48f5a-d9e5-4947-9767-8b860d6ef2a2",
     "created_at": "2026-01-25T20:51:52.397745",
-    "updated_at": "2026-01-25T20:51:52.398288",
+    "updated_at": "2026-01-26T21:24:31.093671",
     "is_active": true,
     "name": "Robot Test",
     "model": "Sira-Tanga V1",
@@ -103,18 +75,23 @@
     "total_distance": 0.0,
     "total_missions": 0,
     "uptime_hours": 0.0,
-    "last_maintenance": null,
+    "last_maintenance": "2026-01-26T00:00:00",
     "last_mission_at": null,
     "tags": [
       "test",
       "demo"
     ],
-    "metadata": {}
+    "metadata": {},
+    "capabilities": [
+      "cleaning",
+      "surveillance",
+      "watering"
+    ]
   },
   {
     "id": "d4e69b19-c4f1-4862-9d2d-09efcab46ce5",
     "created_at": "2026-01-25T22:05:45.673435",
-    "updated_at": "2026-01-25T22:05:45.682674",
+    "updated_at": "2026-01-26T21:37:22.424811",
     "is_active": true,
     "name": "Robot SV2",
     "model": "siraTanga v1",
@@ -131,10 +108,17 @@
     "total_distance": 0.0,
     "total_missions": 0,
     "uptime_hours": 0.0,
-    "last_maintenance": null,
+    "last_maintenance": "2026-01-26T00:00:00",
     "last_mission_at": null,
-    "tags": [],
-    "metadata": {}
+    "tags": [
+      "urban"
+    ],
+    "metadata": {},
+    "capabilities": [
+      "cleaning",
+      "surveillance",
+      "watering"
+    ]
   },
   {
     "id": "e4468107-42d3-4728-b722-de37b4d36dae",
@@ -164,7 +148,7 @@
   {
     "id": "a99ad691-4e67-4b9c-a7fa-1ca68d4c02d6",
     "created_at": "2026-01-25T22:17:08.801976",
-    "updated_at": "2026-01-25T22:17:08.802006",
+    "updated_at": "2026-01-26T21:56:07.622199",
     "is_active": true,
     "name": "Test Robot",
     "model": "Sira-Tanga V1",
@@ -184,6 +168,67 @@
     "last_maintenance": null,
     "last_mission_at": null,
     "tags": [],
+    "metadata": {}
+  },
+  {
+    "id": "6c253ce6-93e3-4a72-833f-f01636cbe74a",
+    "created_at": "2026-01-26T18:34:24.571207",
+    "updated_at": "2026-01-26T21:47:16.095086",
+    "is_active": true,
+    "name": "Test robot",
+    "model": "sira tanga",
+    "battery_level": 79.0,
+    "status": "idle",
+    "latitude": 12.69,
+    "longitude": -7.8,
+    "systems": {
+      "cleaning": "operational",
+      "navigation": "operational",
+      "communication": "operational",
+      "sensors": "operational"
+    },
+    "total_distance": 0.0,
+    "total_missions": 0,
+    "uptime_hours": 0.0,
+    "last_maintenance": "2026-01-26T00:00:00",
+    "last_mission_at": null,
+    "capabilities": [
+      "surveillance"
+    ],
+    "tags": [
+      "urban"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "650a643a-0777-404c-a2e5-40dd751b43a8",
+    "created_at": "2026-01-26T19:39:11.211022",
+    "updated_at": "2026-01-26T21:24:46.613357",
+    "is_active": true,
+    "name": "test",
+    "model": "sira1",
+    "battery_level": 98.0,
+    "status": "on_mission",
+    "latitude": 12.39,
+    "longitude": -0.8,
+    "systems": {
+      "cleaning": "operational",
+      "navigation": "operational",
+      "communication": "operational",
+      "sensors": "operational"
+    },
+    "total_distance": 0.0,
+    "total_missions": 0,
+    "uptime_hours": 0.0,
+    "last_maintenance": "2026-01-26T00:00:00",
+    "last_mission_at": null,
+    "capabilities": [
+      "surveillance",
+      "cleaning"
+    ],
+    "tags": [
+      "urban"
+    ],
     "metadata": {}
   }
 ]

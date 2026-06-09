@@ -4,7 +4,7 @@ import Select from "react-select";
 import Alerts from "../../helpers/Alerts";
 import Spinners from "../../helpers/Spinners";
 import Toastr from "./Toastr";
-import { IField, IResponse } from "../../type";
+// import { IField, IResponse } from "../../type";
 
 interface FormProps {
     title?: string;

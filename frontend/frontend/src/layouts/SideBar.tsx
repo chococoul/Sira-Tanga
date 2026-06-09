@@ -455,9 +455,15 @@
 
 import React, { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
+import { selectAuthUserPermissions } from '../features/User/userSlice';
+import { useAppSelector } from '../app/hooks';
 
 const Sidebar: React.FC = () => {
     const location = useLocation();
+    const authUserPermissions = useAppSelector(selectAuthUserPermissions);
+
+    const hasPerm = (permName: string) =>
+        authUserPermissions.includes(permName);
 
     useEffect(() => {
         activeSingleNav(getActiveNavIdFromUrl(location.pathname));
@@ -469,8 +475,11 @@ const Sidebar: React.FC = () => {
             dashboard: "dashboard",
             robots: "robots",
             missions: "missions",
+            "map": "map",
             navigation: "navigation",
             alerts: "alerts",
+            users: "users",
+            permissions: "permissions",
             simulation: "simulation",
             analytics: "analytics",
             energy: "energy",
@@ -492,7 +501,8 @@ const Sidebar: React.FC = () => {
         if (["robots", "maintenance"].includes(nav)) return "robots-group";
         if (["missions", "reports"].includes(nav)) return "missions-group";
         if (["alerts", "analytics"].includes(nav)) return "monitoring-group";
-        if (["navigation", "simulation"].includes(nav)) return "navigation-group";
+        if (["navigation", "/map"].includes(nav)) return "navigation-group";
+        if (["users", "permissions"].includes(nav)) return "user-group";
         return "";
     };
 
@@ -563,12 +573,18 @@ const Sidebar: React.FC = () => {
         </li>
     );
 
+
+    // const hasPerm = (permName: string) =>
+    //     authUserPermissions?.some(
+    //         (p: any) => p.name === permName
+    //     );
+
     return (
         <aside className="left-sidebar with-vertical">
             <div>
                 <div className="brand-logo d-flex align-items-center justify-content-between my-7">
                     <a href="/" className="text-nowrap logo-img">
-                        <img src="/assets/images/logos/Logo1.png" className="dark-logo" alt="Logo-Dark" />
+                        <img src="/assets/images/logos/Logo.png" className="dark-logo" alt="Logo-Dark" />
                     </a>
                     <a
                         href="#"
@@ -585,6 +601,7 @@ const Sidebar: React.FC = () => {
                 <nav className="sidebar-nav scroll-sidebar" data-simplebar>
                     <ul id="sidebarnav">
                         {/* Dashboard */}
+                        {/* {(hasPerm("AllowedToDashboard")) && ( */}
                         <li className="sidebar-item">
                             <a
                                 id="dashboard"
@@ -601,8 +618,29 @@ const Sidebar: React.FC = () => {
                                 <span className="hide-menu">Tableau de Bord</span>
                             </a>
                         </li>
-
+                        {/* )} */}
+                        {/* {(hasPerm("AllowedToMap")) && ( */}
+                        <li className="sidebar-item menu-collapse" id="navigation-group">
+                            <a
+                                href="#"
+                                className="sidebar-link has-arrow"
+                                onClick={(e) => { e.preventDefault(); toggleCollapse("navigation-group"); }}
+                            >
+                                <span><i className="ti ti-map-2"></i></span>
+                                <span className="hide-menu">Navigation</span>
+                            </a>
+                            <ul className="collapse first-level" id="navigation-group-children">
+                                {/* {hasPerm("AllowedToMap") && renderSubItem("map", "/map", "Carte en Direct")}
+                                    renderSubItem("map", "/map", "Carte en Direct")} */}
+                                {renderSubItem("map", "/map", "Carte en Direct")}
+                                {/* {renderSubItem("route-planning", "/navigation/planning", "Planification")}
+                                {renderSubItem("simulation", "/simulation", "Simulation")}
+                                {renderSubItem("obstacle-detection", "/navigation/detection", "Détection")} */}
+                            </ul>
+                        </li>
+                        {/* )} */}
                         {/* Robots Group */}
+                        {/* {(hasPerm("AllowedToRobots")) && ( */}
                         <li className="sidebar-item menu-collapse" id="robots-group">
                             <a
                                 href="#"
@@ -614,13 +652,16 @@ const Sidebar: React.FC = () => {
                             </a>
                             <ul className="collapse first-level" id="robots-group-children">
                                 {renderSubItem("robots", "/robots", "Liste des Robots")}
-                                {renderSubItem("robot-control", "/robots/control", "Contrôle")}
-                                {renderSubItem("maintenance", "/robots/maintenance", "Maintenance")}
-                                {renderSubItem("robot-status", "/robots/status", "Statut", 2)}
+                                {/* {hasPerm("AllowedToRobots") && renderSubItem("robots", "/robots", "Liste des Robots")}
+                                    {renderSubItem("robot-control", "/robots/control", "Contrôle")}
+                                    {renderSubItem("maintenance", "/robots/maintenance", "Maintenance")}
+                                    {renderSubItem("robot-status", "/robots/status", "Statut", 2)} */}
                             </ul>
                         </li>
+                        {/* )} */}
 
                         {/* Missions Group */}
+                        {/* {(hasPerm("AllowedToMissions")) && ( */}
                         <li className="sidebar-item menu-collapse" id="missions-group">
                             <a
                                 href="#"
@@ -632,31 +673,18 @@ const Sidebar: React.FC = () => {
                             </a>
                             <ul className="collapse first-level" id="missions-group-children">
                                 {renderSubItem("missions", "/missions", "Missions Actives", 3)}
-                                {renderSubItem("mission-planning", "/missions/planning", "Planification")}
-                                {renderSubItem("mission-history", "/missions/history", "Historique")}
-                                {renderSubItem("reports", "/reports", "Rapports")}
+                                {/* {hasPerm("AllowedToMissions") && renderSubItem("missions", "/missions", "Missions Actives", 3)} */}
+                                {/* {renderSubItem("missions-map", "/missions/map", "Carte des Missions")} */}
+
                             </ul>
                         </li>
+                        {/* )} */}
 
                         {/* Navigation Group */}
-                        <li className="sidebar-item menu-collapse" id="navigation-group">
-                            <a
-                                href="#"
-                                className="sidebar-link has-arrow"
-                                onClick={(e) => { e.preventDefault(); toggleCollapse("navigation-group"); }}
-                            >
-                                <span><i className="ti ti-map-2"></i></span>
-                                <span className="hide-menu">Navigation</span>
-                            </a>
-                            <ul className="collapse first-level" id="navigation-group-children">
-                                {renderSubItem("navigation", "/navigation", "Carte en Direct")}
-                                {renderSubItem("route-planning", "/navigation/planning", "Planification")}
-                                {renderSubItem("simulation", "/simulation", "Simulation")}
-                                {renderSubItem("obstacle-detection", "/navigation/detection", "Détection")}
-                            </ul>
-                        </li>
+
 
                         {/* Monitoring Group */}
+                        {/* {(hasPerm("AllowedToAlerts")) && ( */}
                         <li className="sidebar-item menu-collapse" id="monitoring-group">
                             <a
                                 href="#"
@@ -668,14 +696,48 @@ const Sidebar: React.FC = () => {
                             </a>
                             <ul className="collapse first-level" id="monitoring-group-children">
                                 {renderSubItem("alerts", "/alerts", "Alertes Actives", 5)}
-                                {renderSubItem("analytics", "/analytics", "Analytique")}
+                                {/* {hasPerm("AllowedToAlerts") && renderSubItem("alerts", "/alerts", "Alertes Actives", 5)} */}
+                                {/* {renderSubItem("analytics", "/analytics", "Analytique")}
                                 {renderSubItem("logs", "/monitoring/logs", "Journal")}
-                                {renderSubItem("camera-feeds", "/monitoring/cameras", "Caméras")}
+                                {renderSubItem("camera-feeds", "/monitoring/cameras", "Caméras")} */}
                             </ul>
                         </li>
+                        {/* // Insérez ce bloc dans votre <ul id="sidebarnav">, par exemple après "monitoring-group" */}
+                        <li className="sidebar-item menu-collapse" id="inclusion-group">
+                            <a href="#" className="sidebar-link has-arrow" onClick={(e) => { e.preventDefault(); toggleCollapse("inclusion-group"); }}>
+                                <span><i className="ti ti-message-circle"></i></span>
+                                <span className="hide-menu">Inclusion Citoyenne</span>
+                            </a>
+                            <ul className="collapse first-level" id="inclusion-group-children">
+                                {renderSubItem("citizen-reports", "/citizen-reports", "Signalements SMS/USSD", 4)}
+                                {renderSubItem("open-data", "/open-data", "Portail Open Data")}
+                            </ul>
+                        </li>
+                        {/* )} */}
+                        {/* {(hasPerm("AllowedToUsers") || hasPerm("AllowedToPermissions")) && ( */}
+                        <li className="sidebar-item menu-collapse" id="user-group">
+                            <a
+                                href="#"
+                                className="sidebar-link has-arrow"
+                                onClick={(e) => { e.preventDefault(); toggleCollapse("user-group"); }}
+                            >
+                                <span><i className="ti ti-alert-circle"></i></span>
+                                <span className="hide-menu">Utilisateurs</span>
+                            </a>
+                            <ul className="collapse first-level" id="user-group-children">
+                                {hasPerm("AllowedToUsers") && renderSubItem("users", "/users", "Utilisateurs")}
+                                {renderSubItem("users", "/users", "Utilisateurs")}
+                                {/* {hasPerm("AllowedToPermissions") && renderSubItem("permissions", "/permissions", "Permissions")} */}
+                                {renderSubItem("permissions", "/permissions", "Permissions")}
+                                {/* {renderSubItem("analytics", "/analytics", "Analytique")}
+                                {renderSubItem("logs", "/monitoring/logs", "Journal")}
+                                {renderSubItem("camera-feeds", "/monitoring/cameras", "Caméras")} */}
+                            </ul>
+                        </li>
+                        {/* )} */}
 
                         {/* Energy */}
-                        <li className="sidebar-item">
+                        {/* <li className="sidebar-item">
                             <a
                                 id="energy"
                                 className="sidebar-link"
@@ -690,10 +752,10 @@ const Sidebar: React.FC = () => {
                                 <span><i className="ti ti-bolt"></i></span>
                                 <span className="hide-menu">Énergie</span>
                             </a>
-                        </li>
+                        </li> */}
 
                         {/* Settings */}
-                        <li className="sidebar-item">
+                        {/* <li className="sidebar-item">
                             <a
                                 id="settings"
                                 className="sidebar-link"
@@ -708,15 +770,15 @@ const Sidebar: React.FC = () => {
                                 <span><i className="ti ti-settings"></i></span>
                                 <span className="hide-menu">Paramètres</span>
                             </a>
-                        </li>
+                        </li> */}
 
-                        {/* System Status Section */}
+                        {/* System Status Section
                         <li className="nav-small-cap mt-6">
                             <i className="ti ti-dots nav-small-cap-icon"></i>
                             <span className="hide-menu">Statut Système</span>
-                        </li>
+                        </li> */}
 
-                        <li className="sidebar-item">
+                        {/* <li className="sidebar-item">
                             <div className="sidebar-link p-3 bg-gray-800 bg-opacity-20 rounded-lg">
                                 <div className="flex items-center justify-between mb-2">
                                     <div className="flex items-center">
@@ -733,7 +795,7 @@ const Sidebar: React.FC = () => {
                                     <span className="text-xs font-bold text-blue-400">5/8</span>
                                 </div>
                             </div>
-                        </li>
+                        </li> */}
                     </ul>
                 </nav>
             </div>

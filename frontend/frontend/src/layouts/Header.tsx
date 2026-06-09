@@ -1,14 +1,20 @@
 import { useAppDispatch, useAppSelector } from "../../src/app/hooks";
+import { selectAuthUser, logout } from "../features/auth/authSlice";
+import { signout } from "../features/User/userSlice";
+import { logout as apiLogout } from "../features/auth/authApi";
 // import { selectAuthUser, signout } from "../../features/user/userSlice";
 
 const Header: React.FC = () => {
     const dispatch = useAppDispatch();
-    // const authUser = useAppSelector(selectAuthUser);
+    const authUser = useAppSelector(selectAuthUser);
+
 
     const signOut_ = () => {
-        localStorage.removeItem("user");
-        // dispatch(signout());
+        apiLogout();        // ✅ supprime le token (Authorization)
+        dispatch(logout()); // ✅ reset Redux + localStorage
+        window.location.href = "/login"; // optionnel
     };
+
 
     const displayMode = () => {
         if (window.innerWidth <= 1280) {
@@ -60,17 +66,17 @@ const Header: React.FC = () => {
                                                     <img src="/assets/images/profile/user-1.jpg" className="rounded-circle" width="80" height="80" alt="flexy-img" />
                                                     <div className="ms-3">
                                                         <h5 className="mb-1 fs-4">
-                                                            {/* {authUser?.firstName} {authUser?.lastName} */}
-                                                            Hello, User
+                                                            {authUser?.firstName} {authUser?.lastName}
+                                                            {/* Hello, User */}
                                                         </h5>
                                                         <span className="mb-1 d-block">
-                                                            {/* {authUser?.roles![0]?.name!} */}
-                                                            Administrateur
+                                                            {authUser?.roles![0]?.name!}
+                                                            {/* Administrateur */}
                                                         </span>
                                                         <p className="mb-0 d-flex align-items-center gap-2">
                                                             <i className="ti ti-mail fs-4"></i>
-                                                            {/* {authUser?.email} */}
-                                                            info@siratanga.com
+                                                            {authUser?.email}
+                                                            {/* info@siratanga.com */}
                                                         </p>
                                                     </div>
                                                 </div>

@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { useAppDispatch } from '../app/hooks';
 import { createRobotAsync } from '../features/robots/robotSlice';
-import { IRobot } from '../type'; // Import your IRobot type
 
 const TestRobotForm: React.FC = () => {
     const dispatch = useAppDispatch();

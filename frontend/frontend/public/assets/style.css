@@ -1,4 +1,6 @@
 /* // Side bar styles */
+@import "leaflet/dist/leaflet.css";
+@import "leaflet-draw/dist/leaflet.draw.css";
 
 /* Sidebar Styles */
 .sidebar-container {

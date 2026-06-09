@@ -1,8 +1,12 @@
 # backend/src/models/schemas.py - VERSION COHÉRENTE
-from pydantic import BaseModel, Field
-from typing import List, Optional, Dict, Any
+from __future__ import annotations
+from uuid import UUID
+
+from pydantic import BaseModel, Field, field_validator, model_validator
+from typing import List, Dict, Any, Optional, Union, Literal
 from datetime import datetime
 from enum import Enum
+from pydantic import EmailStr
 
 class Coordinate(BaseModel):
     """Coordonnées géographiques - Pour compatibilité avec robot_service.py"""
@@ -149,47 +153,168 @@ class RobotCommand(BaseModel):
     longitude: Optional[float] = None
     parameters: Optional[Dict[str, Any]] = None
 
-class Mission(BaseModel):
-    """Modèle Mission pour API"""
-    id: str
-    name: str
-    description: Optional[str] = None
-    type: MissionType
-    priority: MissionPriority
-    status: str  # "pending", "in_progress", "completed", "cancelled"
-    robot_id: Optional[str] = None
-    robot_name: Optional[str] = None
-    scheduled_for: datetime
-    started_at: Optional[datetime] = None
-    completed_at: Optional[datetime] = None
-    estimated_duration: int  # minutes
-    actual_duration: Optional[int] = None
-    route_coordinates: Optional[List[Dict[str, float]]] = None
-    area: Optional[Dict[str, Any]] = None
-    mission_data: Optional[Dict[str, Any]] = None
-    created_at: datetime
-    updated_at: datetime
-    created_by: Optional[str] = "system"
-    notes: Optional[str] = None
-    tags: Optional[List[str]] = Field(default_factory=list)
-    
-    class Config:
-        from_attributes = True
 
-class MissionCreate(BaseModel):
-    """Pour la création de mission"""
+# ============================================================
+#   MISSION AUTONOME – VERSION COMPLÈTE POUR ROBOTS INTELLIGENTS
+# ============================================================
+
+
+
+# ----------------------------
+#   GEO & ENVIRONMENT MODELS
+# ----------------------------
+
+class LatLng(BaseModel):
+    lat: float
+    lng: float
+
+class EnvironmentArea(BaseModel):
+    mode: Literal['area']
+    area: List[LatLng]
+    semantic_layers: Optional[Dict[str, Any]] = None
+    no_go_zones: Optional[List[List[LatLng]]] = None
+    start_point: Optional[LatLng] = None
+
+class EnvironmentPath(BaseModel):
+    mode: Literal['path']
+    path: List[LatLng]
+    semantic_layers: Optional[Dict[str, Any]] = None
+    no_go_zones: Optional[List[List[LatLng]]] = None
+    start_point: Optional[LatLng] = None
+
+class EnvironmentPoint(BaseModel):
+    mode: Literal['point']
+    point: LatLng
+    semantic_layers: Optional[Dict[str, Any]] = None
+    no_go_zones: Optional[List[List[LatLng]]] = None
+    start_point: Optional[LatLng] = None
+
+Environment = Union[EnvironmentArea, EnvironmentPath, EnvironmentPoint]
+
+# ----------------------------
+#   INTENT & BEHAVIOR MODELS
+# ----------------------------
+
+class Intent(BaseModel):
+    task: Literal['cleaning', 'surveillance', 'watering', 'emergency']
+    objective: Optional[str] = None
+    kpis: Optional[Dict[str, float]] = None
+    priority_policy: Optional[Literal['maximize_quality', 'minimize_time', 'balance_speed_and_energy']] = None
+
+class Resources(BaseModel):
+    tools: Optional[List[str]] = None
+    consumables: Optional[Dict[str, float]] = None
+
+class Constraints(BaseModel):
+    time_window: Optional[Dict[str, datetime]] = None
+    energy: Optional[Dict[str, float]] = None
+    safety: Optional[Dict[str, float]] = None
+    weather_policy: Optional[str] = None
+
+class DecisionPolicy(BaseModel):
+    planner: Literal['coverage', 'patrol', 'reactive'] = 'coverage'
+    coverage: Optional[Dict[str, Any]] = None
+    reactive_rules: Optional[List[Dict[str, Any]]] = None
+    ml: Optional[Dict[str, Any]] = None
+
+class Adaptation(BaseModel):
+    replan_on: Optional[List[str]] = None
+    fallbacks: Optional[List[Dict[str, str]]] = None
+    escalation: Optional[Dict[str, Any]] = None
+
+class Telemetry(BaseModel):
+    report_interval_sec: Optional[int] = Field(default=30, ge=5, le=300)
+    include: Optional[List[str]] = None
+    snapshots: Optional[Dict[str, bool]] = None
+
+# ----------------------------
+#   MISSION DATA (CONTRACT)
+# ----------------------------
+
+class MissionData(BaseModel):
+    version: int = 1
+    intent: Intent
+    environment: Environment
+    resources: Optional[Resources] = None
+    constraints: Optional[Constraints] = None
+    decision_policy: Optional[DecisionPolicy] = None
+    adaptation: Optional[Adaptation] = None
+    telemetry: Optional[Telemetry] = None
+
+# ----------------------------
+#   MISSION MODELS
+# ----------------------------
+
+class MissionBase(BaseModel):
     name: str
-    type: MissionType
-    priority: MissionPriority = MissionPriority.MEDIUM
+    type: str
+    priority: str = "medium"
+
     robot_id: Optional[str] = None
+
     scheduled_for: datetime
     estimated_duration: int
-    description: Optional[str] = None
-    route_coordinates: Optional[List[Dict[str, float]]] = None
-    area: Optional[Dict[str, Any]] = None
-    mission_data: Optional[Dict[str, Any]] = None
-    tags: Optional[List[str]] = None
 
+    description: Optional[str] = None
+
+    region_id: Optional[str] = None
+    town_id: Optional[str] = None
+    district_id: Optional[str] = None
+
+    # Accepts dict, MissionData, JSON string
+    mission_data: Optional[Union[MissionData, Dict[str, Any], str]] = None
+
+    @field_validator("mission_data")
+    @classmethod
+    def parse_mission_data(cls, v):
+        if v is None:
+            return None
+        if isinstance(v, MissionData):
+            return v
+        if isinstance(v, dict):
+            return v
+        if isinstance(v, str):
+            txt = v.strip()
+            if not txt:
+                return None
+            try:
+                import json
+                return json.loads(txt)
+            except Exception:
+                return {"summary": txt}
+        raise TypeError("mission_data must be MissionData, dict, or JSON string")
+
+class MissionCreate(MissionBase):
+    pass
+
+class MissionUpdate(BaseModel):
+    name: Optional[str] = None
+    type: Optional[str] = None
+    priority: Optional[str] = None
+    status: Optional[str] = None
+    robot_id: Optional[str] = None
+
+    scheduled_for: Optional[datetime] = None
+    started_at: Optional[datetime] = None
+    completed_at: Optional[datetime] = None
+    estimated_duration: Optional[int] = None
+    actual_duration: Optional[int] = None
+
+    description: Optional[str] = None
+    region_id: Optional[str] = None
+    town_id: Optional[str] = None
+    district_id: Optional[str] = None
+
+    mission_data: Optional[Union[MissionData, Dict[str, Any], str]] = None
+
+class Mission(MissionBase):
+    id: str
+    status: str
+    started_at: Optional[datetime] = None
+    completed_at: Optional[datetime] = None
+    actual_duration: Optional[int] = None
+    created_at: datetime
+    updated_at: datetime
 class Alert(BaseModel):
     """Modèle Alert pour API"""
     id: str
@@ -214,7 +339,11 @@ class Alert(BaseModel):
     source: str = "system"
     evidence: Optional[List[Dict[str, Any]]] = None
     tags: Optional[List[str]] = Field(default_factory=list)
-    
+
+    # --- AJOUT UNDP : INCLUSION DE GENRE & VULNÉRABILITÉ ---
+    is_gender_sensitive: bool = False # True si l'alerte impacte la sécurité/sanité des femmes
+    vulnerability_tags: List[str] = Field(default_factory=list) 
+    # Exemples de tags : ["women_safety", "market_sanitation", "poor_lighting", "flood_risk"]
     class Config:
         from_attributes = True
 
@@ -302,3 +431,114 @@ class RobotCommandEnriched(BaseModel):
     
     class Config:
          from_attributes = True
+         # ==================== LOCATIONS (Regions / Towns / Districts) ====================
+
+class District(BaseModel):
+    id: str
+    name: str
+
+    class Config:
+        from_attributes = True
+
+
+class Town(BaseModel):
+    id: str
+    name: str
+    districts: List[District] = Field(default_factory=list)
+
+    class Config:
+        from_attributes = True
+
+
+class Region(BaseModel):
+    id: str
+    name: str
+    towns: List[Town] = Field(default_factory=list)
+
+    class Config:
+        from_attributes = True
+
+
+class RegionCreate(BaseModel):
+    name: str
+
+
+class TownCreate(BaseModel):
+    name: str
+    region_id: str  # rattachement
+
+
+class DistrictCreate(BaseModel):
+    name: str
+    town_id: str    # rattachement
+
+
+class LocationNode(BaseModel):
+    """Réponse générique pour GET /Locations/getLocation/{id}"""
+    id: str
+    name: str
+    type: str  # "region" | "town" | "district"
+    parent_id: Optional[str] = None
+
+# ==================== USERS / ROLES / PERMISSIONS ====================
+
+class PermissionResponse(BaseModel):
+    id: UUID
+    name: str
+    order: Optional[int] = None
+    description: Optional[str] = None
+
+    
+    model_config = {"from_attributes": True}
+
+
+
+class RoleResponse(BaseModel):
+    id: UUID
+    name: str
+    # permissions: List[PermissionResponse] = []
+
+    
+    model_config = {"from_attributes": True}
+
+
+
+class UserResponse(BaseModel):
+    id: UUID
+    first_name: str
+    last_name: str
+    email: str
+    phone_number1: Optional[str] = None
+    phone_number2: Optional[str] = None
+    address: Optional[str] = None
+    roles: List[RoleResponse] = []
+
+    model_config = {"from_attributes": True}
+
+    # ==================== AUTH / LOGIN ====================
+
+
+
+
+class SigninRequest(BaseModel):
+    email: EmailStr
+    password: str
+
+
+class SigninResponse(BaseModel):
+    access_token: str
+    token_type: str = "bearer"
+
+
+class ForgotPasswordRequest(BaseModel):
+    email: EmailStr
+
+
+class ChangePasswordByCodeRequest(BaseModel):
+    email: EmailStr
+    code: str
+    newPassword: str
+
+class AuthMeResponse(BaseModel):
+    user: UserResponse
+    permissions: List[str]

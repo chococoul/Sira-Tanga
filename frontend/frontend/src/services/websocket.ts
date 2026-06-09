@@ -1,7 +1,5 @@
 // src/services/websocket.ts
 import { io, Socket } from 'socket.io-client';
-import { IWebSocketMessage } from '../type';
-
 class WebSocketService {
     private socket: Socket | null = null;
     private listeners: Map<string, Function[]> = new Map();

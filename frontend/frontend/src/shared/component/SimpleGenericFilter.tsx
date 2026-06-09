@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { GenericFilterTable } from "./GenericFilter";
 import { FilterEditor } from "./FilterEditor";
 
@@ -17,7 +17,8 @@ interface ColumnConfig {
     value: string;
     fieldType: "string" | "number" | "date" | "select";
     options?: { label: string; value?: string }[];
-    isMulti?: boolean
+    isMulti?: boolean;
+    filterMode?: 'AND' | 'OR';
 }
 
 interface DerivedField<T> {
@@ -25,7 +26,6 @@ interface DerivedField<T> {
     options?: { label: string; value: string }[];
     getter: (row: T) => any;
 }
-
 
 interface GenericFilterComponentProps<T> {
     data: T[];
@@ -50,7 +50,47 @@ export function GenericFilterComponent<T extends object>({
     const [tempValue, setTempValue] = useState<string | DateRange>("");
     const { valueMapper } = options || {};
     const [isConfiguringFilter, setIsConfiguringFilter] = useState<boolean>(false);
+    const [internalFiltered, setInternalFiltered] = useState<T[]>(data);
 
+    const pushFilteredToParent = useCallback(() => {
+        onFilteredDataChange(internalFiltered);
+    }, [internalFiltered, onFilteredDataChange]);
+    // 🔥 Toujours resynchroniser quand la data réelle change
+    useEffect(() => {
+        setInternalFiltered(data);
+    }, [data]);
+
+    useEffect(() => {
+        if (filters.length === 0) {
+            setInternalFiltered(data);
+            onFilteredDataChange(data);
+            return;
+        }
+
+        // Réapplique les filtres automatiquement
+        const filtered = data.filter(item =>
+            filters.every(f => {
+                const rawVal = valueMapper?.[f.key]?.(item) ?? getNestedValue(item, f.key);
+
+                // --- même logique que applyFilter ---
+                if (typeof f.value === "object" && "start" in f.value) {
+                    const d = new Date(String(rawVal));
+                    const start = new Date(f.value.start);
+                    const end = new Date(f.value.end);
+                    return d >= start && d <= end;
+                }
+
+                if (Array.isArray(f.value)) {
+                    return f.value.includes(String(rawVal));
+                }
+
+                return String(rawVal).trim().toLowerCase() === String(f.value).trim().toLowerCase();
+            })
+        );
+
+        setInternalFiltered(filtered);
+        onFilteredDataChange(filtered);
+    }, [filters, data]);
 
     function getNestedValue(obj: any, path: string): any {
         return path.split('.').reduce((acc, key) => {
@@ -58,8 +98,6 @@ export function GenericFilterComponent<T extends object>({
             return acc[key];
         }, obj);
     }
-
-
 
     const applyFilter = () => {
         if (!lastSelected) return;
@@ -72,25 +110,21 @@ export function GenericFilterComponent<T extends object>({
         setActiveFilterKeys(newFilters.map(f => f.key));
         setLastSelected(null);
         setIsConfiguringFilter(false);
-        setTempValue("");
-        if (!tempValue || (typeof tempValue === 'string' && tempValue.trim() === '')) {
+        if (!tempValue && typeof tempValue !== "string") {
+            setInternalFiltered(data);
             onFilteredDataChange(data);
             return;
         }
-
         const filteredData = data.filter(item => {
-            const passesAllFilters = newFilters.every(f => {
-                const val = valueMapper?.[f.key]?.(item) ?? getNestedValue(item, f.key);
+            const passesAllFilters = newFilters.every((f: any) => {
+                // const val = valueMapper?.[f.key]?.(item) ?? getNestedValue(item, f.key);
+                const rawVal = valueMapper?.[f.key]?.(item) ?? getNestedValue(item, f.key);
+                let val = rawVal;
                 const col = filterData.find(c => c.value === f.key);
-                if (val === undefined || val === null) {
-                    return false;
+
+                if (col?.fieldType === "select" && rawVal != null) {
+                    val = String(rawVal);
                 }
-                // if (typeof f.value === "object" && "start" in f.value && "end" in f.value) {
-                //     const itemDate = new Date(String(val));
-                //     const result = itemDate >= new Date(f.value.start) && itemDate <= new Date(f.value.end);
-                //     return result;
-                // }
-                // Inside applyFilter, update the date range filter section:
                 if (typeof f.value === "object" && "start" in f.value && "end" in f.value) {
                     // Format dates properly for comparison
                     const formatDateForComparison = (dateStr: string): Date => {
@@ -113,20 +147,45 @@ export function GenericFilterComponent<T extends object>({
                     const result = itemDate >= startDate && itemDate <= endDate;
                     return result;
                 }
+
+                if (f.key === "accountTypeNormalized") {
+                }
+                // Dans applyFilter, la partie select doit utiliser filterMode
                 if (col?.fieldType === "select") {
                     if (Array.isArray(f.value)) {
-                        const result = f.value.some(filterVal =>
-                            String(val).trim() === String(filterVal).trim()
-                        );
-                        return result;
+                        // FORCER la logique OU pour les catégories
+                        if (f.key === 'categories') {
+                            // Logique OU pour les catégories
+                            if (Array.isArray(val)) {
+                                // Si val est un tableau (plusieurs catégories)
+                                const result = f.value.some((filterVal: any) =>
+                                    val.some((v: any) => String(v).trim() === String(filterVal).trim())
+                                );
+                                return result;
+                            } else {
+                                // Si val est une string (join avec '||')
+                                const categories = val.split('||');
+                                const result = f.value.some((filterVal: any) =>
+                                    categories.includes(String(filterVal).trim())
+                                );
+                                return result;
+                            }
+                        } else {
+                            // Logique AND pour les autres selects
+                            const result = f.value.every((filterVal: any) =>
+                                String(val).trim() === String(filterVal).trim()
+                            );
+                            return result;
+                        }
                     }
+                    // Cas d'une seule valeur sélectionnée
                     const result = String(val).trim() === String(f.value).trim();
                     return result;
                 }
                 if (Array.isArray(val) && val.length > 0) {
                     if (Array.isArray(f.value)) {
-                        const result = f.value.some(filterVal =>
-                            val.some(v => String(v.id || v.value || v).trim() === String(filterVal).trim())
+                        const result = f.value.some((filterVal: any) =>
+                            val.some((v: any) => String(v.id || v.value || v).trim() === String(filterVal).trim())
                         );
                         return result;
                     } else {
@@ -137,9 +196,12 @@ export function GenericFilterComponent<T extends object>({
                 const result = String(val).trim().toLowerCase() === String(f.value).trim().toLowerCase();
                 return result;
             });
+
             return passesAllFilters;
         });
+        setInternalFiltered(filteredData)
         onFilteredDataChange(filteredData);
+        setTempValue("");
     };
 
     const getLabel = (f: FilterTerm): string => {
@@ -215,6 +277,7 @@ export function GenericFilterComponent<T extends object>({
                                             setActiveFilterKeys(newFilters.map(fl => fl.key));
                                             setIsConfiguringFilter(false);
                                             if (newFilters.length === 0) {
+                                                setInternalFiltered(data);
                                                 onFilteredDataChange(data);
                                                 return;
                                             }
@@ -252,6 +315,7 @@ export function GenericFilterComponent<T extends object>({
                                                 const itemIdentifier = getNestedValue(item, 'name') || getNestedValue(item, 'id') || 'unnamed';
                                                 return passesAllFilters;
                                             });
+                                            setInternalFiltered(filteredData)
                                             onFilteredDataChange(filteredData);
                                         }}
                                     />
@@ -266,16 +330,38 @@ export function GenericFilterComponent<T extends object>({
                     <GenericFilterTable
                         data={data}
                         columns={columns}
+                        filterData={filterData}
                         columnDescription={columnDescription}
                         filters={filters}
                         activeFilterKeys={activeFilterKeys}
                         onFilteredDataChange={onFilteredDataChange}
+                        // onActiveColumnsChange={(cols, last, isAdded) => {
+                        //     setActiveFilterKeys(cols);
+                        //     setIsConfiguringFilter(isAdded);
+                        //     if (isAdded) {
+                        //         setLastSelected(last);
+                        //         const firstVal = getNestedValue(data[0], last as string);
+                        //         setTempValue(
+                        //             typeof firstVal === "object"
+                        //                 ? { start: "", end: "" }
+                        //                 : ""
+                        //         );
+                        //     } else {
+                        //         setFilters(prev => prev.filter(f => f.key !== last));
+                        //         setLastSelected(null);
+                        //         setIsConfiguringFilter(false);
+                        //     }
+                        // }}
                         onActiveColumnsChange={(cols, last, isAdded) => {
                             setActiveFilterKeys(cols);
                             setIsConfiguringFilter(isAdded);
+
                             if (isAdded) {
+                                // 1) éviter crash si data est vide
+                                const firstRow = data.length > 0 ? data[0] : null;
+                                const firstVal = firstRow ? getNestedValue(firstRow, last as string) : "";
+
                                 setLastSelected(last);
-                                const firstVal = getNestedValue(data[0], last as string);
                                 setTempValue(
                                     typeof firstVal === "object"
                                         ? { start: "", end: "" }
@@ -288,6 +374,7 @@ export function GenericFilterComponent<T extends object>({
                             }
                         }}
                         isConfiguringFilter={isConfiguringFilter}
+                        valueMapper={valueMapper}
                     />
 
                 </div>
@@ -317,7 +404,18 @@ export function GenericFilterComponent<T extends object>({
 }
 
 
-export function generateFilters<T extends object>(data: T[]): ColumnConfig[] {
+export function generateFilters<T extends object>(
+    data: T[],
+    derivedFields?: Record<string, {
+        label: string;
+        fieldType: ColumnConfig['fieldType'];
+        options?: { label: string; value: string }[];
+        isMulti?: boolean;
+        valueExtractor?: (data: T[]) => { label: string; value: string }[];
+
+    }>,
+    overrides?: Partial<Record<string, ColumnConfig>
+    >): ColumnConfig[] {
     if (!data || data.length === 0) return [];
 
     const sample = data[0];
@@ -325,20 +423,31 @@ export function generateFilters<T extends object>(data: T[]): ColumnConfig[] {
 
     Object.keys(sample).forEach(key => {
         const value = (sample as any)[key];
+        if (overrides && overrides[key]) {
+            filters.push({ ...overrides[key]!, value: key });
+            return;
+        }
 
         if (key === "categories") {
-            const categoryMap = new Map<string, string>();
+
+            const categoryNames = new Set<string>();
             data.forEach((item: any) => {
                 (item.categories || []).forEach((c: any) => {
-                    if (c.id && !categoryMap.has(c.id)) categoryMap.set(c.id, c.name);
+                    if (c.name) {
+                        categoryNames.add(c.name.trim());
+                    }
                 });
             });
             filters.push({
                 value: key,
                 label: "Categories",
                 fieldType: "select",
-                options: Array.from(categoryMap, ([value, label]) => ({ value, label })),
-                isMulti: true
+                options: Array.from(categoryNames).map(name => ({
+                    value: name,  // Maintenant value = name
+                    label: name
+                })),
+                isMulti: true,
+                filterMode: 'OR'  // Ajoutez ceci
             });
             return;
         }
@@ -355,6 +464,7 @@ export function generateFilters<T extends object>(data: T[]): ColumnConfig[] {
             });
             return;
         }
+
         if (key === "status") {
             filters.push({
                 value: key,
@@ -433,6 +543,37 @@ export function generateFilters<T extends object>(data: T[]): ColumnConfig[] {
         });
     });
 
+    //  derived field filters with automatic option generation
+    if (derivedFields) {
+        Object.entries(derivedFields).forEach(([key, config]) => {
+            let options = config.options;
+
+            // If no options provided but valueExtractor exists, generate options from data
+            if (!options && config.valueExtractor) {
+                options = config.valueExtractor(data);
+            }
+
+            // For select fields without options, try to extract unique values from data
+            if (!options && config.fieldType === "select" && data.length > 0) {
+                const valueSet = new Set<string>();
+                data.forEach(item => {
+                    const val = (item as any)[key];
+                    if (val !== undefined && val !== null) {
+                        valueSet.add(String(val));
+                    }
+                });
+                options = Array.from(valueSet).map(v => ({ value: v, label: v }));
+            }
+
+            filters.push({
+                value: key,
+                label: config.label,
+                fieldType: config.fieldType,
+                options,
+                isMulti: config.isMulti
+            });
+        });
+    }
     return filters;
 }
 

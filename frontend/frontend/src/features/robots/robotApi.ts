@@ -1,12 +1,6 @@
 // frontend/src/features/robots/robotApi.ts
 import api from "../../services/api";
-import {
-    IRobot,
-    IRobotCommand,
-    IRobotCreate,
-    IRobotUpdate,
-    IApiResponse,
-} from "../../type";
+
 
 /* ============================
    API Calls - FIXED VERSION
@@ -21,24 +15,14 @@ export interface RobotFilters {
 // GET /robots
 export async function getRobots(filters?: RobotFilters): Promise<IApiResponse<IRobot[]>> {
     try {
-        console.log("🔍 Calling GET /robots/");
-
-        // Your API returns a plain array, not wrapped in data property
         const res = await api.get<IRobot[]>("/robots/", {
             params: filters,
         });
-
-        console.log("✅ GET /robots/ raw response:", res);
-        console.log("✅ Response data type:", typeof res.data);
-        console.log("✅ Is array?", Array.isArray(res.data));
-
-        // IMPORTANT: Your API returns the array directly as response.data
-        // NOT as response.data.data
         const robotsData = res.data;
 
         return {
             success: true,
-            data: robotsData, // This is already the array of robots
+            data: robotsData,
             message: "Robots récupérés avec succès"
         };
     } catch (error: any) {
@@ -92,17 +76,17 @@ export async function getRobot(robotId: string): Promise<IApiResponse<IRobot>> {
 // POST /robots
 export async function createRobot(data: IRobotCreate): Promise<IApiResponse<IRobot>> {
     try {
-        const payload = {
-            name: data.name,
-            battery_level: data.battery_level,
-            status: data.status || "idle",
-            latitude: data.latitude,
-            longitude: data.longitude,
-            model: data.model || "Sira-Tanga V1",
-            capabilities: data.capabilities || ["cleaning", "surveillance", "watering"],
-        };
+        // const payload = {
+        //     name: data.name,
+        //     battery_level: data.battery_level,
+        //     status: data.status || "idle",
+        //     latitude: data.latitude,
+        //     longitude: data.longitude,
+        //     model: data.model || "Sira-Tanga V1",
+        //     capabilities: data.capabilities || ["cleaning", "surveillance", "watering"],
+        // };
 
-        const res = await api.post<IRobot>("/robots/", payload);
+        const res = await api.post<IRobot>("/robots/", data);
         return {
             success: true,
             data: res.data, // Direct IRobot object

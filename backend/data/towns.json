@@ -1,0 +1,5730 @@
+[
+  {
+    "id": "fe8ca789-0544-4b6f-b6ac-7e4e59ba52ad",
+    "created_at": "2026-02-06T16:10:54.597892",
+    "updated_at": "2026-02-06T16:10:54.597894",
+    "is_active": true,
+    "name": "INTADJEDITE",
+    "region_id": "39b6e89e-d620-4e20-8af2-ef034b8c2514"
+  },
+  {
+    "id": "ad1cf84d-2ebc-4bef-82b1-d2c248906b9b",
+    "created_at": "2026-02-06T16:10:54.600819",
+    "updated_at": "2026-02-06T16:10:54.600822",
+    "is_active": true,
+    "name": "ESSOUK",
+    "region_id": "39b6e89e-d620-4e20-8af2-ef034b8c2514"
+  },
+  {
+    "id": "a5beb078-e74b-410c-aa01-015462d2bc15",
+    "created_at": "2026-02-06T16:10:54.993283",
+    "updated_at": "2026-02-06T16:10:54.993302",
+    "is_active": true,
+    "name": "TINZAWATENE",
+    "region_id": "39b6e89e-d620-4e20-8af2-ef034b8c2514"
+  },
+  {
+    "id": "ffec735b-820f-492a-9fa6-64a95c4079e4",
+    "created_at": "2026-02-06T16:10:55.161988",
+    "updated_at": "2026-02-06T16:10:55.161991",
+    "is_active": true,
+    "name": "BOGHASSA",
+    "region_id": "39b6e89e-d620-4e20-8af2-ef034b8c2514"
+  },
+  {
+    "id": "ca2e0f6b-43f5-481e-a31d-b888f0c72f4d",
+    "created_at": "2026-02-06T16:10:55.459121",
+    "updated_at": "2026-02-06T16:10:55.459125",
+    "is_active": true,
+    "name": "TIN ESSAKO",
+    "region_id": "39b6e89e-d620-4e20-8af2-ef034b8c2514"
+  },
+  {
+    "id": "f8ef6530-1940-4c83-9ce6-58668aca75ed",
+    "created_at": "2026-02-06T16:10:55.805217",
+    "updated_at": "2026-02-06T16:10:55.805220",
+    "is_active": true,
+    "name": "TIMTAGHENE",
+    "region_id": "39b6e89e-d620-4e20-8af2-ef034b8c2514"
+  },
+  {
+    "id": "9c53f1c4-6692-4e31-88f3-f868e3537f49",
+    "created_at": "2026-02-06T16:10:56.089918",
+    "updated_at": "2026-02-06T16:10:56.089920",
+    "is_active": true,
+    "name": "ANEFIF",
+    "region_id": "39b6e89e-d620-4e20-8af2-ef034b8c2514"
+  },
+  {
+    "id": "ce5c472f-aa5d-4339-baf7-bdc3c32519b4",
+    "created_at": "2026-02-06T16:10:56.444481",
+    "updated_at": "2026-02-06T16:10:56.444490",
+    "is_active": true,
+    "name": "ADJELHOC",
+    "region_id": "39b6e89e-d620-4e20-8af2-ef034b8c2514"
+  },
+  {
+    "id": "4c584a59-e515-47e0-aaeb-8430762fca5a",
+    "created_at": "2026-02-06T16:10:57.284968",
+    "updated_at": "2026-02-06T16:10:57.284970",
+    "is_active": true,
+    "name": "KIDAL",
+    "region_id": "39b6e89e-d620-4e20-8af2-ef034b8c2514"
+  },
+  {
+    "id": "be7b84e4-e267-45fb-b49d-4d2f1f367925",
+    "created_at": "2026-02-06T16:10:58.520872",
+    "updated_at": "2026-02-06T16:10:58.520875",
+    "is_active": true,
+    "name": "ABEIBARA",
+    "region_id": "39b6e89e-d620-4e20-8af2-ef034b8c2514"
+  },
+  {
+    "id": "4b208f53-ecf1-49e7-8c54-3dcac257d787",
+    "created_at": "2026-02-06T16:10:58.962427",
+    "updated_at": "2026-02-06T16:10:58.962430",
+    "is_active": true,
+    "name": "TESSALIT",
+    "region_id": "39b6e89e-d620-4e20-8af2-ef034b8c2514"
+  },
+  {
+    "id": "21c0f398-456f-4b0f-8940-8b56e37354c1",
+    "created_at": "2026-02-06T16:10:59.806495",
+    "updated_at": "2026-02-06T16:10:59.806498",
+    "is_active": true,
+    "name": "NON ENCORE AFFECTE",
+    "region_id": "39b6e89e-d620-4e20-8af2-ef034b8c2514"
+  },
+  {
+    "id": "cfb98c57-4d7d-4cac-87df-f4b209c9534a",
+    "created_at": "2026-02-06T16:11:00.190686",
+    "updated_at": "2026-02-06T16:11:00.190690",
+    "is_active": true,
+    "name": "TIN-ESSAKO",
+    "region_id": "39b6e89e-d620-4e20-8af2-ef034b8c2514"
+  },
+  {
+    "id": "01260852-a50a-425b-be2a-e7a40199ae1d",
+    "created_at": "2026-02-06T16:11:00.388524",
+    "updated_at": "2026-02-06T16:11:00.388527",
+    "is_active": true,
+    "name": "Kidal",
+    "region_id": "39b6e89e-d620-4e20-8af2-ef034b8c2514"
+  },
+  {
+    "id": "49763a9a-13c9-4936-8d09-2056492e8090",
+    "created_at": "2026-02-06T16:11:00.432942",
+    "updated_at": "2026-02-06T16:11:00.432945",
+    "is_active": true,
+    "name": "ISSA BERY",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "dff59587-645b-4337-b716-3785dd3d83ec",
+    "created_at": "2026-02-06T16:11:00.591426",
+    "updated_at": "2026-02-06T16:11:00.591429",
+    "is_active": true,
+    "name": "SALAM",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "d7399e31-1202-4f7e-a66b-6bdd69e43908",
+    "created_at": "2026-02-06T16:11:02.809522",
+    "updated_at": "2026-02-06T16:11:02.809526",
+    "is_active": true,
+    "name": "BOUREM INALY",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "def2ae30-b521-440c-a1d8-5576960cd013",
+    "created_at": "2026-02-06T16:11:03.507031",
+    "updated_at": "2026-02-06T16:11:03.507033",
+    "is_active": true,
+    "name": "GARGANDO",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "e4e93718-b1bc-453c-9da0-a68ccffadac0",
+    "created_at": "2026-02-06T16:11:03.824311",
+    "updated_at": "2026-02-06T16:11:03.824313",
+    "is_active": true,
+    "name": "SERERE",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "8588d0f4-c7a2-41b2-a6fd-68cef12534be",
+    "created_at": "2026-02-06T16:11:04.166502",
+    "updated_at": "2026-02-06T16:11:04.166504",
+    "is_active": true,
+    "name": "HARIBOMO",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "adb6bb39-7acc-49ad-8c99-f11fe8a73232",
+    "created_at": "2026-02-06T16:11:04.809516",
+    "updated_at": "2026-02-06T16:11:04.809520",
+    "is_active": true,
+    "name": "DOUKOURIA",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "d447b7ae-6663-4c55-b186-09e13f4cfd83",
+    "created_at": "2026-02-06T16:11:05.076717",
+    "updated_at": "2026-02-06T16:11:05.076719",
+    "is_active": true,
+    "name": "KANEYE",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "5d800f69-71f8-4fcf-8d3d-c44ff36652c6",
+    "created_at": "2026-02-06T16:11:05.206563",
+    "updated_at": "2026-02-06T16:11:05.206565",
+    "is_active": true,
+    "name": "BANICANE",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "40838ba6-54b2-46fb-8759-ee174d856d89",
+    "created_at": "2026-02-06T16:11:05.275341",
+    "updated_at": "2026-02-06T16:11:05.275343",
+    "is_active": true,
+    "name": "OUINERDEN",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "01565781-0715-4b14-a19c-60e8b0cc0bfc",
+    "created_at": "2026-02-06T16:11:06.182486",
+    "updated_at": "2026-02-06T16:11:06.182488",
+    "is_active": true,
+    "name": "LAFIA",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "946eb984-bc4a-4f4a-9a08-a44c2db49cfa",
+    "created_at": "2026-02-06T16:11:06.549647",
+    "updated_at": "2026-02-06T16:11:06.549649",
+    "is_active": true,
+    "name": "DIANKE",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "9a35980b-b84a-4286-a455-a783a48a3527",
+    "created_at": "2026-02-06T16:11:06.886471",
+    "updated_at": "2026-02-06T16:11:06.886473",
+    "is_active": true,
+    "name": "BINGA",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "8556f2bc-3f0d-42cf-a06d-3543ea335f0b",
+    "created_at": "2026-02-06T16:11:07.077294",
+    "updated_at": "2026-02-06T16:11:07.077296",
+    "is_active": true,
+    "name": "NON ENCORE AFFECTE",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "67316ca2-6986-480f-a1d7-49e99359cab7",
+    "created_at": "2026-02-06T16:11:11.196113",
+    "updated_at": "2026-02-06T16:11:11.196114",
+    "is_active": true,
+    "name": "RAZELMA",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "022d5fa0-65a5-40f8-a072-0c461b242b7b",
+    "created_at": "2026-02-06T16:11:11.346170",
+    "updated_at": "2026-02-06T16:11:11.346172",
+    "is_active": true,
+    "name": "ADARMALANE",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "ec17bf8e-65fa-4cb6-a0a9-24539ed26806",
+    "created_at": "2026-02-06T16:11:11.503702",
+    "updated_at": "2026-02-06T16:11:11.503704",
+    "is_active": true,
+    "name": "TIENKOUR",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "ab036445-e260-4694-aee4-d53956df5149",
+    "created_at": "2026-02-06T16:11:11.757672",
+    "updated_at": "2026-02-06T16:11:11.757674",
+    "is_active": true,
+    "name": "LERE",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "3848466b-5870-46c9-9eaa-8e0a413e6f0f",
+    "created_at": "2026-02-06T16:11:12.235448",
+    "updated_at": "2026-02-06T16:11:12.235449",
+    "is_active": true,
+    "name": "KIRCHAMBA",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "8ef77487-8cba-4d62-bc8a-bcb782b8bbb3",
+    "created_at": "2026-02-06T16:11:12.359482",
+    "updated_at": "2026-02-06T16:11:12.359484",
+    "is_active": true,
+    "name": "ALZOUNOUB",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "a18a6434-967a-4302-80e3-eb3890ac573c",
+    "created_at": "2026-02-06T16:11:12.523428",
+    "updated_at": "2026-02-06T16:11:12.523430",
+    "is_active": true,
+    "name": "DIRE",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "ce768cab-4b2d-466c-a10d-2899a4daf9cc",
+    "created_at": "2026-02-06T16:11:12.636952",
+    "updated_at": "2026-02-06T16:11:12.636954",
+    "is_active": true,
+    "name": "ALAFIA",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "a578c632-9540-4b2c-9b10-6916197eaba0",
+    "created_at": "2026-02-06T16:11:14.289524",
+    "updated_at": "2026-02-06T16:11:14.289526",
+    "is_active": true,
+    "name": "TELE",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "4702a8cf-7c6c-440d-979b-324944deb6b6",
+    "created_at": "2026-02-06T16:11:14.401724",
+    "updated_at": "2026-02-06T16:11:14.401726",
+    "is_active": true,
+    "name": "TINDIRMA",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "798b5df3-387e-4736-80d6-c979b47214ab",
+    "created_at": "2026-02-06T16:11:14.670916",
+    "updated_at": "2026-02-06T16:11:14.670918",
+    "is_active": true,
+    "name": "SOBOUNDOU",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "2c413c8f-09a2-4a2a-a090-e541527f07bd",
+    "created_at": "2026-02-06T16:11:16.049417",
+    "updated_at": "2026-02-06T16:11:16.049420",
+    "is_active": true,
+    "name": "BANIKANE NARHAWA",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "8dc84a8e-da13-4b33-af96-b5bc110d8b08",
+    "created_at": "2026-02-06T16:11:17.297647",
+    "updated_at": "2026-02-06T16:11:17.297648",
+    "is_active": true,
+    "name": "TONKA",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "9c2e3e72-6bf4-4be1-8288-4e1ae1d5c60b",
+    "created_at": "2026-02-06T16:11:17.996356",
+    "updated_at": "2026-02-06T16:11:17.996358",
+    "is_active": true,
+    "name": "GARBAKOIRA",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "2438710a-9070-4923-b14a-90cf27d1f6dc",
+    "created_at": "2026-02-06T16:11:18.292701",
+    "updated_at": "2026-02-06T16:11:18.292706",
+    "is_active": true,
+    "name": "GOSSI",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "cd5054ef-f811-440d-886e-d156923c9c05",
+    "created_at": "2026-02-06T16:11:19.994025",
+    "updated_at": "2026-02-06T16:11:19.994028",
+    "is_active": true,
+    "name": "GOUNDAM",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "8fbf3768-cbb4-4507-9c29-0d0138f0d284",
+    "created_at": "2026-02-06T16:11:20.038606",
+    "updated_at": "2026-02-06T16:11:20.038610",
+    "is_active": true,
+    "name": "BINTAGOUNGOU",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "e89f33f9-b974-4cc0-a748-15accca63479",
+    "created_at": "2026-02-06T16:11:20.333852",
+    "updated_at": "2026-02-06T16:11:20.333854",
+    "is_active": true,
+    "name": "ESSAKANE",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "28baa72b-f7b9-442a-a0b3-57e9003ba420",
+    "created_at": "2026-02-06T16:11:21.165548",
+    "updated_at": "2026-02-06T16:11:21.165551",
+    "is_active": true,
+    "name": "HAMZAKOMA",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "7ccc5f1d-694f-4f15-a591-989ce6ef388b",
+    "created_at": "2026-02-06T16:11:21.672913",
+    "updated_at": "2026-02-06T16:11:21.672915",
+    "is_active": true,
+    "name": "COMMUNE DE TOMBOUCTOU",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "0ef60afc-a594-4a4d-9a48-5f4bbae0a906",
+    "created_at": "2026-02-06T16:11:22.038955",
+    "updated_at": "2026-02-06T16:11:22.038957",
+    "is_active": true,
+    "name": "M'BOUNA",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "ca4dbc09-f70a-4ca7-a82a-d7bf6caafc8e",
+    "created_at": "2026-02-06T16:11:22.340388",
+    "updated_at": "2026-02-06T16:11:22.340390",
+    "is_active": true,
+    "name": "BAMBARA MAOUDE",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "3c944769-09bb-42b1-a4e3-50dd4eff2e36",
+    "created_at": "2026-02-06T16:11:24.202330",
+    "updated_at": "2026-02-06T16:11:24.202332",
+    "is_active": true,
+    "name": "KOUMAIRA",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "0cf1a8ad-3b1b-42eb-a69d-eac1918937f4",
+    "created_at": "2026-02-06T16:11:25.861663",
+    "updated_at": "2026-02-06T16:11:25.861668",
+    "is_active": true,
+    "name": "INADIATAFANE",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "914e181a-a282-4030-ad0a-2a5a08b0fd1b",
+    "created_at": "2026-02-06T16:11:26.685536",
+    "updated_at": "2026-02-06T16:11:26.685539",
+    "is_active": true,
+    "name": "BOUREM SIDI AMAR",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "837fa532-d305-4665-b87f-9389b907ac02",
+    "created_at": "2026-02-06T16:11:27.020142",
+    "updated_at": "2026-02-06T16:11:27.020145",
+    "is_active": true,
+    "name": "HAIBONGO",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "ec1ed909-57d9-4b92-baa1-342bab6b3727",
+    "created_at": "2026-02-06T16:11:27.570120",
+    "updated_at": "2026-02-06T16:11:27.570124",
+    "is_active": true,
+    "name": "ARHAM",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "c4fd0917-552a-45f1-b899-a8f2bce9e089",
+    "created_at": "2026-02-06T16:11:27.771122",
+    "updated_at": "2026-02-06T16:11:27.771125",
+    "is_active": true,
+    "name": "SOUMPI",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "6c85dbf9-8656-48d1-b40c-e2b4af2da208",
+    "created_at": "2026-02-06T16:11:28.728557",
+    "updated_at": "2026-02-06T16:11:28.728560",
+    "is_active": true,
+    "name": "TINGUEREGUIF",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "a5842343-d7e2-4361-8da8-d7e294ca3136",
+    "created_at": "2026-02-06T16:11:28.849158",
+    "updated_at": "2026-02-06T16:11:28.849161",
+    "is_active": true,
+    "name": "KONDI",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "acfa225f-ac02-4784-949d-5f1559276f88",
+    "created_at": "2026-02-06T16:11:29.046573",
+    "updated_at": "2026-02-06T16:11:29.046576",
+    "is_active": true,
+    "name": "SAREYAMOU",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "e0bc03fc-2675-430b-82db-482fc17186b6",
+    "created_at": "2026-02-06T16:11:29.805526",
+    "updated_at": "2026-02-06T16:11:29.805528",
+    "is_active": true,
+    "name": "FITTOUGA",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "4361f7e8-f2c4-4fd8-8eb1-fbe9c3059810",
+    "created_at": "2026-02-06T16:11:33.231815",
+    "updated_at": "2026-02-06T16:11:33.231817",
+    "is_active": true,
+    "name": "N'GORKOU",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "86f08ac7-b175-4924-bfc1-1ea576bddac2",
+    "created_at": "2026-02-06T16:11:35.728246",
+    "updated_at": "2026-02-06T16:11:35.728248",
+    "is_active": true,
+    "name": "TOMBOUCTOU",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "00dc3018-07d0-4db1-819b-7c7b1d4766d5",
+    "created_at": "2026-02-06T16:11:35.783798",
+    "updated_at": "2026-02-06T16:11:35.783800",
+    "is_active": true,
+    "name": "BER",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "1caeea9f-3f31-4674-88f9-7aeecbd1c41e",
+    "created_at": "2026-02-06T16:11:38.792631",
+    "updated_at": "2026-02-06T16:11:38.792633",
+    "is_active": true,
+    "name": "DOUEKIRE",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "0b6028db-74ba-48be-82df-ee9827fc30f1",
+    "created_at": "2026-02-06T16:11:40.050199",
+    "updated_at": "2026-02-06T16:11:40.050201",
+    "is_active": true,
+    "name": "TILEMSI",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "d991039c-28b8-47ce-a5cf-bb4d2e8c85a0",
+    "created_at": "2026-02-06T16:11:40.255732",
+    "updated_at": "2026-02-06T16:11:40.255736",
+    "is_active": true,
+    "name": "HAMZAKONA",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "ad3777bf-c88d-4d72-bc25-4e696be8e9e0",
+    "created_at": "2026-02-06T16:11:40.269686",
+    "updated_at": "2026-02-06T16:11:40.269688",
+    "is_active": true,
+    "name": "Tombouctou",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "7f16bee8-ce57-489a-9271-776a8555347f",
+    "created_at": "2026-02-06T16:11:40.322569",
+    "updated_at": "2026-02-06T16:11:40.322573",
+    "is_active": true,
+    "name": "RHAROUS",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "a1b575f9-b31f-4b7e-b27a-0f6989672bbe",
+    "created_at": "2026-02-06T16:11:41.811243",
+    "updated_at": "2026-02-06T16:11:41.811247",
+    "is_active": true,
+    "name": "TIN-AICHA",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "e187db39-64a8-4a8a-8353-f6a423944cb1",
+    "created_at": "2026-02-06T16:11:42.233923",
+    "updated_at": "2026-02-06T16:11:42.233925",
+    "is_active": true,
+    "name": "DANGHA",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "63be9741-7840-49d7-9612-df499f786fbe",
+    "created_at": "2026-02-06T16:11:42.976756",
+    "updated_at": "2026-02-06T16:11:42.976758",
+    "is_active": true,
+    "name": "BANIKANE",
+    "region_id": "6b3e1f93-dc2b-47fc-a3d9-adb0c9d31fd7"
+  },
+  {
+    "id": "2aa13d4a-c597-472e-b83e-1dc69ac8af4d",
+    "created_at": "2026-02-06T16:11:43.527358",
+    "updated_at": "2026-02-06T16:11:43.527360",
+    "is_active": true,
+    "name": "BAYA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "402944cc-a9b0-420a-8070-faf2a53b8e41",
+    "created_at": "2026-02-06T16:11:44.113750",
+    "updated_at": "2026-02-06T16:11:44.113752",
+    "is_active": true,
+    "name": "DJIGUIYA DE KOLONI",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "93a7451c-cd31-4566-90cc-bbf975924d04",
+    "created_at": "2026-02-06T16:11:44.569442",
+    "updated_at": "2026-02-06T16:11:44.569444",
+    "is_active": true,
+    "name": "KAPALA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "37d37047-7c89-4a61-9453-e1dd71f95a91",
+    "created_at": "2026-02-06T16:11:45.556360",
+    "updated_at": "2026-02-06T16:11:45.556363",
+    "is_active": true,
+    "name": "DOUMANABA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "e0dec03d-f8eb-494e-9ca7-73230afff937",
+    "created_at": "2026-02-06T16:11:46.259191",
+    "updated_at": "2026-02-06T16:11:46.259193",
+    "is_active": true,
+    "name": "MERIDIELA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "a3368dec-fcdd-4b06-a478-ed01defc521a",
+    "created_at": "2026-02-06T16:11:48.348637",
+    "updated_at": "2026-02-06T16:11:48.348641",
+    "is_active": true,
+    "name": "NANGALASSO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "e0da8ef2-4493-4be8-8343-2383e4be4400",
+    "created_at": "2026-02-06T16:11:48.967653",
+    "updated_at": "2026-02-06T16:11:48.967655",
+    "is_active": true,
+    "name": "SIBIRILA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "b0d6b0d2-3bf0-4415-9bec-e8b710b6d3a0",
+    "created_at": "2026-02-06T16:11:50.478284",
+    "updated_at": "2026-02-06T16:11:50.478286",
+    "is_active": true,
+    "name": "MIENA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "59a36bba-cbe5-4d77-bb6d-0c7412d80ae8",
+    "created_at": "2026-02-06T16:11:51.709996",
+    "updated_at": "2026-02-06T16:11:51.709998",
+    "is_active": true,
+    "name": "KELEYA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "b4e6ca08-e9b6-4938-b3c7-47604c831dbf",
+    "created_at": "2026-02-06T16:11:53.163930",
+    "updated_at": "2026-02-06T16:11:53.163932",
+    "is_active": true,
+    "name": "KAI",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "76d93793-54c7-4778-a615-acbe2d0de8a4",
+    "created_at": "2026-02-06T16:11:53.720841",
+    "updated_at": "2026-02-06T16:11:53.720843",
+    "is_active": true,
+    "name": "SINCINA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "08c61e04-944c-4c2c-91f3-56a570b59d52",
+    "created_at": "2026-02-06T16:11:54.505172",
+    "updated_at": "2026-02-06T16:11:54.505174",
+    "is_active": true,
+    "name": "GARALO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "7cf93d5b-3ee8-4bef-942f-bb1291b7211a",
+    "created_at": "2026-02-06T16:11:56.326730",
+    "updated_at": "2026-02-06T16:11:56.326732",
+    "is_active": true,
+    "name": "DJALLON FOULA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "66412731-746e-4863-9678-54dac785d162",
+    "created_at": "2026-02-06T16:11:57.048606",
+    "updated_at": "2026-02-06T16:11:57.048609",
+    "is_active": true,
+    "name": "ZANIENA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "8905f5a8-8762-4fc9-b366-9aef2675e27f",
+    "created_at": "2026-02-06T16:11:58.159811",
+    "updated_at": "2026-02-06T16:11:58.159813",
+    "is_active": true,
+    "name": "KOLOKOBA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "bcdc4035-08c2-478d-9cd5-868d563fd53c",
+    "created_at": "2026-02-06T16:11:58.871099",
+    "updated_at": "2026-02-06T16:11:58.871102",
+    "is_active": true,
+    "name": "DEFINA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "a705d412-1ca4-4f1e-b2e2-41b4f44db2ed",
+    "created_at": "2026-02-06T16:11:59.351589",
+    "updated_at": "2026-02-06T16:11:59.351592",
+    "is_active": true,
+    "name": "KAFO FABOLI",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "ef87e40a-77e2-4f2e-b2b2-09eb5dfb08e5",
+    "created_at": "2026-02-06T16:12:00.395390",
+    "updated_at": "2026-02-06T16:12:00.395395",
+    "is_active": true,
+    "name": "DIALAKORO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "a45ec909-f2af-4742-8b5c-7fa9df3281a1",
+    "created_at": "2026-02-06T16:12:00.579368",
+    "updated_at": "2026-02-06T16:12:00.579370",
+    "is_active": true,
+    "name": "ZANFEREBOUGOU",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "dc50823d-abd2-4aeb-8186-269bf045478f",
+    "created_at": "2026-02-06T16:12:00.780346",
+    "updated_at": "2026-02-06T16:12:00.780348",
+    "is_active": true,
+    "name": "TELLA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "e8f2e67d-92d7-4aaa-a621-23facf643535",
+    "created_at": "2026-02-06T16:12:01.397317",
+    "updated_at": "2026-02-06T16:12:01.397318",
+    "is_active": true,
+    "name": "KOFAN",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "02497c85-9c85-4afa-8f57-03ae75b0aacf",
+    "created_at": "2026-02-06T16:12:01.837621",
+    "updated_at": "2026-02-06T16:12:01.837624",
+    "is_active": true,
+    "name": "KOUROULAMINI",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "aaf62538-88be-4b04-ade4-3106bf3ee893",
+    "created_at": "2026-02-06T16:12:02.112269",
+    "updated_at": "2026-02-06T16:12:02.112271",
+    "is_active": true,
+    "name": "KAFOUZIELA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "5dfc5f5c-8a86-433c-a1df-d1d6a001b56f",
+    "created_at": "2026-02-06T16:12:02.424751",
+    "updated_at": "2026-02-06T16:12:02.424755",
+    "is_active": true,
+    "name": "NIMBOUGOU",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "5f54d4c7-7788-4fde-bc0a-8a0af1d75b8b",
+    "created_at": "2026-02-06T16:12:03.285671",
+    "updated_at": "2026-02-06T16:12:03.285673",
+    "is_active": true,
+    "name": "SONGO DOUBAKORE",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "67976012-40dd-47c3-b84c-794cc586d17e",
+    "created_at": "2026-02-06T16:12:04.949302",
+    "updated_at": "2026-02-06T16:12:04.949304",
+    "is_active": true,
+    "name": "MENA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "225fbc58-ddc3-4d61-ac69-cc84c31caede",
+    "created_at": "2026-02-06T16:12:05.587903",
+    "updated_at": "2026-02-06T16:12:05.587905",
+    "is_active": true,
+    "name": "BENKADI",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "6e5c7fa4-77ce-47f6-b770-bb3290763266",
+    "created_at": "2026-02-06T16:12:05.956562",
+    "updated_at": "2026-02-06T16:12:05.956564",
+    "is_active": true,
+    "name": "GOUADJI KAO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "03030238-fdbd-44bd-9113-1899fd61f030",
+    "created_at": "2026-02-06T16:12:06.940717",
+    "updated_at": "2026-02-06T16:12:06.940719",
+    "is_active": true,
+    "name": "BOUGOULA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "186e1daf-e293-4e7a-b322-a4497dd08560",
+    "created_at": "2026-02-06T16:12:07.197613",
+    "updated_at": "2026-02-06T16:12:07.197616",
+    "is_active": true,
+    "name": "GOUANAN",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "83a41e10-9789-452b-a9ec-4aa8806e5c38",
+    "created_at": "2026-02-06T16:12:09.169648",
+    "updated_at": "2026-02-06T16:12:09.169651",
+    "is_active": true,
+    "name": "KADIANA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "d167109d-b453-46dd-8812-1428b71d3597",
+    "created_at": "2026-02-06T16:12:10.439811",
+    "updated_at": "2026-02-06T16:12:10.439813",
+    "is_active": true,
+    "name": "MAHOU",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "430551d2-b872-4408-b049-8f94c413de83",
+    "created_at": "2026-02-06T16:12:10.783482",
+    "updated_at": "2026-02-06T16:12:10.783484",
+    "is_active": true,
+    "name": "YININDOUGOU",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "0445eba9-f28f-4d49-823a-ffa1f1fec691",
+    "created_at": "2026-02-06T16:12:11.439279",
+    "updated_at": "2026-02-06T16:12:11.439281",
+    "is_active": true,
+    "name": "WASSOULOU BALLE",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "f92a1a27-9b69-45af-a287-ae74687503b7",
+    "created_at": "2026-02-06T16:12:15.163834",
+    "updated_at": "2026-02-06T16:12:15.163837",
+    "is_active": true,
+    "name": "SIDO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "3a2a6185-a795-4b3f-9134-ec5d430c786e",
+    "created_at": "2026-02-06T16:12:17.267564",
+    "updated_at": "2026-02-06T16:12:17.267566",
+    "is_active": true,
+    "name": "NIENA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "717132f7-2a31-4d56-bdca-e365e07bffcd",
+    "created_at": "2026-02-06T16:12:20.343102",
+    "updated_at": "2026-02-06T16:12:20.343105",
+    "is_active": true,
+    "name": "FARAKALA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "774491be-7fc7-4543-8701-2dc7653fa221",
+    "created_at": "2026-02-06T16:12:20.903361",
+    "updated_at": "2026-02-06T16:12:20.903363",
+    "is_active": true,
+    "name": "TAO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "db9bc55c-4c93-4f9c-b74d-5c8c3875286c",
+    "created_at": "2026-02-06T16:12:21.110964",
+    "updated_at": "2026-02-06T16:12:21.110966",
+    "is_active": true,
+    "name": "BOLO FOUTA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "e2119d97-e0cc-4d25-b6aa-b611e06ebd8b",
+    "created_at": "2026-02-06T16:12:21.343310",
+    "updated_at": "2026-02-06T16:12:21.343313",
+    "is_active": true,
+    "name": "ZANGARADOUGOU",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "7fd4534a-077e-443f-be68-242b474aa997",
+    "created_at": "2026-02-06T16:12:21.831948",
+    "updated_at": "2026-02-06T16:12:21.831950",
+    "is_active": true,
+    "name": "LOBOUGOULA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "8118bf53-ac11-4489-9091-3817ad327a61",
+    "created_at": "2026-02-06T16:12:24.618413",
+    "updated_at": "2026-02-06T16:12:24.618415",
+    "is_active": true,
+    "name": "N'GOLODIANA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "90c71f5c-5582-44b8-8c66-7c7f11dacea0",
+    "created_at": "2026-02-06T16:12:25.275326",
+    "updated_at": "2026-02-06T16:12:25.275328",
+    "is_active": true,
+    "name": "SONGOUA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "802b6946-3877-4683-a0c1-143c337c20d6",
+    "created_at": "2026-02-06T16:12:25.730839",
+    "updated_at": "2026-02-06T16:12:25.730843",
+    "is_active": true,
+    "name": "NONGO-SOUALA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "cca1b507-66fd-4a73-a3bd-43e4812ac62b",
+    "created_at": "2026-02-06T16:12:26.268731",
+    "updated_at": "2026-02-06T16:12:26.268733",
+    "is_active": true,
+    "name": "GOUANDIAKA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "622fa8ad-5390-4cd2-9600-2dd5b705bf05",
+    "created_at": "2026-02-06T16:12:28.827754",
+    "updated_at": "2026-02-06T16:12:28.827756",
+    "is_active": true,
+    "name": "DIOU",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "bc5a0331-9b0a-41ab-85dd-5ba214be89fb",
+    "created_at": "2026-02-06T16:12:29.014936",
+    "updated_at": "2026-02-06T16:12:29.014941",
+    "is_active": true,
+    "name": "PIMPERNA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "8d012d2e-6989-47de-99a7-099c125f8ceb",
+    "created_at": "2026-02-06T16:12:30.419406",
+    "updated_at": "2026-02-06T16:12:30.419410",
+    "is_active": true,
+    "name": "KOUSSAN",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "2d867b99-be42-4bce-8e1a-d71f9ff122d2",
+    "created_at": "2026-02-06T16:12:32.080622",
+    "updated_at": "2026-02-06T16:12:32.080625",
+    "is_active": true,
+    "name": "DIOUMATENE",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "38ae3632-da49-4b26-8245-a7aa81ec992e",
+    "created_at": "2026-02-06T16:12:32.595768",
+    "updated_at": "2026-02-06T16:12:32.595770",
+    "is_active": true,
+    "name": "LOULOUNI",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "341dbe65-19b7-4009-8091-bc381c438df0",
+    "created_at": "2026-02-06T16:12:35.399794",
+    "updated_at": "2026-02-06T16:12:35.399797",
+    "is_active": true,
+    "name": "TIONGUI",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "1ebca3bf-e099-4b8c-a21e-91129dbe0ecd",
+    "created_at": "2026-02-06T16:12:36.331752",
+    "updated_at": "2026-02-06T16:12:36.331756",
+    "is_active": true,
+    "name": "KOLONIGUE",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "ee0d010a-51ea-49b3-b59d-1a2cd1b89dc1",
+    "created_at": "2026-02-06T16:12:37.478279",
+    "updated_at": "2026-02-06T16:12:37.478280",
+    "is_active": true,
+    "name": "KOLA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "0a10dc6c-6c3a-43ee-b3e1-0f994f18e245",
+    "created_at": "2026-02-06T16:12:37.493041",
+    "updated_at": "2026-02-06T16:12:37.493044",
+    "is_active": true,
+    "name": "DOMBA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "957688a7-8ce2-4cb0-b3a0-4d04eea1f755",
+    "created_at": "2026-02-06T16:12:37.511817",
+    "updated_at": "2026-02-06T16:12:37.511819",
+    "is_active": true,
+    "name": "NATIEN",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "ea6c8ce2-173f-4058-8ad8-e93dc7adf24c",
+    "created_at": "2026-02-06T16:12:38.188967",
+    "updated_at": "2026-02-06T16:12:38.188969",
+    "is_active": true,
+    "name": "KOKELE",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "9a840333-d25c-4bb6-b09a-6c2fcfac4d70",
+    "created_at": "2026-02-06T16:12:38.882732",
+    "updated_at": "2026-02-06T16:12:38.882734",
+    "is_active": true,
+    "name": "YIRIDOUGOU",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "4292b9a8-4bc5-4fcb-8497-719962949103",
+    "created_at": "2026-02-06T16:12:39.937981",
+    "updated_at": "2026-02-06T16:12:39.937984",
+    "is_active": true,
+    "name": "KABARASSO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "a40af818-a9fa-4731-904f-9cf3beea9262",
+    "created_at": "2026-02-06T16:12:41.033152",
+    "updated_at": "2026-02-06T16:12:41.033155",
+    "is_active": true,
+    "name": "KONINA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "5d3cbb67-baef-4fa3-98e9-f04cb94b8dc1",
+    "created_at": "2026-02-06T16:12:41.690239",
+    "updated_at": "2026-02-06T16:12:41.690243",
+    "is_active": true,
+    "name": "KONSEGUELA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "99c0d179-4cb4-4ab2-bd54-0ba218e4cc2d",
+    "created_at": "2026-02-06T16:12:43.535578",
+    "updated_at": "2026-02-06T16:12:43.535580",
+    "is_active": true,
+    "name": "FARADIELE",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "d746f03f-937b-497a-88b8-ee08f58f968a",
+    "created_at": "2026-02-06T16:12:44.099745",
+    "updated_at": "2026-02-06T16:12:44.099747",
+    "is_active": true,
+    "name": "DOGO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "0f8b04e8-ce63-4138-8f23-a37146d36afd",
+    "created_at": "2026-02-06T16:12:49.558623",
+    "updated_at": "2026-02-06T16:12:49.558625",
+    "is_active": true,
+    "name": "MINIKO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "8d5c8bd1-7ba8-4060-a7f4-54cfba8daebc",
+    "created_at": "2026-02-06T16:12:49.893872",
+    "updated_at": "2026-02-06T16:12:49.893874",
+    "is_active": true,
+    "name": "YOROSSO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "5e5b5577-5bcc-48ae-b95a-170a5a8cc916",
+    "created_at": "2026-02-06T16:12:52.224056",
+    "updated_at": "2026-02-06T16:12:52.224058",
+    "is_active": true,
+    "name": "SANKARANI",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "14249018-397c-4b0a-81dd-9cbb1573e04a",
+    "created_at": "2026-02-06T16:12:52.861276",
+    "updated_at": "2026-02-06T16:12:52.861278",
+    "is_active": true,
+    "name": "WATENI",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "51e60977-b6f7-4818-8604-93ab4d87638b",
+    "created_at": "2026-02-06T16:12:53.499911",
+    "updated_at": "2026-02-06T16:12:53.499914",
+    "is_active": true,
+    "name": "SYEN TOULA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "156c2699-0800-4449-b241-bc01e9732af5",
+    "created_at": "2026-02-06T16:12:54.415877",
+    "updated_at": "2026-02-06T16:12:54.415879",
+    "is_active": true,
+    "name": "KOURY",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "2d5a7379-c1c9-4923-a553-c3d04e0ca302",
+    "created_at": "2026-02-06T16:12:56.144364",
+    "updated_at": "2026-02-06T16:12:56.144368",
+    "is_active": true,
+    "name": "SANZANA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "95702d76-09fd-402c-b3eb-ff3adabac435",
+    "created_at": "2026-02-06T16:12:56.746639",
+    "updated_at": "2026-02-06T16:12:56.746641",
+    "is_active": true,
+    "name": "FAKOLO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "6393da81-9a4b-4d41-b500-ea9dceaaa2d2",
+    "created_at": "2026-02-06T16:12:57.201305",
+    "updated_at": "2026-02-06T16:12:57.201308",
+    "is_active": true,
+    "name": "ZANFIGUE",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "cebf2ff8-3606-46a0-b820-5cd0d9d1887f",
+    "created_at": "2026-02-06T16:12:58.442432",
+    "updated_at": "2026-02-06T16:12:58.442435",
+    "is_active": true,
+    "name": "TOUSSEGUELA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "b272edbd-011c-417b-a277-9d96524feff6",
+    "created_at": "2026-02-06T16:12:59.103857",
+    "updated_at": "2026-02-06T16:12:59.103860",
+    "is_active": true,
+    "name": "N'TJIKOUNA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "f8922658-269f-4250-b52c-6247b3265c74",
+    "created_at": "2026-02-06T16:12:59.413994",
+    "updated_at": "2026-02-06T16:12:59.413997",
+    "is_active": true,
+    "name": "FAMA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "9b802beb-0e44-4dbf-8a6a-c237390f4513",
+    "created_at": "2026-02-06T16:12:59.937894",
+    "updated_at": "2026-02-06T16:12:59.937897",
+    "is_active": true,
+    "name": "GONGASSO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "31b0132d-178a-4aca-ad05-a66b148fc31a",
+    "created_at": "2026-02-06T16:13:00.739719",
+    "updated_at": "2026-02-06T16:13:00.739721",
+    "is_active": true,
+    "name": "DIOURADOUGOU KAFO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "deb55b1f-83e2-4cc2-bbac-112897e81fe9",
+    "created_at": "2026-02-06T16:13:01.500170",
+    "updated_at": "2026-02-06T16:13:01.500172",
+    "is_active": true,
+    "name": "N'TOSSONI",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "35a749aa-f233-4e99-ad79-324e42eca2be",
+    "created_at": "2026-02-06T16:13:01.821216",
+    "updated_at": "2026-02-06T16:13:01.821218",
+    "is_active": true,
+    "name": "NAFANGA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "733a6ffa-43b9-44bd-99e9-3a2e1d2c6e7c",
+    "created_at": "2026-02-06T16:13:02.754416",
+    "updated_at": "2026-02-06T16:13:02.754419",
+    "is_active": true,
+    "name": "FINKOLO GANADOUGOU",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "c10fd6ad-0462-4818-9309-c23bc060c3a9",
+    "created_at": "2026-02-06T16:13:04.143477",
+    "updated_at": "2026-02-06T16:13:04.143479",
+    "is_active": true,
+    "name": "KARANGOUANA MALLE",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "df1347c7-ab88-499b-9385-e6df6e02d00e",
+    "created_at": "2026-02-06T16:13:04.156569",
+    "updated_at": "2026-02-06T16:13:04.156571",
+    "is_active": true,
+    "name": "MISSIRIKORO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "d4bdee43-c8d3-4cf6-b3c0-1d6f08f13d9b",
+    "created_at": "2026-02-06T16:13:04.719949",
+    "updated_at": "2026-02-06T16:13:04.719951",
+    "is_active": true,
+    "name": "SOROBASSO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "e3e3d5fa-82ab-463d-9754-4d2a569cbdcd",
+    "created_at": "2026-02-06T16:13:05.456103",
+    "updated_at": "2026-02-06T16:13:05.456105",
+    "is_active": true,
+    "name": "MIRIA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "c7e74d7f-c7ff-4e22-84f4-c3f103496407",
+    "created_at": "2026-02-06T16:13:05.830775",
+    "updated_at": "2026-02-06T16:13:05.830777",
+    "is_active": true,
+    "name": "KOROMO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "d50ab5e0-fc5f-45b2-ba91-8a0d906f3a8c",
+    "created_at": "2026-02-06T16:13:06.359315",
+    "updated_at": "2026-02-06T16:13:06.359317",
+    "is_active": true,
+    "name": "TIANKADI",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "f6397584-d63d-4133-88fd-bdff95399f16",
+    "created_at": "2026-02-06T16:13:06.561817",
+    "updated_at": "2026-02-06T16:13:06.561819",
+    "is_active": true,
+    "name": "M'PESSOBA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "73ae7035-4098-445a-9306-9288836dec36",
+    "created_at": "2026-02-06T16:13:08.080730",
+    "updated_at": "2026-02-06T16:13:08.080733",
+    "is_active": true,
+    "name": "BOURA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "43425039-756c-4cbf-a618-4204b2bd1544",
+    "created_at": "2026-02-06T16:13:08.097892",
+    "updated_at": "2026-02-06T16:13:08.097894",
+    "is_active": true,
+    "name": "COMMUNE DE SIKASSO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "3d8deb54-8754-4d16-854e-17f0ab188a8d",
+    "created_at": "2026-02-06T16:13:11.482149",
+    "updated_at": "2026-02-06T16:13:11.482152",
+    "is_active": true,
+    "name": "DEMBELA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "195996ef-0957-4282-994c-b58ed7bc4517",
+    "created_at": "2026-02-06T16:13:11.504972",
+    "updated_at": "2026-02-06T16:13:11.504977",
+    "is_active": true,
+    "name": "KONIGUE",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "62f42342-f3ad-4a86-83e4-7dd0f731468d",
+    "created_at": "2026-02-06T16:13:12.743487",
+    "updated_at": "2026-02-06T16:13:12.743489",
+    "is_active": true,
+    "name": "TAGANDOUGOU",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "2a4ea0e4-e87e-4b91-8c76-b1b1583a13aa",
+    "created_at": "2026-02-06T16:13:15.239440",
+    "updated_at": "2026-02-06T16:13:15.239442",
+    "is_active": true,
+    "name": "SINKOLO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "30135796-77a0-482d-ae1d-86a5addf1f95",
+    "created_at": "2026-02-06T16:13:15.957592",
+    "updated_at": "2026-02-06T16:13:15.957595",
+    "is_active": true,
+    "name": "OURIKELA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "eaa4b387-7152-459c-9bce-7279b6ab2c20",
+    "created_at": "2026-02-06T16:13:17.621622",
+    "updated_at": "2026-02-06T16:13:17.621624",
+    "is_active": true,
+    "name": "KARANGANA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "10c09a0e-f5d5-434e-a6db-f4504f7bec72",
+    "created_at": "2026-02-06T16:13:19.336547",
+    "updated_at": "2026-02-06T16:13:19.336549",
+    "is_active": true,
+    "name": "SANSO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "e8562cba-c498-410b-9efa-0de8b17aa7a8",
+    "created_at": "2026-02-06T16:13:20.505907",
+    "updated_at": "2026-02-06T16:13:20.505909",
+    "is_active": true,
+    "name": "YOGNOGO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "632ce16d-9398-4b29-9510-bd93d9dee353",
+    "created_at": "2026-02-06T16:13:21.357538",
+    "updated_at": "2026-02-06T16:13:21.357541",
+    "is_active": true,
+    "name": "DANOU",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "76612828-2aac-415e-bced-f9cee0dbc5c6",
+    "created_at": "2026-02-06T16:13:22.132133",
+    "updated_at": "2026-02-06T16:13:22.132135",
+    "is_active": true,
+    "name": "N'GOUNTJINA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "d27f427e-5515-4806-8c01-256ad9c8a986",
+    "created_at": "2026-02-06T16:13:23.262657",
+    "updated_at": "2026-02-06T16:13:23.262661",
+    "is_active": true,
+    "name": "FARAKO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "62f51a6c-286d-473e-bf4f-7b495377b54f",
+    "created_at": "2026-02-06T16:13:24.411671",
+    "updated_at": "2026-02-06T16:13:24.411673",
+    "is_active": true,
+    "name": "FAKOLA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "a5151fac-520f-4ed0-b59d-049511c78d28",
+    "created_at": "2026-02-06T16:13:26.066150",
+    "updated_at": "2026-02-06T16:13:26.066153",
+    "is_active": true,
+    "name": "FARAGOUARAN",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "7ffaf32a-9c0d-4944-b203-fd69be84c5bc",
+    "created_at": "2026-02-06T16:13:26.965811",
+    "updated_at": "2026-02-06T16:13:26.965814",
+    "is_active": true,
+    "name": "YALLANKORO SOLOBA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "abaa053b-1570-4453-ba89-30b46afe7cba",
+    "created_at": "2026-02-06T16:13:27.919064",
+    "updated_at": "2026-02-06T16:13:27.919067",
+    "is_active": true,
+    "name": "DEBELIN",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "badb4e76-54de-4a36-a30b-a7c996265fa9",
+    "created_at": "2026-02-06T16:13:28.539939",
+    "updated_at": "2026-02-06T16:13:28.539942",
+    "is_active": true,
+    "name": "KOLONDIEBA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "e79c1223-54c8-40fb-b9f2-163fe025957c",
+    "created_at": "2026-02-06T16:13:33.011084",
+    "updated_at": "2026-02-06T16:13:33.011086",
+    "is_active": true,
+    "name": "KEBILA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "8c781fa1-caba-4e1d-9408-a756a1acec2b",
+    "created_at": "2026-02-06T16:13:33.025742",
+    "updated_at": "2026-02-06T16:13:33.025744",
+    "is_active": true,
+    "name": "COMMUNE DE BOUGOUNI",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "affdd3d7-aea8-47eb-a9bc-26f884cb9da0",
+    "created_at": "2026-02-06T16:13:35.236943",
+    "updated_at": "2026-02-06T16:13:35.236945",
+    "is_active": true,
+    "name": "ZEGOUA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "a47ea0ee-a1ae-4b77-afc9-0b327a5ceac4",
+    "created_at": "2026-02-06T16:13:37.072817",
+    "updated_at": "2026-02-06T16:13:37.072820",
+    "is_active": true,
+    "name": "KOUMANKOU",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "72d4aadf-7f88-491b-8379-c06570f7230d",
+    "created_at": "2026-02-06T16:13:37.511047",
+    "updated_at": "2026-02-06T16:13:37.511051",
+    "is_active": true,
+    "name": "KIFFOSSO 1",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "e4d4cd23-c300-4b7e-bc12-f6e2ce78eb4a",
+    "created_at": "2026-02-06T16:13:39.431983",
+    "updated_at": "2026-02-06T16:13:39.431987",
+    "is_active": true,
+    "name": "ZEBALA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "b1be7b01-e094-40ec-a163-15d7b6a9113d",
+    "created_at": "2026-02-06T16:13:40.497520",
+    "updated_at": "2026-02-06T16:13:40.497523",
+    "is_active": true,
+    "name": "KOUMANTOU",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "79123971-80a6-42cf-bf28-8ca47fbd9dc4",
+    "created_at": "2026-02-06T16:13:43.940855",
+    "updated_at": "2026-02-06T16:13:43.940857",
+    "is_active": true,
+    "name": "KOUROUMA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "becce74c-afd4-4cca-9de5-c59b337f4959",
+    "created_at": "2026-02-06T16:13:44.657887",
+    "updated_at": "2026-02-06T16:13:44.657889",
+    "is_active": true,
+    "name": "NIANTAGA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "39f2d7a9-354c-4b97-80eb-0c0308f37bee",
+    "created_at": "2026-02-06T16:13:44.678051",
+    "updated_at": "2026-02-06T16:13:44.678054",
+    "is_active": true,
+    "name": "DOGONI",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "c16714f9-a3cd-447f-9f7a-5b56012044bf",
+    "created_at": "2026-02-06T16:13:46.126196",
+    "updated_at": "2026-02-06T16:13:46.126199",
+    "is_active": true,
+    "name": "KAPOLONDOUGOU",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "bfd6086e-fb81-491e-b7c1-e556cf95dcc8",
+    "created_at": "2026-02-06T16:13:47.788316",
+    "updated_at": "2026-02-06T16:13:47.788318",
+    "is_active": true,
+    "name": "KADIOLO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "c84227e8-f9b7-4209-aef8-b2b3e693d1b5",
+    "created_at": "2026-02-06T16:13:51.521107",
+    "updated_at": "2026-02-06T16:13:51.521109",
+    "is_active": true,
+    "name": "FAGUI",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "9b5c5826-413e-4004-84d8-bb043ad87836",
+    "created_at": "2026-02-06T16:13:51.535625",
+    "updated_at": "2026-02-06T16:13:51.535626",
+    "is_active": true,
+    "name": "FOUROU",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "3bb42934-be5b-4215-8cb4-7f1dc4cfdfa7",
+    "created_at": "2026-02-06T16:13:53.670179",
+    "updated_at": "2026-02-06T16:13:53.670181",
+    "is_active": true,
+    "name": "GOUDIE SOUGOUNA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "a404c2e5-3cee-434e-9c35-c6e91bfd8668",
+    "created_at": "2026-02-06T16:13:54.419347",
+    "updated_at": "2026-02-06T16:13:54.419349",
+    "is_active": true,
+    "name": "KOUMBIA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "3639ae8a-7b4c-40a1-824b-673029e317b6",
+    "created_at": "2026-02-06T16:13:55.808688",
+    "updated_at": "2026-02-06T16:13:55.808690",
+    "is_active": true,
+    "name": "KOUORO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "4f8f0a3c-721f-436a-93e8-a596e8d451ef",
+    "created_at": "2026-02-06T16:13:56.445934",
+    "updated_at": "2026-02-06T16:13:56.445937",
+    "is_active": true,
+    "name": "WOLA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "8d7d839a-791e-4f31-bfe5-085a9e7e0ae2",
+    "created_at": "2026-02-06T16:13:57.279424",
+    "updated_at": "2026-02-06T16:13:57.279426",
+    "is_active": true,
+    "name": "SERE MOUSSA ANI SAMOU DE SIEKOROLE",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "54d093f4-2491-4c71-ba06-3ce6c181dc70",
+    "created_at": "2026-02-06T16:13:59.060217",
+    "updated_at": "2026-02-06T16:13:59.060219",
+    "is_active": true,
+    "name": "SOKOURANI-MISSIRIKORO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "68c4155a-e6aa-47f5-99ce-e2336b5dedd5",
+    "created_at": "2026-02-06T16:13:59.407025",
+    "updated_at": "2026-02-06T16:13:59.407027",
+    "is_active": true,
+    "name": "KOUNIANA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "1c164808-0d6f-4033-8902-1e9ca8434dc4",
+    "created_at": "2026-02-06T16:13:59.765563",
+    "updated_at": "2026-02-06T16:13:59.765565",
+    "is_active": true,
+    "name": "NAMPE",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "05f57b81-25a2-4b6f-8ef9-10c599c1b2e4",
+    "created_at": "2026-02-06T16:14:00.354465",
+    "updated_at": "2026-02-06T16:14:00.354468",
+    "is_active": true,
+    "name": "DIOMATENE",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "3b7e45e4-2586-49de-b083-809b84aeacaa",
+    "created_at": "2026-02-06T16:14:00.695495",
+    "updated_at": "2026-02-06T16:14:00.695498",
+    "is_active": true,
+    "name": "MENAMBA 1",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "08167111-dccd-4ee7-861f-f59cd3136137",
+    "created_at": "2026-02-06T16:14:01.481625",
+    "updated_at": "2026-02-06T16:14:01.481627",
+    "is_active": true,
+    "name": "KABOILA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "2dcf2741-eae1-4a0d-b412-23da35445145",
+    "created_at": "2026-02-06T16:14:05.017074",
+    "updated_at": "2026-02-06T16:14:05.017076",
+    "is_active": true,
+    "name": "TEIMALA BANIMONOTIE",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "ab9a0efd-b152-4243-8167-1e6eb808f2fa",
+    "created_at": "2026-02-06T16:14:05.031366",
+    "updated_at": "2026-02-06T16:14:05.031367",
+    "is_active": true,
+    "name": "ZANGASSO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "91540afc-9065-430f-87c1-49fe6849cb17",
+    "created_at": "2026-02-06T16:14:07.042516",
+    "updated_at": "2026-02-06T16:14:07.042519",
+    "is_active": true,
+    "name": "BLADIE-TIEMALA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "ace2ee65-2d94-4bbc-b50b-8f149127fdc4",
+    "created_at": "2026-02-06T16:14:07.443386",
+    "updated_at": "2026-02-06T16:14:07.443388",
+    "is_active": true,
+    "name": "LOGOUANA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "ee6611b8-4257-402f-8aac-a9337203dbef",
+    "created_at": "2026-02-06T16:14:08.186785",
+    "updated_at": "2026-02-06T16:14:08.186787",
+    "is_active": true,
+    "name": "COMMUNE DE KOUTIALA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "2851eec1-79ce-4a95-83cb-d139832fab87",
+    "created_at": "2026-02-06T16:14:09.627083",
+    "updated_at": "2026-02-06T16:14:09.627085",
+    "is_active": true,
+    "name": "BLENDIO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "0eb545af-bac4-4468-ae76-82d5e9c92a6d",
+    "created_at": "2026-02-06T16:14:11.022122",
+    "updated_at": "2026-02-06T16:14:11.022128",
+    "is_active": true,
+    "name": "Sikasso",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "48be2ea7-4df9-4c20-9e66-62de1c8bbdd2",
+    "created_at": "2026-02-06T16:14:11.112818",
+    "updated_at": "2026-02-06T16:14:11.112820",
+    "is_active": true,
+    "name": "FINKOLO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "8c56f19d-078c-47c8-969c-c0c049b8d8a8",
+    "created_at": "2026-02-06T16:14:12.254732",
+    "updated_at": "2026-02-06T16:14:12.254734",
+    "is_active": true,
+    "name": "KLELA",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "1e6a99dd-beca-410e-938e-4257c9c3bf47",
+    "created_at": "2026-02-06T16:14:13.608074",
+    "updated_at": "2026-02-06T16:14:13.608077",
+    "is_active": true,
+    "name": "DANDERESSO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "6f99e762-ba85-4b07-bb63-87a73d564b5c",
+    "created_at": "2026-02-06T16:14:16.953415",
+    "updated_at": "2026-02-06T16:14:16.953418",
+    "is_active": true,
+    "name": "KOLOSSO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "0b7ef5d5-f17d-4b48-a2df-dde4601706c4",
+    "created_at": "2026-02-06T16:14:17.759412",
+    "updated_at": "2026-02-06T16:14:17.759414",
+    "is_active": true,
+    "name": "DIEDOUGOU",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "91447324-e785-4270-a432-0e2c6b89baed",
+    "created_at": "2026-02-06T16:14:18.318909",
+    "updated_at": "2026-02-06T16:14:18.318911",
+    "is_active": true,
+    "name": "KIGNAN",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "03574754-10a1-4564-b5b3-c8793a1960c8",
+    "created_at": "2026-02-06T16:14:19.993050",
+    "updated_at": "2026-02-06T16:14:19.993052",
+    "is_active": true,
+    "name": "N'GOLONIANASSO",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "f7ea7fda-16ae-4554-a556-b2df997a64bc",
+    "created_at": "2026-02-06T16:14:20.958598",
+    "updated_at": "2026-02-06T16:14:20.958601",
+    "is_active": true,
+    "name": "OUROUN",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "a63b70dc-29a4-4262-8c16-74e3637d322c",
+    "created_at": "2026-02-06T16:14:21.663219",
+    "updated_at": "2026-02-06T16:14:21.663221",
+    "is_active": true,
+    "name": "MISSENI",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "ac2337cb-0a61-48ee-bffa-7414e97f504c",
+    "created_at": "2026-02-06T16:14:23.974685",
+    "updated_at": "2026-02-06T16:14:23.974687",
+    "is_active": true,
+    "name": "ZANTIEBOUGOU",
+    "region_id": "63801725-77af-4148-9f1e-9a257b90ec32"
+  },
+  {
+    "id": "cd3fde92-e313-4a97-af8a-c3795bed5250",
+    "created_at": "2026-02-06T16:14:28.521251",
+    "updated_at": "2026-02-06T16:14:28.521254",
+    "is_active": true,
+    "name": "DEGNEKORO",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "463b856b-5a41-4cf7-bb21-7c4eb9ef3816",
+    "created_at": "2026-02-06T16:14:29.741355",
+    "updated_at": "2026-02-06T16:14:29.741357",
+    "is_active": true,
+    "name": "SIRAKOROLA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "b2e7682e-85ef-4718-98f4-f532fe6b28ce",
+    "created_at": "2026-02-06T16:14:36.296350",
+    "updated_at": "2026-02-06T16:14:36.296352",
+    "is_active": true,
+    "name": "DIAGO",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "41418b3b-f634-43ed-8be9-151e74d86744",
+    "created_at": "2026-02-06T16:14:36.312417",
+    "updated_at": "2026-02-06T16:14:36.312420",
+    "is_active": true,
+    "name": "KOLOKANI",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "dc59657a-128d-4052-87fb-4b700bf01318",
+    "created_at": "2026-02-06T16:14:41.927396",
+    "updated_at": "2026-02-06T16:14:41.927398",
+    "is_active": true,
+    "name": "SAGABALA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "5b495b71-c0e3-4997-8c06-5933c288b55f",
+    "created_at": "2026-02-06T16:14:41.942908",
+    "updated_at": "2026-02-06T16:14:41.942910",
+    "is_active": true,
+    "name": "NOUGA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "3c3c75cc-c0c7-435a-bfa3-c7bf0aa4600a",
+    "created_at": "2026-02-06T16:14:42.993823",
+    "updated_at": "2026-02-06T16:14:42.993826",
+    "is_active": true,
+    "name": "MINIDIAN",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "9c37086a-18b0-4ca0-be40-0071a403961d",
+    "created_at": "2026-02-06T16:14:45.800049",
+    "updated_at": "2026-02-06T16:14:45.800052",
+    "is_active": true,
+    "name": "KEMEKAFO",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "6f961640-c4f7-4f22-9c12-2f1195de3577",
+    "created_at": "2026-02-06T16:14:51.120596",
+    "updated_at": "2026-02-06T16:14:51.120600",
+    "is_active": true,
+    "name": "MORIBABOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "25667f59-1ac9-43ec-b06d-c197d9fb10cf",
+    "created_at": "2026-02-06T16:14:51.392747",
+    "updated_at": "2026-02-06T16:14:51.392751",
+    "is_active": true,
+    "name": "TIENFALA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "78d4fd54-2dfc-43b8-af88-4cb1366dcea0",
+    "created_at": "2026-02-06T16:14:52.801520",
+    "updated_at": "2026-02-06T16:14:52.801523",
+    "is_active": true,
+    "name": "JEKAFO",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "003d9c90-780d-47f2-b7a5-d5c3e050feb5",
+    "created_at": "2026-02-06T16:14:53.551454",
+    "updated_at": "2026-02-06T16:14:53.551456",
+    "is_active": true,
+    "name": "DIALAKORODJI",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "374fc61e-bf02-4d1a-9245-7d3f2bdd1866",
+    "created_at": "2026-02-06T16:14:53.727343",
+    "updated_at": "2026-02-06T16:14:53.727345",
+    "is_active": true,
+    "name": "DIEDOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "1fb9c891-dde7-4573-88f6-a74f157208cd",
+    "created_at": "2026-02-06T16:14:59.971873",
+    "updated_at": "2026-02-06T16:14:59.971880",
+    "is_active": true,
+    "name": "FALLOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "046e47fa-9326-4ddd-8886-3fb1911e939b",
+    "created_at": "2026-02-06T16:15:05.462175",
+    "updated_at": "2026-02-06T16:15:05.462177",
+    "is_active": true,
+    "name": "KOULA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "91dea026-a812-4451-917f-dc3ee100264c",
+    "created_at": "2026-02-06T16:15:10.488047",
+    "updated_at": "2026-02-06T16:15:10.488049",
+    "is_active": true,
+    "name": "DIOUMAN",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "0a0d49d8-bd00-482c-b144-d3552cda74fd",
+    "created_at": "2026-02-06T16:15:12.854765",
+    "updated_at": "2026-02-06T16:15:12.854767",
+    "is_active": true,
+    "name": "DOGOFRY",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "356e3fd3-11d8-4c92-9d35-f3ba88b441d0",
+    "created_at": "2026-02-06T16:15:16.601998",
+    "updated_at": "2026-02-06T16:15:16.602001",
+    "is_active": true,
+    "name": "NIAMANA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "88c47933-fa4f-4515-a5c1-42e335122bbf",
+    "created_at": "2026-02-06T16:15:22.756512",
+    "updated_at": "2026-02-06T16:15:22.756515",
+    "is_active": true,
+    "name": "TIORIBOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "c09438c5-3954-4e66-8165-0c0c347f6693",
+    "created_at": "2026-02-06T16:15:28.202232",
+    "updated_at": "2026-02-06T16:15:28.202235",
+    "is_active": true,
+    "name": "KARAN",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "a1bb3dfb-0bce-46d0-bc73-00ac63c826ef",
+    "created_at": "2026-02-06T16:15:32.719615",
+    "updated_at": "2026-02-06T16:15:32.719618",
+    "is_active": true,
+    "name": "DILLY",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "d82e2c8a-f7f0-4647-afc9-a9e23a658a89",
+    "created_at": "2026-02-06T16:15:41.319424",
+    "updated_at": "2026-02-06T16:15:41.319426",
+    "is_active": true,
+    "name": "BINKO",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "6ababd3b-ecfd-4d1f-b17b-90842eab8c49",
+    "created_at": "2026-02-06T16:15:45.822050",
+    "updated_at": "2026-02-06T16:15:45.822052",
+    "is_active": true,
+    "name": "KERELA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "c3bea1ac-7465-42ab-8681-e3000b0f5c32",
+    "created_at": "2026-02-06T16:15:47.414058",
+    "updated_at": "2026-02-06T16:15:47.414063",
+    "is_active": true,
+    "name": "BOUGOULA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "293bc431-718f-4168-9da4-d3d824e218c7",
+    "created_at": "2026-02-06T16:15:49.759676",
+    "updated_at": "2026-02-06T16:15:49.759680",
+    "is_active": true,
+    "name": "COMMUNE URBAINE DE KOULIKORO",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "db7f2e82-a57a-4e6b-8ce4-ae9a04e2e877",
+    "created_at": "2026-02-06T16:15:50.969087",
+    "updated_at": "2026-02-06T16:15:50.969090",
+    "is_active": true,
+    "name": "YELEKEBOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "ccdf4640-5bd4-47be-88c6-644e6b621ddc",
+    "created_at": "2026-02-06T16:15:54.778559",
+    "updated_at": "2026-02-06T16:15:54.778560",
+    "is_active": true,
+    "name": "KORONGA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "bc371053-21c9-41fb-a7e7-7538592686ac",
+    "created_at": "2026-02-06T16:15:57.045486",
+    "updated_at": "2026-02-06T16:15:57.045488",
+    "is_active": true,
+    "name": "SIBY",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "1be6f0a5-cd22-456e-bf28-528dd9c51774",
+    "created_at": "2026-02-06T16:16:01.381940",
+    "updated_at": "2026-02-06T16:16:01.381942",
+    "is_active": true,
+    "name": "OUELESSEBOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "a76cf640-4a24-433c-87bf-3f3618b9ea1a",
+    "created_at": "2026-02-06T16:16:06.872978",
+    "updated_at": "2026-02-06T16:16:06.872980",
+    "is_active": true,
+    "name": "BENKADI",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "a6be1abc-bc3e-4f14-b1bf-067bdfbfaa06",
+    "created_at": "2026-02-06T16:16:11.166440",
+    "updated_at": "2026-02-06T16:16:11.166442",
+    "is_active": true,
+    "name": "BANCOUMANA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "8ce89b21-f926-4cd5-872b-73fce0e43caf",
+    "created_at": "2026-02-06T16:16:14.353766",
+    "updated_at": "2026-02-06T16:16:14.353769",
+    "is_active": true,
+    "name": "SAFO",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "017a2f93-b54e-4638-9cbf-e6efac411b67",
+    "created_at": "2026-02-06T16:16:16.670632",
+    "updated_at": "2026-02-06T16:16:16.670634",
+    "is_active": true,
+    "name": "ZAN COULIBALY",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "1953cdcd-2984-40b6-be0a-c481d9f1ee30",
+    "created_at": "2026-02-06T16:16:19.291700",
+    "updated_at": "2026-02-06T16:16:19.291702",
+    "is_active": true,
+    "name": "BANAMBA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "dc7c6304-5adb-43df-a31f-3e7d0cd010fc",
+    "created_at": "2026-02-06T16:16:22.232385",
+    "updated_at": "2026-02-06T16:16:22.232389",
+    "is_active": true,
+    "name": "N'TJIBA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "0c7c95d7-4ed8-49ac-ae84-2acb44b666e5",
+    "created_at": "2026-02-06T16:16:27.727866",
+    "updated_at": "2026-02-06T16:16:27.727868",
+    "is_active": true,
+    "name": "DIO-GARE",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "56698a9c-86f6-4f04-871d-0cb79b01f14c",
+    "created_at": "2026-02-06T16:16:28.882552",
+    "updated_at": "2026-02-06T16:16:28.882554",
+    "is_active": true,
+    "name": "COMMUNE DE KATI",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "10516c12-645a-4ce0-82d4-b86bcd9b4d7d",
+    "created_at": "2026-02-06T16:16:30.539010",
+    "updated_at": "2026-02-06T16:16:30.539014",
+    "is_active": true,
+    "name": "MEGUETAN",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "8fde98f3-232e-42b6-812e-580e84fb7f9d",
+    "created_at": "2026-02-06T16:16:36.260232",
+    "updated_at": "2026-02-06T16:16:36.260234",
+    "is_active": true,
+    "name": "N'DLONDOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "0d071b24-dd6e-4ab2-a35d-0bba0bf3b4bc",
+    "created_at": "2026-02-06T16:16:38.712545",
+    "updated_at": "2026-02-06T16:16:38.712547",
+    "is_active": true,
+    "name": "KANIOGO",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "827fcafd-0665-4b37-bc93-109547621b9f",
+    "created_at": "2026-02-06T16:16:40.494512",
+    "updated_at": "2026-02-06T16:16:40.494514",
+    "is_active": true,
+    "name": "GUIHOYO",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "c0161c3e-cc3e-4537-a73b-2e2206e7500b",
+    "created_at": "2026-02-06T16:16:45.841335",
+    "updated_at": "2026-02-06T16:16:45.841337",
+    "is_active": true,
+    "name": "NGABACORO DROIT",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "2a416cf9-8950-41c7-9ed4-2baf0d9950a0",
+    "created_at": "2026-02-06T16:16:46.891551",
+    "updated_at": "2026-02-06T16:16:46.891553",
+    "is_active": true,
+    "name": "BANCO",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "2cff23a5-f65f-41be-801e-fd64a36e9964",
+    "created_at": "2026-02-06T16:16:52.469209",
+    "updated_at": "2026-02-06T16:16:52.469211",
+    "is_active": true,
+    "name": "ALLAHINA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "0202ed68-8428-4309-bee8-c23d658e1b1b",
+    "created_at": "2026-02-06T16:16:53.441703",
+    "updated_at": "2026-02-06T16:16:53.441705",
+    "is_active": true,
+    "name": "TIELE",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "734b437b-734c-493f-b415-4f5839cede4f",
+    "created_at": "2026-02-06T16:17:03.636618",
+    "updated_at": "2026-02-06T16:17:03.636620",
+    "is_active": true,
+    "name": "NONSSOMBOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "221a8a68-d8e3-49f6-9657-915164c30717",
+    "created_at": "2026-02-06T16:17:09.920381",
+    "updated_at": "2026-02-06T16:17:09.920383",
+    "is_active": true,
+    "name": "TENINDOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "c057ca87-ac62-4aa6-8f4d-6dbb99e034b7",
+    "created_at": "2026-02-06T16:17:12.554841",
+    "updated_at": "2026-02-06T16:17:12.554843",
+    "is_active": true,
+    "name": "MADINA SACKO",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "3bb93c45-fdf3-40b4-a6e5-5e80a46deaba",
+    "created_at": "2026-02-06T16:17:20.873365",
+    "updated_at": "2026-02-06T16:17:20.873369",
+    "is_active": true,
+    "name": "MASSIGUI",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "4a9e7514-5b40-4fe7-8d94-3d6484c23041",
+    "created_at": "2026-02-06T16:17:29.660499",
+    "updated_at": "2026-02-06T16:17:29.660502",
+    "is_active": true,
+    "name": "GUIRE",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "dda002ea-f7a6-4323-aed9-2b6d1e149f38",
+    "created_at": "2026-02-06T16:17:32.990265",
+    "updated_at": "2026-02-06T16:17:32.990268",
+    "is_active": true,
+    "name": "SANANKORO DJITOUMOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "08a03e53-e21d-4344-89bc-59bd429b34db",
+    "created_at": "2026-02-06T16:17:36.721424",
+    "updated_at": "2026-02-06T16:17:36.721426",
+    "is_active": true,
+    "name": "DOUMBA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "3c37302b-f088-4fc8-89ef-cc2bfb30deb6",
+    "created_at": "2026-02-06T16:17:38.350612",
+    "updated_at": "2026-02-06T16:17:38.350615",
+    "is_active": true,
+    "name": "DINANDOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "72d79a53-efb6-4b75-af8f-38b6e2ccfc46",
+    "created_at": "2026-02-06T16:17:44.673987",
+    "updated_at": "2026-02-06T16:17:44.673989",
+    "is_active": true,
+    "name": "NIANTJILA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "514fe1c7-9bc6-4f8a-9f30-35f51eef2199",
+    "created_at": "2026-02-06T16:17:46.159260",
+    "updated_at": "2026-02-06T16:17:46.159262",
+    "is_active": true,
+    "name": "MANDE",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "5223e825-4cca-4ec8-9d41-c66538a08a14",
+    "created_at": "2026-02-06T16:17:50.452194",
+    "updated_at": "2026-02-06T16:17:50.452198",
+    "is_active": true,
+    "name": "DOUBABOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "f08ca32d-b7ab-4f06-ab28-01404ab92389",
+    "created_at": "2026-02-06T16:17:52.714982",
+    "updated_at": "2026-02-06T16:17:52.714984",
+    "is_active": true,
+    "name": "SEBETE",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "c72d59f6-c621-41b5-8533-fc55d00411db",
+    "created_at": "2026-02-06T16:17:53.973867",
+    "updated_at": "2026-02-06T16:17:53.973871",
+    "is_active": true,
+    "name": "DIEBE",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "d1d33225-68cf-4830-a980-b0286502df07",
+    "created_at": "2026-02-06T16:17:54.858061",
+    "updated_at": "2026-02-06T16:17:54.858063",
+    "is_active": true,
+    "name": "BOSSOFALA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "67af4765-8fcc-4dbd-9061-c452a422f8d8",
+    "created_at": "2026-02-06T16:17:57.448034",
+    "updated_at": "2026-02-06T16:17:57.448036",
+    "is_active": true,
+    "name": "NIAGADINA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "81d20c65-fd2c-4128-bca5-9108a3428662",
+    "created_at": "2026-02-06T16:17:59.256859",
+    "updated_at": "2026-02-06T16:17:59.256862",
+    "is_active": true,
+    "name": "N'GOLOBOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "85184bb3-44d6-4338-b349-8caccaac7e40",
+    "created_at": "2026-02-06T16:18:05.994663",
+    "updated_at": "2026-02-06T16:18:05.994665",
+    "is_active": true,
+    "name": "BAGUINEDA CAMP",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "8c646d1c-d49a-4151-b50d-b250b9304323",
+    "created_at": "2026-02-06T16:18:13.603825",
+    "updated_at": "2026-02-06T16:18:13.603829",
+    "is_active": true,
+    "name": "BORON",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "a22d1fb9-ec15-4fe3-8243-048ba13a8627",
+    "created_at": "2026-02-06T16:18:21.223812",
+    "updated_at": "2026-02-06T16:18:21.223815",
+    "is_active": true,
+    "name": "OUOLODO",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "8bbba3ec-89b4-44b7-b645-97b87dd3ff46",
+    "created_at": "2026-02-06T16:18:24.305848",
+    "updated_at": "2026-02-06T16:18:24.305851",
+    "is_active": true,
+    "name": "TOUGOUNI",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "fd5e65a0-5f9b-4e70-833a-619f6f344292",
+    "created_at": "2026-02-06T16:18:28.893863",
+    "updated_at": "2026-02-06T16:18:28.893865",
+    "is_active": true,
+    "name": "DOMBILA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "4042a6a8-5d38-47d2-bd0c-a86a1c8b68de",
+    "created_at": "2026-02-06T16:18:31.796149",
+    "updated_at": "2026-02-06T16:18:31.796153",
+    "is_active": true,
+    "name": "DUGUWOLOWULA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "129e7b55-b369-45a1-8856-46e65ea1ad62",
+    "created_at": "2026-02-06T16:18:36.426464",
+    "updated_at": "2026-02-06T16:18:36.426466",
+    "is_active": true,
+    "name": "MASSANTOLA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "586c7e1b-2683-481f-bc72-44a6904073ae",
+    "created_at": "2026-02-06T16:18:45.653144",
+    "updated_at": "2026-02-06T16:18:45.653146",
+    "is_active": true,
+    "name": "TOUKOROBA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "f2ad251c-bdbc-4ada-b405-cfa99f498bde",
+    "created_at": "2026-02-06T16:18:48.384516",
+    "updated_at": "2026-02-06T16:18:48.384518",
+    "is_active": true,
+    "name": "SEBEKORO 1",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "ce332b91-1ead-410e-8010-2382a786e428",
+    "created_at": "2026-02-06T16:18:52.833636",
+    "updated_at": "2026-02-06T16:18:52.833639",
+    "is_active": true,
+    "name": "KILIDOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "03be0e6c-2630-4d66-b2fe-8cea549b1cfd",
+    "created_at": "2026-02-06T16:18:56.291043",
+    "updated_at": "2026-02-06T16:18:56.291046",
+    "is_active": true,
+    "name": "TIAKADOUGOU DIALAKORO",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "7d8a2d51-19cd-46eb-8594-ef17473e7dff",
+    "created_at": "2026-02-06T16:18:57.556020",
+    "updated_at": "2026-02-06T16:18:57.556022",
+    "is_active": true,
+    "name": "OUAGADOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "b710985f-97dd-4878-8fa9-79cbf05e6730",
+    "created_at": "2026-02-06T16:19:00.064200",
+    "updated_at": "2026-02-06T16:19:00.064202",
+    "is_active": true,
+    "name": "SANANKOROBA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "ede9e438-6d99-4705-ae08-40758d11cac2",
+    "created_at": "2026-02-06T16:19:04.274492",
+    "updated_at": "2026-02-06T16:19:04.274494",
+    "is_active": true,
+    "name": "KAMBILA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "f1d7df96-f899-4a68-9223-332e715e2297",
+    "created_at": "2026-02-06T16:19:06.678364",
+    "updated_at": "2026-02-06T16:19:06.678366",
+    "is_active": true,
+    "name": "TOUBACORO",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "f97f829a-14d6-461e-bff9-1b11603bea55",
+    "created_at": "2026-02-06T16:19:09.971155",
+    "updated_at": "2026-02-06T16:19:09.971157",
+    "is_active": true,
+    "name": "NARA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "043206e1-898d-40fd-8c3c-1f330f005d1b",
+    "created_at": "2026-02-06T16:19:17.034552",
+    "updated_at": "2026-02-06T16:19:17.034554",
+    "is_active": true,
+    "name": "NARENA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "9ba3daf3-1e57-4b93-93a6-6816f23ecfcc",
+    "created_at": "2026-02-06T16:19:18.719143",
+    "updated_at": "2026-02-06T16:19:18.719146",
+    "is_active": true,
+    "name": "NONKON",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "d55a3797-4969-4031-9193-0cc7bb1406bc",
+    "created_at": "2026-02-06T16:19:26.453588",
+    "updated_at": "2026-02-06T16:19:26.453593",
+    "is_active": true,
+    "name": "MOUNTOUGOULA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "38b60a7d-852e-4d5e-916a-95fde37bd060",
+    "created_at": "2026-02-06T16:19:31.999764",
+    "updated_at": "2026-02-06T16:19:31.999766",
+    "is_active": true,
+    "name": "KALABANCORO",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "1d4307b5-fb54-43c1-bc32-f11f94b4fcb6",
+    "created_at": "2026-02-06T16:19:33.543091",
+    "updated_at": "2026-02-06T16:19:33.543093",
+    "is_active": true,
+    "name": "NYAMINA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "d2eb7438-a029-4eea-b7fb-2fbee407c5be",
+    "created_at": "2026-02-06T16:19:42.577335",
+    "updated_at": "2026-02-06T16:19:42.577337",
+    "is_active": true,
+    "name": "NIOUMAMAKANA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "318f31f1-fbe6-490b-87fe-5338f606aef5",
+    "created_at": "2026-02-06T16:19:45.009002",
+    "updated_at": "2026-02-06T16:19:45.009004",
+    "is_active": true,
+    "name": "BALAN BAKANA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "e6c02431-95df-49d8-b4ce-597405d5983f",
+    "created_at": "2026-02-06T16:19:45.916497",
+    "updated_at": "2026-02-06T16:19:45.916499",
+    "is_active": true,
+    "name": "Koulikoro",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "c75298ee-1167-4094-90ee-4c2db51501a1",
+    "created_at": "2026-02-06T16:19:46.044453",
+    "updated_at": "2026-02-06T16:19:46.044455",
+    "is_active": true,
+    "name": "DOLENDOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "4a0104fc-cf28-49c6-8102-881ff5faf379",
+    "created_at": "2026-02-06T16:19:47.677360",
+    "updated_at": "2026-02-06T16:19:47.677362",
+    "is_active": true,
+    "name": "DIALAKOROBA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "39d4fc6d-3594-4d4c-a3e2-f2b23f51c2ef",
+    "created_at": "2026-02-06T16:19:52.159434",
+    "updated_at": "2026-02-06T16:19:52.159436",
+    "is_active": true,
+    "name": "KIBAN",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "79add4e8-a997-4a8d-af89-c951c71a627b",
+    "created_at": "2026-02-06T16:19:52.989583",
+    "updated_at": "2026-02-06T16:19:52.989585",
+    "is_active": true,
+    "name": "WACORO",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "952860c3-49cc-4885-a992-704ca23f618c",
+    "created_at": "2026-02-06T16:19:57.322624",
+    "updated_at": "2026-02-06T16:19:57.322629",
+    "is_active": true,
+    "name": "N'GOURABA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "51ab96e8-7cbf-47aa-a43e-bdc02679fb04",
+    "created_at": "2026-02-06T16:20:04.788931",
+    "updated_at": "2026-02-06T16:20:04.788933",
+    "is_active": true,
+    "name": "KALIFABOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "3f95a61a-464b-416f-a0fe-7ba45d6a6c60",
+    "created_at": "2026-02-06T16:20:04.804596",
+    "updated_at": "2026-02-06T16:20:04.804599",
+    "is_active": true,
+    "name": "DABO",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "ce39b457-e973-45e7-8356-43dc12b2e5ec",
+    "created_at": "2026-02-06T16:20:07.181572",
+    "updated_at": "2026-02-06T16:20:07.181574",
+    "is_active": true,
+    "name": "FARABA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "8c063e15-15a6-4cae-9105-3a7125cf701e",
+    "created_at": "2026-02-06T16:20:11.622993",
+    "updated_at": "2026-02-06T16:20:11.622995",
+    "is_active": true,
+    "name": "DOGODOUMAN",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "bb35db7e-1bc2-4983-bf7e-c947f1d8c844",
+    "created_at": "2026-02-06T16:20:12.469689",
+    "updated_at": "2026-02-06T16:20:12.469691",
+    "is_active": true,
+    "name": "NANGOLA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "b67eac65-2201-4e67-9b01-ee3a6c64520d",
+    "created_at": "2026-02-06T16:20:15.287228",
+    "updated_at": "2026-02-06T16:20:15.287230",
+    "is_active": true,
+    "name": "N'GARADOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "1cec9821-849f-4064-9732-0b0ad7aadfb8",
+    "created_at": "2026-02-06T16:20:21.719584",
+    "updated_at": "2026-02-06T16:20:21.719586",
+    "is_active": true,
+    "name": "SANGAREBOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "8bb5fd47-d775-48e0-bdcd-11128ceecb58",
+    "created_at": "2026-02-06T16:20:21.903398",
+    "updated_at": "2026-02-06T16:20:21.903401",
+    "is_active": true,
+    "name": "NON ENCORE AFFECTE",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "6f63ad36-f186-4527-a274-2a8bf0e007aa",
+    "created_at": "2026-02-06T16:20:22.810975",
+    "updated_at": "2026-02-06T16:20:22.810978",
+    "is_active": true,
+    "name": "GUEGNEKA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "327bc8b5-d2ff-446a-a70d-e405c424089f",
+    "created_at": "2026-02-06T16:20:25.540384",
+    "updated_at": "2026-02-06T16:20:25.540386",
+    "is_active": true,
+    "name": "KALADOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "642bdf53-15b4-4265-a39b-ecf17f797168",
+    "created_at": "2026-02-06T16:20:31.806836",
+    "updated_at": "2026-02-06T16:20:31.806838",
+    "is_active": true,
+    "name": "DJIDIENI",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "58fc6821-a71c-402b-bedf-3a6b5805b8af",
+    "created_at": "2026-02-06T16:20:43.414857",
+    "updated_at": "2026-02-06T16:20:43.414859",
+    "is_active": true,
+    "name": "DABAN",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "1ffa3ac3-6533-4cf5-8c6c-6236d88c0160",
+    "created_at": "2026-02-06T16:20:46.675076",
+    "updated_at": "2026-02-06T16:20:46.675078",
+    "is_active": true,
+    "name": "KOUROUBA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "9ce90cc5-2b78-4bf2-b715-aaa530734427",
+    "created_at": "2026-02-06T16:20:48.661971",
+    "updated_at": "2026-02-06T16:20:48.661973",
+    "is_active": true,
+    "name": "SELEFOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "75cf7fc8-8c5e-439c-87f4-94329860eef6",
+    "created_at": "2026-02-06T16:20:49.404002",
+    "updated_at": "2026-02-06T16:20:49.404004",
+    "is_active": true,
+    "name": "GUENEIBE",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "13982a7e-cdea-4343-9479-a71ac6115346",
+    "created_at": "2026-02-06T16:20:52.048203",
+    "updated_at": "2026-02-06T16:20:52.048205",
+    "is_active": true,
+    "name": "SOBRA",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "ca951625-75d6-48e8-8750-5fab462e0587",
+    "created_at": "2026-02-06T16:20:54.602920",
+    "updated_at": "2026-02-06T16:20:54.602922",
+    "is_active": true,
+    "name": "MARAMANDOUGOU",
+    "region_id": "536f9bac-82f9-48e6-9c07-9768245c7031"
+  },
+  {
+    "id": "2d8c1657-9664-42cd-849f-42db369c219c",
+    "created_at": "2026-02-06T16:20:58.996071",
+    "updated_at": "2026-02-06T16:20:58.996074",
+    "is_active": true,
+    "name": "INEKAR",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "93b7816b-07dd-46db-83f5-178394256272",
+    "created_at": "2026-02-06T16:21:00.035028",
+    "updated_at": "2026-02-06T16:21:00.035030",
+    "is_active": true,
+    "name": "TEMERA",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "9be3e902-0aaa-4706-b79a-1584cebe442a",
+    "created_at": "2026-02-06T16:21:05.730069",
+    "updated_at": "2026-02-06T16:21:05.730071",
+    "is_active": true,
+    "name": "TALATAYE",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "d965db6f-58bf-4204-90c0-14460612772a",
+    "created_at": "2026-02-06T16:21:09.875835",
+    "updated_at": "2026-02-06T16:21:09.875837",
+    "is_active": true,
+    "name": "OUATTAGOUNA",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "4c9bbe36-2ce7-4ca9-9bc0-b92dd66b7e0a",
+    "created_at": "2026-02-06T16:21:16.115114",
+    "updated_at": "2026-02-06T16:21:16.115118",
+    "is_active": true,
+    "name": "TABOYE",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "fc038a72-e1b0-4ecc-86fd-54c8753b518c",
+    "created_at": "2026-02-06T16:21:20.404197",
+    "updated_at": "2026-02-06T16:21:20.404199",
+    "is_active": true,
+    "name": "BOURRA",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "1359e34e-d6ff-40a2-8a74-442b77204c06",
+    "created_at": "2026-02-06T16:21:26.074998",
+    "updated_at": "2026-02-06T16:21:26.075000",
+    "is_active": true,
+    "name": "ANCHAWADI",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "39a255b8-c4ba-4af5-ada5-2202c93c6a7a",
+    "created_at": "2026-02-06T16:21:34.571095",
+    "updated_at": "2026-02-06T16:21:34.571097",
+    "is_active": true,
+    "name": "BOUREM",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "7bb49477-8bfa-4a7b-9a5f-df85e5bc2df5",
+    "created_at": "2026-02-06T16:21:41.138760",
+    "updated_at": "2026-02-06T16:21:41.138762",
+    "is_active": true,
+    "name": "MENAKA",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "6e7f5dd3-d4f0-444c-b5f2-d32c0adc53fb",
+    "created_at": "2026-02-06T16:21:42.935832",
+    "updated_at": "2026-02-06T16:21:42.935835",
+    "is_active": true,
+    "name": "N'TILLIT",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "1ac6dcd4-6de3-4dca-9bfd-7f2e09fc17dc",
+    "created_at": "2026-02-06T16:21:49.348722",
+    "updated_at": "2026-02-06T16:21:49.348724",
+    "is_active": true,
+    "name": "TARKINT",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "e5a10426-2b4e-46d1-a4fd-ef21ec7205d1",
+    "created_at": "2026-02-06T16:21:56.652835",
+    "updated_at": "2026-02-06T16:21:56.652837",
+    "is_active": true,
+    "name": "BARA",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "66e3e489-5887-4fc9-95c9-7ad2a2ccdb82",
+    "created_at": "2026-02-06T16:22:00.310197",
+    "updated_at": "2026-02-06T16:22:00.310199",
+    "is_active": true,
+    "name": "Gao",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "338c782c-4362-4217-a323-6bfccbd58e88",
+    "created_at": "2026-02-06T16:22:00.476485",
+    "updated_at": "2026-02-06T16:22:00.476488",
+    "is_active": true,
+    "name": "ANSONGO",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "9e081b2b-98fa-4b2d-996d-a4e0246be03d",
+    "created_at": "2026-02-06T16:22:04.603109",
+    "updated_at": "2026-02-06T16:22:04.603111",
+    "is_active": true,
+    "name": "GABERO",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "736574e9-6071-40f1-9983-6cdcdc018bc0",
+    "created_at": "2026-02-06T16:22:10.463386",
+    "updated_at": "2026-02-06T16:22:10.463389",
+    "is_active": true,
+    "name": "TIN HAMA",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "5f7252ca-058f-4dac-917b-4e6f68f062e3",
+    "created_at": "2026-02-06T16:22:13.279615",
+    "updated_at": "2026-02-06T16:22:13.279618",
+    "is_active": true,
+    "name": "SONI ALI BER",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "16a569e1-f7e2-43f1-988f-f9a73f0b8ffa",
+    "created_at": "2026-02-06T16:22:21.059881",
+    "updated_at": "2026-02-06T16:22:21.059883",
+    "is_active": true,
+    "name": "ANDERAMBOUKANE",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "6e2ad9ed-110e-48a6-96f9-38b5fb1b1fe1",
+    "created_at": "2026-02-06T16:22:22.888098",
+    "updated_at": "2026-02-06T16:22:22.888101",
+    "is_active": true,
+    "name": "GAO",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "81d8e18f-94fc-4ccf-b930-8dc735f8380a",
+    "created_at": "2026-02-06T16:22:23.039675",
+    "updated_at": "2026-02-06T16:22:23.039677",
+    "is_active": true,
+    "name": "COMMUNE DE GAO",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "64e41bc5-4a89-4b56-969b-4b17e31ea42d",
+    "created_at": "2026-02-06T16:22:24.450165",
+    "updated_at": "2026-02-06T16:22:24.450167",
+    "is_active": true,
+    "name": "TIDERMENE",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "6f14ba8a-e444-4816-b341-71178882a71d",
+    "created_at": "2026-02-06T16:22:25.444538",
+    "updated_at": "2026-02-06T16:22:25.444540",
+    "is_active": true,
+    "name": "TILEMSI",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "ecf19034-b766-419a-9feb-8dd1e97db40f",
+    "created_at": "2026-02-06T16:22:34.524720",
+    "updated_at": "2026-02-06T16:22:34.524722",
+    "is_active": true,
+    "name": "NON AFFECTE",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "d7e91945-9fad-4fc4-b99e-c8c55fe02b57",
+    "created_at": "2026-02-06T16:22:56.461368",
+    "updated_at": "2026-02-06T16:22:56.461370",
+    "is_active": true,
+    "name": "BAMBA",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "e8cfba92-2ca7-4098-abc6-a0bef15e2606",
+    "created_at": "2026-02-06T16:23:04.632743",
+    "updated_at": "2026-02-06T16:23:04.632745",
+    "is_active": true,
+    "name": "GOUNZOUREYE",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "5b1f18a8-58b5-4ea8-b1ab-7c62d2dc92e1",
+    "created_at": "2026-02-06T16:23:09.444769",
+    "updated_at": "2026-02-06T16:23:09.444772",
+    "is_active": true,
+    "name": "TESSIT",
+    "region_id": "f150031b-d67c-48bd-93c9-0525e300ee99"
+  },
+  {
+    "id": "68163eec-aadf-4e30-b078-28b9e3ed5ff6",
+    "created_at": "2026-02-06T16:23:14.691668",
+    "updated_at": "2026-02-06T16:23:14.691670",
+    "is_active": true,
+    "name": "DOUENTZA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "d832f413-5e27-4736-becc-8f285b911b81",
+    "created_at": "2026-02-06T16:23:15.589607",
+    "updated_at": "2026-02-06T16:23:15.589610",
+    "is_active": true,
+    "name": "MONDORO",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "8ef13eaf-2f64-4558-9759-9bf60f645ad6",
+    "created_at": "2026-02-06T16:23:20.903304",
+    "updated_at": "2026-02-06T16:23:20.903307",
+    "is_active": true,
+    "name": "KERENA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "1a3f9a2c-4637-465d-a4c5-2ac754bf262d",
+    "created_at": "2026-02-06T16:23:21.505989",
+    "updated_at": "2026-02-06T16:23:21.505990",
+    "is_active": true,
+    "name": "DALLAH",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "0e734c33-ae2d-4dd9-a362-161f20beced2",
+    "created_at": "2026-02-06T16:23:25.836681",
+    "updated_at": "2026-02-06T16:23:25.836683",
+    "is_active": true,
+    "name": "DOUGOUTENE II",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "854590a7-95ce-45ff-a6fa-b9f9240b5219",
+    "created_at": "2026-02-06T16:23:31.119051",
+    "updated_at": "2026-02-06T16:23:31.119054",
+    "is_active": true,
+    "name": "OURO-GUIRE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "93535e84-7f57-40d1-8bb5-dec6a98c0dad",
+    "created_at": "2026-02-06T16:23:33.685985",
+    "updated_at": "2026-02-06T16:23:33.685989",
+    "is_active": true,
+    "name": "DIANVELY",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "1508860c-2541-4469-bb8a-007d7bacc656",
+    "created_at": "2026-02-06T16:23:35.435609",
+    "updated_at": "2026-02-06T16:23:35.435613",
+    "is_active": true,
+    "name": "DANDOUGOU FAKALA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "1bb3c718-6e47-44c5-b341-17e7e366b7c3",
+    "created_at": "2026-02-06T16:23:37.745278",
+    "updated_at": "2026-02-06T16:23:37.745281",
+    "is_active": true,
+    "name": "KOULOGON HABBE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "c57e22a3-eb88-4343-ac8a-7e60ad6dee35",
+    "created_at": "2026-02-06T16:23:41.368182",
+    "updated_at": "2026-02-06T16:23:41.368184",
+    "is_active": true,
+    "name": "DIANKABOU",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "300f3fa1-3f73-4cc9-b161-2864d65126f7",
+    "created_at": "2026-02-06T16:23:47.187073",
+    "updated_at": "2026-02-06T16:23:47.187077",
+    "is_active": true,
+    "name": "BIMBERE TAMA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "1bc99b2b-046d-444e-84d9-76ec102b6e1f",
+    "created_at": "2026-02-06T16:23:50.580824",
+    "updated_at": "2026-02-06T16:23:50.580828",
+    "is_active": true,
+    "name": "KOPORO PEN",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "7dc3d9a2-e27e-4912-92d9-716d40755a8f",
+    "created_at": "2026-02-06T16:23:55.158395",
+    "updated_at": "2026-02-06T16:23:55.158399",
+    "is_active": true,
+    "name": "DIAKA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "836d73e5-3b59-4d2b-b0fc-3a8b6516c99c",
+    "created_at": "2026-02-06T16:24:12.012066",
+    "updated_at": "2026-02-06T16:24:12.012074",
+    "is_active": true,
+    "name": "TOGORO-KOTIA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "cace40c4-9bb7-455a-a086-a748d47cce9b",
+    "created_at": "2026-02-06T16:24:19.031788",
+    "updated_at": "2026-02-06T16:24:19.031795",
+    "is_active": true,
+    "name": "HAIRE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "f3392533-3559-4bf4-aa9c-8bd05c21dbad",
+    "created_at": "2026-02-06T16:24:38.538626",
+    "updated_at": "2026-02-06T16:24:38.538633",
+    "is_active": true,
+    "name": "N'DODJIGA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "67d34fbb-836d-457e-b323-2105ba46b445",
+    "created_at": "2026-02-06T16:24:55.373671",
+    "updated_at": "2026-02-06T16:24:55.373677",
+    "is_active": true,
+    "name": "DOUROU",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "ce47a0b1-07ad-4678-8d43-160e35b25810",
+    "created_at": "2026-02-06T16:25:01.709923",
+    "updated_at": "2026-02-06T16:25:01.709925",
+    "is_active": true,
+    "name": "KASSA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "6af6fbff-1635-4066-a3bb-71d28723ed59",
+    "created_at": "2026-02-06T16:25:04.902818",
+    "updated_at": "2026-02-06T16:25:04.902820",
+    "is_active": true,
+    "name": "LESSAGOU HABBE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "d0df47e4-5d4e-4601-ba12-7f31b3f6202d",
+    "created_at": "2026-02-06T16:25:10.095748",
+    "updated_at": "2026-02-06T16:25:10.095751",
+    "is_active": true,
+    "name": "GANDAMIA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "2eef388b-7f58-4208-b0bf-45c4d5abaa2e",
+    "created_at": "2026-02-06T16:25:11.310115",
+    "updated_at": "2026-02-06T16:25:11.310117",
+    "is_active": true,
+    "name": "SANGHA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "b60edd05-de03-4f2c-93fe-ca27212123fd",
+    "created_at": "2026-02-06T16:25:24.982224",
+    "updated_at": "2026-02-06T16:25:24.982227",
+    "is_active": true,
+    "name": "TENENKOU",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "744888fc-0d19-4dc8-8f86-a437164d4094",
+    "created_at": "2026-02-06T16:25:25.165243",
+    "updated_at": "2026-02-06T16:25:25.165246",
+    "is_active": true,
+    "name": "MADIAMA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "23d9a7ba-131e-4548-962b-dbfa758f5200",
+    "created_at": "2026-02-06T16:25:27.077418",
+    "updated_at": "2026-02-06T16:25:27.077421",
+    "is_active": true,
+    "name": "FAKALA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "b8b53206-a76c-4ca9-9e89-cef99eeb9591",
+    "created_at": "2026-02-06T16:25:37.718842",
+    "updated_at": "2026-02-06T16:25:37.718845",
+    "is_active": true,
+    "name": "NON ENCORE AFFECTE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "feba2253-b744-44d5-b2cd-f005ccf30cc9",
+    "created_at": "2026-02-06T16:25:38.232309",
+    "updated_at": "2026-02-06T16:25:38.232313",
+    "is_active": true,
+    "name": "KENDIE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "f21e4ac7-5489-42d9-b86c-a552f30f5594",
+    "created_at": "2026-02-06T16:25:48.408735",
+    "updated_at": "2026-02-06T16:25:48.408737",
+    "is_active": true,
+    "name": "KOUBELWEL KOUNDIA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "ceac730f-5b56-4e07-b70c-282079c11a50",
+    "created_at": "2026-02-06T16:25:52.291952",
+    "updated_at": "2026-02-06T16:25:52.291957",
+    "is_active": true,
+    "name": "KOPOROKENDIE NA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "623d2c5d-484f-4f15-8fb1-077f1aee517a",
+    "created_at": "2026-02-06T16:25:59.436044",
+    "updated_at": "2026-02-06T16:25:59.436048",
+    "is_active": true,
+    "name": "DIMBAL HABBE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "d68c759f-12a8-4941-8007-83d7a332e84c",
+    "created_at": "2026-02-06T16:26:06.309376",
+    "updated_at": "2026-02-06T16:26:06.309379",
+    "is_active": true,
+    "name": "BASSIROU",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "2b63eebf-76f7-4725-9198-fb71e4dfc7fe",
+    "created_at": "2026-02-06T16:26:07.252729",
+    "updated_at": "2026-02-06T16:26:07.252733",
+    "is_active": true,
+    "name": "DIAMNATI",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "cc3f57c9-87f9-428d-a5ea-f01eeef8618a",
+    "created_at": "2026-02-06T16:26:10.226733",
+    "updated_at": "2026-02-06T16:26:10.226736",
+    "is_active": true,
+    "name": "DEBERE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "ebc344b5-8ae8-47d3-945e-d1c46697c6a9",
+    "created_at": "2026-02-06T16:26:11.713231",
+    "updated_at": "2026-02-06T16:26:11.713234",
+    "is_active": true,
+    "name": "DINANGOUROU",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "1e438363-b500-48f0-b84e-1adec73680d5",
+    "created_at": "2026-02-06T16:26:16.954490",
+    "updated_at": "2026-02-06T16:26:16.954494",
+    "is_active": true,
+    "name": "OURO ARDO",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "796f1598-5998-44d3-8ba2-ff5646e24f58",
+    "created_at": "2026-02-06T16:26:24.658068",
+    "updated_at": "2026-02-06T16:26:24.658074",
+    "is_active": true,
+    "name": "FEMAYE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "886aea2e-848f-4d40-9f44-f4d422c9457c",
+    "created_at": "2026-02-06T16:26:27.949653",
+    "updated_at": "2026-02-06T16:26:27.949656",
+    "is_active": true,
+    "name": "SIO",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "c44a2443-0cc7-406c-bc74-5451520dee97",
+    "created_at": "2026-02-06T16:26:34.835938",
+    "updated_at": "2026-02-06T16:26:34.835942",
+    "is_active": true,
+    "name": "DOUGOUTENE I",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "50d94d4e-2614-4f87-82c0-6204ae272486",
+    "created_at": "2026-02-06T16:26:39.701256",
+    "updated_at": "2026-02-06T16:26:39.701258",
+    "is_active": true,
+    "name": "KOUNARI",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "0e7c126d-0294-4b16-b525-92aa4b48c0be",
+    "created_at": "2026-02-06T16:26:46.927758",
+    "updated_at": "2026-02-06T16:26:46.927761",
+    "is_active": true,
+    "name": "KOUBAYE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "d2e09759-ffd2-4f18-86b0-eb518ccd46ad",
+    "created_at": "2026-02-06T16:26:48.811869",
+    "updated_at": "2026-02-06T16:26:48.811871",
+    "is_active": true,
+    "name": "DOUCOUMBO",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "60308157-e978-414e-86cd-ec3717d1b3d0",
+    "created_at": "2026-02-06T16:26:56.081169",
+    "updated_at": "2026-02-06T16:26:56.081171",
+    "is_active": true,
+    "name": "TIMIRI",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "e58b65c7-0d53-4549-917c-97f8fa223337",
+    "created_at": "2026-02-06T16:27:03.401146",
+    "updated_at": "2026-02-06T16:27:03.401149",
+    "is_active": true,
+    "name": "WADOUBA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "5ffb686b-c702-42fc-978f-979b19800b38",
+    "created_at": "2026-02-06T16:27:16.360981",
+    "updated_at": "2026-02-06T16:27:16.360987",
+    "is_active": true,
+    "name": "ONDOUGOU",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "94c49d80-62e7-433f-99cb-4edff84b14f9",
+    "created_at": "2026-02-06T16:27:20.708774",
+    "updated_at": "2026-02-06T16:27:20.708780",
+    "is_active": true,
+    "name": "SOYE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "bc28d5db-8f8c-4a7e-a706-c5950269594f",
+    "created_at": "2026-02-06T16:27:31.540864",
+    "updated_at": "2026-02-06T16:27:31.540869",
+    "is_active": true,
+    "name": "KORO",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "3df214c6-196d-44f9-b342-40f59a3f4d2b",
+    "created_at": "2026-02-06T16:27:51.274854",
+    "updated_at": "2026-02-06T16:27:51.274858",
+    "is_active": true,
+    "name": "BANKASS",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "bed25409-7ee2-4d00-a365-600b1b4abe66",
+    "created_at": "2026-02-06T16:28:02.960215",
+    "updated_at": "2026-02-06T16:28:02.960221",
+    "is_active": true,
+    "name": "OURO-MODI",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "105e32eb-744d-4ed7-8163-7f5fd9555ea2",
+    "created_at": "2026-02-06T16:28:04.014096",
+    "updated_at": "2026-02-06T16:28:04.014099",
+    "is_active": true,
+    "name": "DIOUNGANI",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "dd687ece-2540-45f5-93ba-125139f3b0d5",
+    "created_at": "2026-02-06T16:28:13.306106",
+    "updated_at": "2026-02-06T16:28:13.306111",
+    "is_active": true,
+    "name": "DONGO",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "0ab1a6cc-8e78-4dfb-9525-5b300f49513e",
+    "created_at": "2026-02-06T16:28:16.875030",
+    "updated_at": "2026-02-06T16:28:16.875033",
+    "is_active": true,
+    "name": "PONDORI",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "4bc41a12-2f60-41aa-a677-a202235c29cc",
+    "created_at": "2026-02-06T16:28:18.144506",
+    "updated_at": "2026-02-06T16:28:18.144508",
+    "is_active": true,
+    "name": "DIALLASSAGOU",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "0252b6d5-1584-4b10-b88b-08267fd77f30",
+    "created_at": "2026-02-06T16:28:26.549022",
+    "updated_at": "2026-02-06T16:28:26.549026",
+    "is_active": true,
+    "name": "SEGUE IRE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "aba59e3c-6836-4cdb-b5dc-574b4a0e415f",
+    "created_at": "2026-02-06T16:28:31.247317",
+    "updated_at": "2026-02-06T16:28:31.247319",
+    "is_active": true,
+    "name": "MADOUGOU",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "ac7b85cb-8585-4ffd-8b53-759d700a8d0c",
+    "created_at": "2026-02-06T16:28:39.604521",
+    "updated_at": "2026-02-06T16:28:39.604524",
+    "is_active": true,
+    "name": "YOUDIOU",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "8e24db42-40b0-4616-9780-3f1883e6e8d0",
+    "created_at": "2026-02-06T16:28:42.951653",
+    "updated_at": "2026-02-06T16:28:42.951656",
+    "is_active": true,
+    "name": "KEWA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "4db7aa9c-038b-48d3-9500-0a5be3537374",
+    "created_at": "2026-02-06T16:28:50.318798",
+    "updated_at": "2026-02-06T16:28:50.318801",
+    "is_active": true,
+    "name": "BAMBA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "4d74d073-332f-4546-bd9a-d13c73995db4",
+    "created_at": "2026-02-06T16:28:55.723901",
+    "updated_at": "2026-02-06T16:28:55.723904",
+    "is_active": true,
+    "name": "BORKO",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "1f102909-3cdf-4392-8fcd-464a44e5d3d6",
+    "created_at": "2026-02-06T16:28:56.854218",
+    "updated_at": "2026-02-06T16:28:56.854222",
+    "is_active": true,
+    "name": "COMMUNE DE MOPTI",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "2fca5048-6de6-4f96-ad33-5ec0e1b27750",
+    "created_at": "2026-02-06T16:28:58.333302",
+    "updated_at": "2026-02-06T16:28:58.333305",
+    "is_active": true,
+    "name": "TOGUE MOURARI",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "0b7ae717-7d03-42a8-a1ed-9bb484fab2b7",
+    "created_at": "2026-02-06T16:29:00.170249",
+    "updated_at": "2026-02-06T16:29:00.170252",
+    "is_active": true,
+    "name": "DANDOLI",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "2f1131ae-de15-4c88-b33e-f8d84e9d8682",
+    "created_at": "2026-02-06T16:29:02.716901",
+    "updated_at": "2026-02-06T16:29:02.716903",
+    "is_active": true,
+    "name": "BANDIAGARA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "bdb729b0-5046-40ba-9210-30fbef8d5ba2",
+    "created_at": "2026-02-06T16:29:02.890888",
+    "updated_at": "2026-02-06T16:29:02.890891",
+    "is_active": true,
+    "name": "HOMBORI",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "03577362-a343-4ba5-81f3-6d3fa79f1d0d",
+    "created_at": "2026-02-06T16:29:08.217230",
+    "updated_at": "2026-02-06T16:29:08.217232",
+    "is_active": true,
+    "name": "OUENKORO",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "f3b28a2e-4c72-441e-9e53-0c5a6a127264",
+    "created_at": "2026-02-06T16:29:15.847309",
+    "updated_at": "2026-02-06T16:29:15.847315",
+    "is_active": true,
+    "name": "KARERI",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "6502aba4-0ab4-425c-ab07-b1e655b90dce",
+    "created_at": "2026-02-06T16:29:30.620871",
+    "updated_at": "2026-02-06T16:29:30.620873",
+    "is_active": true,
+    "name": "NEMA-BADEYA-KAFO",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "eb9102ad-3ed4-47d6-bda6-558c8a13c4d6",
+    "created_at": "2026-02-06T16:29:46.752582",
+    "updated_at": "2026-02-06T16:29:46.752584",
+    "is_active": true,
+    "name": "DIAFARABE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "2c5a24ed-afe5-456c-8651-3d0d42edefb0",
+    "created_at": "2026-02-06T16:29:50.393056",
+    "updated_at": "2026-02-06T16:29:50.393061",
+    "is_active": true,
+    "name": "BARAPIRELI",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "2f3480d3-1979-45f8-9faf-c9d77de4c752",
+    "created_at": "2026-02-06T16:29:56.488320",
+    "updated_at": "2026-02-06T16:29:56.488323",
+    "is_active": true,
+    "name": "SOKOURA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "abacd242-c5be-4338-9410-89cc548f6cc8",
+    "created_at": "2026-02-06T16:30:08.156466",
+    "updated_at": "2026-02-06T16:30:08.156469",
+    "is_active": true,
+    "name": "BAYE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "20159163-29e8-4f6a-b18f-fc6c8c346369",
+    "created_at": "2026-02-06T16:30:24.515713",
+    "updated_at": "2026-02-06T16:30:24.515716",
+    "is_active": true,
+    "name": "PETAKA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "df4756dc-edb2-4ce4-adb7-f7d848595e09",
+    "created_at": "2026-02-06T16:30:25.735990",
+    "updated_at": "2026-02-06T16:30:25.735998",
+    "is_active": true,
+    "name": "DEBOYE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "ed055862-b0d2-48ea-9edd-d04c2094ac26",
+    "created_at": "2026-02-06T16:30:34.408577",
+    "updated_at": "2026-02-06T16:30:34.408584",
+    "is_active": true,
+    "name": "KOROMBANA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "0c2a24c3-6607-4557-b601-ae620a4208e8",
+    "created_at": "2026-02-06T16:30:40.564226",
+    "updated_at": "2026-02-06T16:30:40.564228",
+    "is_active": true,
+    "name": "KANI BONZON",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "9ec092e2-2672-4087-ab2f-07ccd1c209f3",
+    "created_at": "2026-02-06T16:30:44.614539",
+    "updated_at": "2026-02-06T16:30:44.614542",
+    "is_active": true,
+    "name": "PIGNARI BANA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "df706226-e469-42e2-88bd-6ade3f6f28ae",
+    "created_at": "2026-02-06T16:30:53.048062",
+    "updated_at": "2026-02-06T16:30:53.048067",
+    "is_active": true,
+    "name": "DIRMA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "6cce19c5-f607-4e6e-8021-67b631675084",
+    "created_at": "2026-02-06T16:31:03.687168",
+    "updated_at": "2026-02-06T16:31:03.687175",
+    "is_active": true,
+    "name": "BONDO",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "092c3f2a-4c55-48ef-85f1-9c8f1adb88d3",
+    "created_at": "2026-02-06T16:31:08.836718",
+    "updated_at": "2026-02-06T16:31:08.836720",
+    "is_active": true,
+    "name": "BARA SARA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "40a5bdfc-e73e-4ba9-80fb-7e9299f8f074",
+    "created_at": "2026-02-06T16:31:15.181578",
+    "updated_at": "2026-02-06T16:31:15.181580",
+    "is_active": true,
+    "name": "DIONDORI",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "cfee936d-9bab-4e72-b11a-53d26ac06f4e",
+    "created_at": "2026-02-06T16:31:26.252053",
+    "updated_at": "2026-02-06T16:31:26.252057",
+    "is_active": true,
+    "name": "FARIMAKE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "b3058c49-4261-437a-9717-773fc64565d5",
+    "created_at": "2026-02-06T16:31:35.563939",
+    "updated_at": "2026-02-06T16:31:35.563941",
+    "is_active": true,
+    "name": "TOGUERE-COUMBE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "10da0a67-092e-407f-b1b9-9a30684255b1",
+    "created_at": "2026-02-06T16:31:49.209327",
+    "updated_at": "2026-02-06T16:31:49.209334",
+    "is_active": true,
+    "name": "TORI",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "a2a6d994-f919-4387-a593-2e12e8afd202",
+    "created_at": "2026-02-06T16:31:55.828182",
+    "updated_at": "2026-02-06T16:31:55.828184",
+    "is_active": true,
+    "name": "BORONDOUGOU",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "85676918-d453-4624-8108-4386f55e6c9e",
+    "created_at": "2026-02-06T16:31:57.656295",
+    "updated_at": "2026-02-06T16:31:57.656299",
+    "is_active": true,
+    "name": "YORO",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "f86dabf2-1bf1-4a57-893a-4978673e333e",
+    "created_at": "2026-02-06T16:32:04.482381",
+    "updated_at": "2026-02-06T16:32:04.482386",
+    "is_active": true,
+    "name": "SOROLY",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "7f7b6c28-50ef-4d2c-8fc0-26a35c41dd0c",
+    "created_at": "2026-02-06T16:32:09.224585",
+    "updated_at": "2026-02-06T16:32:09.224591",
+    "is_active": true,
+    "name": "YOUWAROU",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "bae93b50-c512-47c4-98ab-fab024543e96",
+    "created_at": "2026-02-06T16:32:16.638709",
+    "updated_at": "2026-02-06T16:32:16.638711",
+    "is_active": true,
+    "name": "OURO ALI",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "e5421af9-ddbf-4828-9f27-ddee6dbf45ea",
+    "created_at": "2026-02-06T16:32:19.238374",
+    "updated_at": "2026-02-06T16:32:19.238376",
+    "is_active": true,
+    "name": "DIALLOUBE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "ec5591b4-3933-4dcb-9834-cb3edbd9b598",
+    "created_at": "2026-02-06T16:32:26.052047",
+    "updated_at": "2026-02-06T16:32:26.052051",
+    "is_active": true,
+    "name": "SEGUE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "8fd248a2-d89a-41be-bf1c-eb24b1f0aa1c",
+    "created_at": "2026-02-06T16:32:38.073407",
+    "updated_at": "2026-02-06T16:32:38.073410",
+    "is_active": true,
+    "name": "NIANSANARI",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "7603e98d-e2da-4526-8c95-beaf9674e745",
+    "created_at": "2026-02-06T16:32:39.735313",
+    "updated_at": "2026-02-06T16:32:39.735315",
+    "is_active": true,
+    "name": "PEL MAOUDE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "86927613-9c38-4edc-ab09-c23d219efb8d",
+    "created_at": "2026-02-06T16:32:44.387828",
+    "updated_at": "2026-02-06T16:32:44.387830",
+    "is_active": true,
+    "name": "SOUGOULBE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "2cf62c94-4af9-4d4e-98c9-7a8487e078ec",
+    "created_at": "2026-02-06T16:32:49.007206",
+    "updated_at": "2026-02-06T16:32:49.007210",
+    "is_active": true,
+    "name": "PIGNARI",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "d555f551-8c82-496f-8f03-10f2958632bf",
+    "created_at": "2026-02-06T16:32:53.522680",
+    "updated_at": "2026-02-06T16:32:53.522683",
+    "is_active": true,
+    "name": "SOCOURA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "5feaa2fa-b15a-4897-b3b3-ffd5b0eec8c4",
+    "created_at": "2026-02-06T16:33:01.493366",
+    "updated_at": "2026-02-06T16:33:01.493368",
+    "is_active": true,
+    "name": "KONNA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "ab8f952f-640d-49a3-bd25-3853a4b96a82",
+    "created_at": "2026-02-06T16:33:09.350846",
+    "updated_at": "2026-02-06T16:33:09.350848",
+    "is_active": true,
+    "name": "LOWOL GUEOU",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "45f8910a-28c6-459d-863a-c3d7bcb224fb",
+    "created_at": "2026-02-06T16:33:13.040852",
+    "updated_at": "2026-02-06T16:33:13.040855",
+    "is_active": true,
+    "name": "DJAPTODJI",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "ff5461b7-407c-484c-8166-37b2d252bb95",
+    "created_at": "2026-02-06T16:33:28.049541",
+    "updated_at": "2026-02-06T16:33:28.049545",
+    "is_active": true,
+    "name": "METOUMOU",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "3fff91ef-85d3-41c8-887d-fd5d3d30c1b1",
+    "created_at": "2026-02-06T16:33:36.639285",
+    "updated_at": "2026-02-06T16:33:36.639289",
+    "is_active": true,
+    "name": "DANGOL-BORE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "9217d627-c214-4222-96d7-b056cfc3c771",
+    "created_at": "2026-02-06T16:33:48.052257",
+    "updated_at": "2026-02-06T16:33:48.052261",
+    "is_active": true,
+    "name": "TEDIE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "f47df70c-49f3-4b74-b7a4-3259dfefc2a4",
+    "created_at": "2026-02-06T16:33:50.871385",
+    "updated_at": "2026-02-06T16:33:50.871387",
+    "is_active": true,
+    "name": "DOGANI BERE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "69ddf0fc-9db6-40c8-a207-00079b22d670",
+    "created_at": "2026-02-06T16:33:51.831589",
+    "updated_at": "2026-02-06T16:33:51.831591",
+    "is_active": true,
+    "name": "OUROUBE DOUDE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "cca268fe-99a4-4a3a-bfe6-dea178b4b1b2",
+    "created_at": "2026-02-06T16:33:53.995545",
+    "updated_at": "2026-02-06T16:33:53.995547",
+    "is_active": true,
+    "name": "Mopti",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "c256a5f2-251e-4412-aaec-cc63de6931d9",
+    "created_at": "2026-02-06T16:33:54.202497",
+    "updated_at": "2026-02-06T16:33:54.202499",
+    "is_active": true,
+    "name": "DJENNE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "f8f886c9-b4a8-4739-b910-f9b0c8bd54f3",
+    "created_at": "2026-02-06T16:33:57.446987",
+    "updated_at": "2026-02-06T16:33:57.446990",
+    "is_active": true,
+    "name": "DERARY",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "c4e48b31-5303-4301-ad66-8824a1da5a4e",
+    "created_at": "2026-02-06T16:33:58.857970",
+    "updated_at": "2026-02-06T16:33:58.857972",
+    "is_active": true,
+    "name": "SASALBE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "fb134afd-e853-4884-b7a9-f476b0167836",
+    "created_at": "2026-02-06T16:34:01.177129",
+    "updated_at": "2026-02-06T16:34:01.177131",
+    "is_active": true,
+    "name": "SOUBALA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "0f222728-61b9-49df-a810-9fd755b4b93c",
+    "created_at": "2026-02-06T16:34:04.518727",
+    "updated_at": "2026-02-06T16:34:04.518730",
+    "is_active": true,
+    "name": "KENDE",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "78192f44-eabe-4ade-b83d-201c07151604",
+    "created_at": "2026-02-06T16:34:05.958713",
+    "updated_at": "2026-02-06T16:34:05.958716",
+    "is_active": true,
+    "name": "FATOMA",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "5ee82113-074f-43e1-83b5-cac087e3655f",
+    "created_at": "2026-02-06T16:34:13.253232",
+    "updated_at": "2026-02-06T16:34:13.253236",
+    "is_active": true,
+    "name": "KORAROU",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "e9e87c78-9792-40c3-9c90-fa556615f575",
+    "created_at": "2026-02-06T16:34:14.650878",
+    "updated_at": "2026-02-06T16:34:14.650880",
+    "is_active": true,
+    "name": "PELOU",
+    "region_id": "d69510bc-026e-41f9-9f6c-3a7898531a1d"
+  },
+  {
+    "id": "bb3fabdd-7dda-4975-ac35-b8cf1ec7513f",
+    "created_at": "2026-02-06T16:34:15.469541",
+    "updated_at": "2026-02-06T16:34:15.469544",
+    "is_active": true,
+    "name": "Coummune II",
+    "region_id": "26172193-2a2f-4c71-b1ee-bde8b3dfa950"
+  },
+  {
+    "id": "6d46937a-c64d-4809-87f1-451dc1815b28",
+    "created_at": "2026-02-06T16:34:17.693430",
+    "updated_at": "2026-02-06T16:34:17.693432",
+    "is_active": true,
+    "name": "Coummune III",
+    "region_id": "26172193-2a2f-4c71-b1ee-bde8b3dfa950"
+  },
+  {
+    "id": "e7beff49-6e55-4c10-aede-c6b79bf521ec",
+    "created_at": "2026-02-06T16:34:21.171020",
+    "updated_at": "2026-02-06T16:34:21.171022",
+    "is_active": true,
+    "name": "Coummune IV",
+    "region_id": "26172193-2a2f-4c71-b1ee-bde8b3dfa950"
+  },
+  {
+    "id": "5320bbc0-9efa-437c-bf94-16d847d3c4eb",
+    "created_at": "2026-02-06T16:34:22.807763",
+    "updated_at": "2026-02-06T16:34:22.807766",
+    "is_active": true,
+    "name": "Kati",
+    "region_id": "26172193-2a2f-4c71-b1ee-bde8b3dfa950"
+  },
+  {
+    "id": "099380d2-f2fb-4e03-a587-a88c4b656d2e",
+    "created_at": "2026-02-06T16:34:24.750191",
+    "updated_at": "2026-02-06T16:34:24.750195",
+    "is_active": true,
+    "name": "Coummune VI",
+    "region_id": "26172193-2a2f-4c71-b1ee-bde8b3dfa950"
+  },
+  {
+    "id": "e30d6517-f09d-4f07-9dbb-7583efd65079",
+    "created_at": "2026-02-06T16:34:26.852670",
+    "updated_at": "2026-02-06T16:34:26.852672",
+    "is_active": true,
+    "name": "Coummune I",
+    "region_id": "26172193-2a2f-4c71-b1ee-bde8b3dfa950"
+  },
+  {
+    "id": "5fd46241-302d-4dc1-a2b2-4aff47a2ac84",
+    "created_at": "2026-02-06T16:34:28.760596",
+    "updated_at": "2026-02-06T16:34:28.760599",
+    "is_active": true,
+    "name": "Coummune V",
+    "region_id": "26172193-2a2f-4c71-b1ee-bde8b3dfa950"
+  },
+  {
+    "id": "6d4b8a18-ce6f-4ba8-ba70-96873c65602c",
+    "created_at": "2026-02-06T16:34:30.643851",
+    "updated_at": "2026-02-06T16:34:30.643853",
+    "is_active": true,
+    "name": "DIAFOUMOU DIONGAGA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "b2f784d3-44a5-4082-9bbe-7298bc11018f",
+    "created_at": "2026-02-06T16:34:32.667341",
+    "updated_at": "2026-02-06T16:34:32.667344",
+    "is_active": true,
+    "name": "SADIOLA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "0d3998a4-c0b6-4a28-80d4-1b983652e90d",
+    "created_at": "2026-02-06T16:34:50.183568",
+    "updated_at": "2026-02-06T16:34:50.183582",
+    "is_active": true,
+    "name": "SABOULA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "8a7a012e-e34c-48bf-ba68-78b599ba6e58",
+    "created_at": "2026-02-06T16:34:59.259793",
+    "updated_at": "2026-02-06T16:34:59.259802",
+    "is_active": true,
+    "name": "COLOMBINE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "72026601-3090-459a-b825-d669f1edac1f",
+    "created_at": "2026-02-06T16:35:04.672439",
+    "updated_at": "2026-02-06T16:35:04.672442",
+    "is_active": true,
+    "name": "NAMALA GUIMBA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "dfdc9768-be4b-4c45-8dd8-1e113f4c3562",
+    "created_at": "2026-02-06T16:35:15.369807",
+    "updated_at": "2026-02-06T16:35:15.369811",
+    "is_active": true,
+    "name": "LOGO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "9612a888-2e23-458d-8d98-23089bc05fc1",
+    "created_at": "2026-02-06T16:35:24.262040",
+    "updated_at": "2026-02-06T16:35:24.262043",
+    "is_active": true,
+    "name": "TOMORA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "8e9764ee-d960-48e5-8e64-6dec1eb803af",
+    "created_at": "2026-02-06T16:35:54.477550",
+    "updated_at": "2026-02-06T16:35:54.477554",
+    "is_active": true,
+    "name": "TOYA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "397adf85-2185-4099-a5b8-1d783cb98c37",
+    "created_at": "2026-02-06T16:35:58.624759",
+    "updated_at": "2026-02-06T16:35:58.624766",
+    "is_active": true,
+    "name": "DIOUMARA KOUSSATA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "b9a47158-ea5c-4b8b-b6e4-7446f8ba528e",
+    "created_at": "2026-02-06T16:36:12.288657",
+    "updated_at": "2026-02-06T16:36:12.288663",
+    "is_active": true,
+    "name": "DIEMA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "1f8e49d0-d8c6-406f-9a5e-53dc8b173488",
+    "created_at": "2026-02-06T16:36:24.994822",
+    "updated_at": "2026-02-06T16:36:24.994824",
+    "is_active": true,
+    "name": "LAMBIDOU",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "dded9017-80bb-45f7-9dbb-7656d3364346",
+    "created_at": "2026-02-06T16:36:26.754056",
+    "updated_at": "2026-02-06T16:36:26.754058",
+    "is_active": true,
+    "name": "KIRANE KANIAGA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "375ccce1-683c-457d-86f6-5950f8fd6ce9",
+    "created_at": "2026-02-06T16:36:33.247072",
+    "updated_at": "2026-02-06T16:36:33.247074",
+    "is_active": true,
+    "name": "NIAMBIA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "acc17d07-3aaa-4753-9f7c-0633c6669333",
+    "created_at": "2026-02-06T16:36:40.121741",
+    "updated_at": "2026-02-06T16:36:40.121744",
+    "is_active": true,
+    "name": "DINDENKO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "42781e9c-9112-4b8f-8858-4837d97eb539",
+    "created_at": "2026-02-06T16:36:42.913647",
+    "updated_at": "2026-02-06T16:36:42.913650",
+    "is_active": true,
+    "name": "TROUNGOUMBE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "e9a438cc-407f-4854-978b-b5f7b789ee31",
+    "created_at": "2026-02-06T16:36:45.371520",
+    "updated_at": "2026-02-06T16:36:45.371523",
+    "is_active": true,
+    "name": "BENDOUGOUBA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "99d4c619-f00e-44ec-8f51-7f03b1247051",
+    "created_at": "2026-02-06T16:36:54.837613",
+    "updated_at": "2026-02-06T16:36:54.837618",
+    "is_active": true,
+    "name": "FANGA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "4dd778e0-94f3-4b48-814b-0b52111ef008",
+    "created_at": "2026-02-06T16:36:57.106789",
+    "updated_at": "2026-02-06T16:36:57.106794",
+    "is_active": true,
+    "name": "SAGALO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "fcb842fa-7deb-4517-ac3d-b341c9ba1e73",
+    "created_at": "2026-02-06T16:37:09.887582",
+    "updated_at": "2026-02-06T16:37:09.887585",
+    "is_active": true,
+    "name": "SANDARE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "10e9681d-3862-4267-8899-61083941e5da",
+    "created_at": "2026-02-06T16:37:17.829742",
+    "updated_at": "2026-02-06T16:37:17.829745",
+    "is_active": true,
+    "name": "KOUSSANE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "f2c0c919-2b50-43d1-9636-45a0bd9d5fc0",
+    "created_at": "2026-02-06T16:37:25.159427",
+    "updated_at": "2026-02-06T16:37:25.159429",
+    "is_active": true,
+    "name": "GUETEMA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "264af1bc-a9e7-415a-9c9e-797e50633335",
+    "created_at": "2026-02-06T16:37:28.318979",
+    "updated_at": "2026-02-06T16:37:28.318983",
+    "is_active": true,
+    "name": "DIANGOUNTE CAMARA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "54c2f283-f3a2-4a90-a542-808931db7d71",
+    "created_at": "2026-02-06T16:37:35.606549",
+    "updated_at": "2026-02-06T16:37:35.606552",
+    "is_active": true,
+    "name": "KOUROUNNIKOTO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "a234966f-ec08-479e-bffb-9ecca37111e7",
+    "created_at": "2026-02-06T16:37:36.864603",
+    "updated_at": "2026-02-06T16:37:36.864605",
+    "is_active": true,
+    "name": "SOMANKIDI",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "feb79ada-92c7-4676-af3f-db2cad94271d",
+    "created_at": "2026-02-06T16:37:37.260082",
+    "updated_at": "2026-02-06T16:37:37.260085",
+    "is_active": true,
+    "name": "GOUMERA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "d9a3da86-e4e2-4252-b1be-dbbcaa9325fe",
+    "created_at": "2026-02-06T16:37:37.475203",
+    "updated_at": "2026-02-06T16:37:37.475206",
+    "is_active": true,
+    "name": "KITA NORD",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "300da078-eec0-41f9-89a9-dd13f0297937",
+    "created_at": "2026-02-06T16:37:41.152239",
+    "updated_at": "2026-02-06T16:37:41.152241",
+    "is_active": true,
+    "name": "KOUNIAKARY",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "a619abc9-9ef2-4597-803d-67abecba6fb5",
+    "created_at": "2026-02-06T16:37:41.354875",
+    "updated_at": "2026-02-06T16:37:41.354877",
+    "is_active": true,
+    "name": "MARINTOUMANIA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "e3edf481-f973-436f-b6ba-e5c14f1d3dcb",
+    "created_at": "2026-02-06T16:37:43.751238",
+    "updated_at": "2026-02-06T16:37:43.751240",
+    "is_active": true,
+    "name": "KORERA KORE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "8618059b-6466-4664-9874-8ab002a2ea4c",
+    "created_at": "2026-02-06T16:37:49.458792",
+    "updated_at": "2026-02-06T16:37:49.458795",
+    "is_active": true,
+    "name": "SAHEL",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "6dcb0342-f4f7-464e-bf50-5b90a653dd23",
+    "created_at": "2026-02-06T16:37:51.707118",
+    "updated_at": "2026-02-06T16:37:51.707120",
+    "is_active": true,
+    "name": "COMMUNE DE NIORO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "97708741-b6bb-4e29-be9a-ece8380e92c8",
+    "created_at": "2026-02-06T16:37:54.405128",
+    "updated_at": "2026-02-06T16:37:54.405130",
+    "is_active": true,
+    "name": "KENIEBA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "bc666920-1b61-4b9c-950b-59b41d767b43",
+    "created_at": "2026-02-06T16:37:54.424072",
+    "updated_at": "2026-02-06T16:37:54.424075",
+    "is_active": true,
+    "name": "DIAFOUMOU GORY",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "7c3aaed5-fe4c-4172-8bd0-1b67b0717258",
+    "created_at": "2026-02-06T16:37:57.852494",
+    "updated_at": "2026-02-06T16:37:57.852496",
+    "is_active": true,
+    "name": "HAWA DEMBAYA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "696eadb6-05be-4264-b684-53ab8f3586ee",
+    "created_at": "2026-02-06T16:38:00.488810",
+    "updated_at": "2026-02-06T16:38:00.488813",
+    "is_active": true,
+    "name": "MAHINA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "5921dbe4-a738-445a-8e49-a09304f2e998",
+    "created_at": "2026-02-06T16:38:08.680669",
+    "updated_at": "2026-02-06T16:38:08.680671",
+    "is_active": true,
+    "name": "KEMENE TAMBO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "0754f63c-27ef-4c41-ab94-d5b118080313",
+    "created_at": "2026-02-06T16:38:11.491886",
+    "updated_at": "2026-02-06T16:38:11.491889",
+    "is_active": true,
+    "name": "SAME DIONGOMA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "bca003d1-4ffc-46e5-9fc8-ace45f38bffc",
+    "created_at": "2026-02-06T16:38:15.480901",
+    "updated_at": "2026-02-06T16:38:15.480904",
+    "is_active": true,
+    "name": "FALEME",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "c56b6919-7487-4074-b5e7-7fb5c0a91b29",
+    "created_at": "2026-02-06T16:38:17.593579",
+    "updated_at": "2026-02-06T16:38:17.593583",
+    "is_active": true,
+    "name": "FASSOUDEBE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "71884392-e1e1-4ecb-aced-7904dbfa7e6f",
+    "created_at": "2026-02-06T16:38:18.203695",
+    "updated_at": "2026-02-06T16:38:18.203697",
+    "is_active": true,
+    "name": "DIAKON",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "a1f3e673-6130-4e86-bf1e-ae0e09a4b9a0",
+    "created_at": "2026-02-06T16:38:18.223159",
+    "updated_at": "2026-02-06T16:38:18.223161",
+    "is_active": true,
+    "name": "YOURI",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "8be32173-080c-4afc-b096-7497321993a2",
+    "created_at": "2026-02-06T16:38:18.441060",
+    "updated_at": "2026-02-06T16:38:18.441062",
+    "is_active": true,
+    "name": "GADOUGOU 2",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "f5fe7ced-0951-424a-88f4-2e29281eea08",
+    "created_at": "2026-02-06T16:38:25.502623",
+    "updated_at": "2026-02-06T16:38:25.502626",
+    "is_active": true,
+    "name": "BOUDOFO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "9a9d3ccf-875e-42fd-b4b1-e6fd701eb435",
+    "created_at": "2026-02-06T16:38:28.150303",
+    "updated_at": "2026-02-06T16:38:28.150308",
+    "is_active": true,
+    "name": "GUEDEBINE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "c3fe289b-d8da-42c5-8fcb-62c7b063f853",
+    "created_at": "2026-02-06T16:38:30.100485",
+    "updated_at": "2026-02-06T16:38:30.100491",
+    "is_active": true,
+    "name": "MARENA DIOMBOUGOU",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "866d0d57-d3ca-4012-8dda-0dce9157799a",
+    "created_at": "2026-02-06T16:38:32.593805",
+    "updated_at": "2026-02-06T16:38:32.593809",
+    "is_active": true,
+    "name": "FARABA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "83fbe160-a78b-4e82-ae33-194b296b7698",
+    "created_at": "2026-02-06T16:38:41.204363",
+    "updated_at": "2026-02-06T16:38:41.204366",
+    "is_active": true,
+    "name": "GORY GOPELA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "783791e2-8370-472a-a28c-c3f445b77ba2",
+    "created_at": "2026-02-06T16:38:42.409781",
+    "updated_at": "2026-02-06T16:38:42.409783",
+    "is_active": true,
+    "name": "TAFASSIRGA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "fb129783-e48c-476d-8d82-40a1d97dcc16",
+    "created_at": "2026-02-06T16:38:43.978205",
+    "updated_at": "2026-02-06T16:38:43.978208",
+    "is_active": true,
+    "name": "NIANTANSO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "eb667d82-95a7-4e2f-a1c9-577104e54a7a",
+    "created_at": "2026-02-06T16:38:45.798967",
+    "updated_at": "2026-02-06T16:38:45.798969",
+    "is_active": true,
+    "name": "DIABIGUE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "adabd505-bad2-4637-965e-e62c4faa7245",
+    "created_at": "2026-02-06T16:38:49.072918",
+    "updated_at": "2026-02-06T16:38:49.072922",
+    "is_active": true,
+    "name": "KOBRI",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "02374949-9389-45ee-b2e2-86c1cbd844b1",
+    "created_at": "2026-02-06T16:38:56.773492",
+    "updated_at": "2026-02-06T16:38:56.773497",
+    "is_active": true,
+    "name": "SITAKILY",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "dc73a628-dba6-46ba-8b7a-a14103c6d61b",
+    "created_at": "2026-02-06T16:39:04.406889",
+    "updated_at": "2026-02-06T16:39:04.406891",
+    "is_active": true,
+    "name": "KOULOU",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "07f0c55a-1fd9-4ea7-9343-2f10ad214f20",
+    "created_at": "2026-02-06T16:39:04.429001",
+    "updated_at": "2026-02-06T16:39:04.429003",
+    "is_active": true,
+    "name": "DIAYE COURA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "4d57d3ff-2ae9-4fd6-ab16-43d1eeaef1ce",
+    "created_at": "2026-02-06T16:39:07.008472",
+    "updated_at": "2026-02-06T16:39:07.008476",
+    "is_active": true,
+    "name": "MADINA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "9d1d9a51-bc91-4e28-a292-8c2d588c4871",
+    "created_at": "2026-02-06T16:39:21.668823",
+    "updated_at": "2026-02-06T16:39:21.668824",
+    "is_active": true,
+    "name": "KOKOFATA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "a52f03dc-9879-481a-9307-3055751b2e0b",
+    "created_at": "2026-02-06T16:39:33.976603",
+    "updated_at": "2026-02-06T16:39:33.976606",
+    "is_active": true,
+    "name": "NON ENCORE AFFECTE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "48a7f9e0-ebc4-4896-9296-669d43d62d14",
+    "created_at": "2026-02-06T16:39:34.219928",
+    "updated_at": "2026-02-06T16:39:34.219930",
+    "is_active": true,
+    "name": "KOUNDIAN",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "faa41b23-7bda-41df-9521-4521f54f5125",
+    "created_at": "2026-02-06T16:39:44.526290",
+    "updated_at": "2026-02-06T16:39:44.526292",
+    "is_active": true,
+    "name": "GUIDIME",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "3752cf14-d7ff-451a-82dd-6f7e5b140424",
+    "created_at": "2026-02-06T16:39:49.453704",
+    "updated_at": "2026-02-06T16:39:49.453706",
+    "is_active": true,
+    "name": "LIBERTE DEMBAYA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "9bc21b2d-ab2f-4cce-a1ee-f7961cb49371",
+    "created_at": "2026-02-06T16:39:55.139669",
+    "updated_at": "2026-02-06T16:39:55.139671",
+    "is_active": true,
+    "name": "DIANGUIRDE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "05927fc6-7cff-480d-92ce-5da9aa0e0462",
+    "created_at": "2026-02-06T16:40:02.227826",
+    "updated_at": "2026-02-06T16:40:02.227829",
+    "is_active": true,
+    "name": "MAREKHAFFO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "46f6470a-3b57-4e99-bd84-26e285a1b0f6",
+    "created_at": "2026-02-06T16:40:02.880526",
+    "updated_at": "2026-02-06T16:40:02.880530",
+    "is_active": true,
+    "name": "DIARRA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "ab51f8f6-0092-4d85-acff-1809304b5e9e",
+    "created_at": "2026-02-06T16:40:04.177814",
+    "updated_at": "2026-02-06T16:40:04.177817",
+    "is_active": true,
+    "name": "BAFOULABE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "dbe10249-7513-4c53-b0ca-c87261db8f1b",
+    "created_at": "2026-02-06T16:40:16.083685",
+    "updated_at": "2026-02-06T16:40:16.083688",
+    "is_active": true,
+    "name": "SEFETO NORD",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "2dba94f9-53d6-45d1-bced-45bcc5dc3ced",
+    "created_at": "2026-02-06T16:40:20.602192",
+    "updated_at": "2026-02-06T16:40:20.602195",
+    "is_active": true,
+    "name": "MAKANO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "0116707e-d16b-4919-8836-e2a00b2364d3",
+    "created_at": "2026-02-06T16:40:28.752883",
+    "updated_at": "2026-02-06T16:40:28.752885",
+    "is_active": true,
+    "name": "KONSIGA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "22d4d9d5-c03c-4ed9-8ede-40aae56189d8",
+    "created_at": "2026-02-06T16:40:30.063976",
+    "updated_at": "2026-02-06T16:40:30.063979",
+    "is_active": true,
+    "name": "BAMAFELE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "7f88d7b0-e2d3-4a6f-be1a-24f85da2bb8f",
+    "created_at": "2026-02-06T16:40:36.242113",
+    "updated_at": "2026-02-06T16:40:36.242116",
+    "is_active": true,
+    "name": "GORY",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "3b6d30c1-56fa-4a66-9c5c-1564ca581f10",
+    "created_at": "2026-02-06T16:40:39.392697",
+    "updated_at": "2026-02-06T16:40:39.392701",
+    "is_active": true,
+    "name": "SONY",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "2ea79241-cb2e-4258-b622-bce81886f70e",
+    "created_at": "2026-02-06T16:40:40.716819",
+    "updated_at": "2026-02-06T16:40:40.716821",
+    "is_active": true,
+    "name": "BENKADI FOUNIA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "0739b9ea-ecc1-411b-a62c-31595b441275",
+    "created_at": "2026-02-06T16:40:44.964784",
+    "updated_at": "2026-02-06T16:40:44.964786",
+    "is_active": true,
+    "name": "NIORO TOUGOUME RANGABE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "9ac94182-bb4c-4704-8fbd-0237f35a0cef",
+    "created_at": "2026-02-06T16:40:49.529583",
+    "updated_at": "2026-02-06T16:40:49.529585",
+    "is_active": true,
+    "name": "SERO DIAMANOU",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "54bf510f-d697-4c47-9c50-43c63e11525d",
+    "created_at": "2026-02-06T16:40:57.568700",
+    "updated_at": "2026-02-06T16:40:57.568702",
+    "is_active": true,
+    "name": "KITA OUEST",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "b8d8131e-d664-415b-8a85-9d4aa35c201a",
+    "created_at": "2026-02-06T16:41:04.840523",
+    "updated_at": "2026-02-06T16:41:04.840525",
+    "is_active": true,
+    "name": "GAVINANE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "9806653c-2d48-48fd-a34e-5bffbb1048d4",
+    "created_at": "2026-02-06T16:41:10.144931",
+    "updated_at": "2026-02-06T16:41:10.144934",
+    "is_active": true,
+    "name": "SEFETO OUEST",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "e05c894e-333c-4900-b839-8720b3bd6c9d",
+    "created_at": "2026-02-06T16:41:18.647904",
+    "updated_at": "2026-02-06T16:41:18.647907",
+    "is_active": true,
+    "name": "KREMIS",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "ef5d9172-fb2f-456f-83e9-764d36bd91d0",
+    "created_at": "2026-02-06T16:41:21.126226",
+    "updated_at": "2026-02-06T16:41:21.126229",
+    "is_active": true,
+    "name": "DJIDIAN",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "906ca84b-1ebd-4492-914e-43bf6d55e8a8",
+    "created_at": "2026-02-06T16:41:29.523627",
+    "updated_at": "2026-02-06T16:41:29.523629",
+    "is_active": true,
+    "name": "KASSARO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "f26a3d1f-c48a-4a9e-910d-70f8a21aeb2a",
+    "created_at": "2026-02-06T16:41:40.481437",
+    "updated_at": "2026-02-06T16:41:40.481439",
+    "is_active": true,
+    "name": "Kayes",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "b5041336-889a-4096-a614-7f1cb2aed229",
+    "created_at": "2026-02-06T16:41:40.704961",
+    "updated_at": "2026-02-06T16:41:40.704963",
+    "is_active": true,
+    "name": "TOUKOTO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "dfe5a770-e281-4a85-b2b0-ed613045a6b5",
+    "created_at": "2026-02-06T16:41:43.253021",
+    "updated_at": "2026-02-06T16:41:43.253023",
+    "is_active": true,
+    "name": "TRINGA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "580c360b-a4a6-42ed-9174-51960b6f6efe",
+    "created_at": "2026-02-06T16:41:45.360331",
+    "updated_at": "2026-02-06T16:41:45.360334",
+    "is_active": true,
+    "name": "GUEMOUKOURABA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "3d0984e4-26d3-403e-b361-9698acdd4e0d",
+    "created_at": "2026-02-06T16:41:47.250174",
+    "updated_at": "2026-02-06T16:41:47.250176",
+    "is_active": true,
+    "name": "DIEOURA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "38eefc96-41ea-46b8-9c31-da815acbb71f",
+    "created_at": "2026-02-06T16:41:49.806891",
+    "updated_at": "2026-02-06T16:41:49.806893",
+    "is_active": true,
+    "name": "BOUGARIBAYA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "9b5e9702-5ab1-45f7-935a-5f563d0142f5",
+    "created_at": "2026-02-06T16:41:59.404304",
+    "updated_at": "2026-02-06T16:41:59.404307",
+    "is_active": true,
+    "name": "DIALLAN",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "c4f94ce8-14db-4c91-813f-fdf909f7b5e6",
+    "created_at": "2026-02-06T16:42:08.465575",
+    "updated_at": "2026-02-06T16:42:08.465578",
+    "is_active": true,
+    "name": "DOMBIA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "40336af1-2a2b-4ab4-a41f-59ae8aee485d",
+    "created_at": "2026-02-06T16:42:17.585214",
+    "updated_at": "2026-02-06T16:42:17.585217",
+    "is_active": true,
+    "name": "SOURANSAN-TOMOTO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "647decd1-3d78-4f1e-aae4-aa6c78862a8e",
+    "created_at": "2026-02-06T16:42:19.694221",
+    "updated_at": "2026-02-06T16:42:19.694224",
+    "is_active": true,
+    "name": "GUIDIMAKAN KERI KAFFO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "f5ad692c-a3d1-45d1-a7a4-7243dc614ece",
+    "created_at": "2026-02-06T16:42:22.254923",
+    "updated_at": "2026-02-06T16:42:22.254927",
+    "is_active": true,
+    "name": "DIALAFARA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "a763eeea-e99c-47f6-b259-03193d4400ba",
+    "created_at": "2026-02-06T16:42:37.435153",
+    "updated_at": "2026-02-06T16:42:37.435155",
+    "is_active": true,
+    "name": "BEMA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "c6259404-cb5a-4d23-82c9-a043129ebb78",
+    "created_at": "2026-02-06T16:42:45.269059",
+    "updated_at": "2026-02-06T16:42:45.269062",
+    "is_active": true,
+    "name": "TAMBAGA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "50fecb9d-068d-4432-9f48-3fc328d9d3d8",
+    "created_at": "2026-02-06T16:42:51.179133",
+    "updated_at": "2026-02-06T16:42:51.179135",
+    "is_active": true,
+    "name": "GROUMERA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "1aa1efff-d390-4a08-a4a5-419ebbbc05c5",
+    "created_at": "2026-02-06T16:42:52.870193",
+    "updated_at": "2026-02-06T16:42:52.870195",
+    "is_active": true,
+    "name": "KARAKORO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "9697db89-cc57-4e0a-80f8-28ede89296ee",
+    "created_at": "2026-02-06T16:42:54.774460",
+    "updated_at": "2026-02-06T16:42:54.774463",
+    "is_active": true,
+    "name": "KHOULOUM",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "f03b7bb8-dc34-4f14-93b3-0864bc45e79a",
+    "created_at": "2026-02-06T16:42:57.628337",
+    "updated_at": "2026-02-06T16:42:57.628339",
+    "is_active": true,
+    "name": "SANSANKIDE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "7e56f1ac-30f3-455c-953a-84370ba09ba1",
+    "created_at": "2026-02-06T16:43:00.371226",
+    "updated_at": "2026-02-06T16:43:00.371229",
+    "is_active": true,
+    "name": "SEBEKORO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "32bba0ff-e037-4a02-b090-30ed5257dcd0",
+    "created_at": "2026-02-06T16:43:13.148912",
+    "updated_at": "2026-02-06T16:43:13.148914",
+    "is_active": true,
+    "name": "DJELEBOU",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "22c48786-b4a3-4886-bd41-94f2ad57b3a5",
+    "created_at": "2026-02-06T16:43:15.503165",
+    "updated_at": "2026-02-06T16:43:15.503167",
+    "is_active": true,
+    "name": "KONTELA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "e2f8bc7f-06cb-4cb8-ad52-004f3b4f8955",
+    "created_at": "2026-02-06T16:43:28.206074",
+    "updated_at": "2026-02-06T16:43:28.206076",
+    "is_active": true,
+    "name": "BANGASSI",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "fdab4ab4-01b3-4a61-9ee8-8b000f694452",
+    "created_at": "2026-02-06T16:43:28.228818",
+    "updated_at": "2026-02-06T16:43:28.228820",
+    "is_active": true,
+    "name": "DIAMOU",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "47c229eb-1609-47de-a6d4-ff464b7d8f38",
+    "created_at": "2026-02-06T16:43:35.318737",
+    "updated_at": "2026-02-06T16:43:35.318807",
+    "is_active": true,
+    "name": "GOGUI",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "e13b0994-c04f-4131-a4bd-176a9d11a5cc",
+    "created_at": "2026-02-06T16:43:37.358560",
+    "updated_at": "2026-02-06T16:43:37.358562",
+    "is_active": true,
+    "name": "KASSAMA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "4fb3ba69-be50-4d23-a56d-68afb5530566",
+    "created_at": "2026-02-06T16:43:51.429388",
+    "updated_at": "2026-02-06T16:43:51.429391",
+    "is_active": true,
+    "name": "SIDIBELA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "c9e7c098-a8fe-4d26-a904-13237ef92b23",
+    "created_at": "2026-02-06T16:43:54.243531",
+    "updated_at": "2026-02-06T16:43:54.243533",
+    "is_active": true,
+    "name": "GOUNFAN",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "16d1b7fe-4a37-4044-b956-b468cb364e9e",
+    "created_at": "2026-02-06T16:43:58.651106",
+    "updated_at": "2026-02-06T16:43:58.651109",
+    "is_active": true,
+    "name": "YERERE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "17f871b7-e668-41ba-b28a-9aabc604fcd9",
+    "created_at": "2026-02-06T16:44:01.700001",
+    "updated_at": "2026-02-06T16:44:01.700003",
+    "is_active": true,
+    "name": "DJOUGOUN",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "325d1e42-db72-4b71-b18e-ab0f5a7ba65e",
+    "created_at": "2026-02-06T16:44:03.651197",
+    "updated_at": "2026-02-06T16:44:03.651199",
+    "is_active": true,
+    "name": "LAKAMANE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "cfda6dd3-ca06-413e-b5e9-419a645fbd9c",
+    "created_at": "2026-02-06T16:44:09.671442",
+    "updated_at": "2026-02-06T16:44:09.671444",
+    "is_active": true,
+    "name": "FATAO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "a017cbb5-af5f-401d-86f7-128ed07fe959",
+    "created_at": "2026-02-06T16:44:11.163542",
+    "updated_at": "2026-02-06T16:44:11.163545",
+    "is_active": true,
+    "name": "FALEA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "79a8fd87-9f2d-4ed4-af6f-539c171294b0",
+    "created_at": "2026-02-06T16:44:22.485376",
+    "updated_at": "2026-02-06T16:44:22.485379",
+    "is_active": true,
+    "name": "MADIGA-SACKO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "3cbf5195-cb60-4407-a8f9-968aa7382aea",
+    "created_at": "2026-02-06T16:44:24.849750",
+    "updated_at": "2026-02-06T16:44:24.849753",
+    "is_active": true,
+    "name": "BAYE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "c049684f-8d0e-45d4-8158-50ae2d8d9da0",
+    "created_at": "2026-02-06T16:44:36.245062",
+    "updated_at": "2026-02-06T16:44:36.245064",
+    "is_active": true,
+    "name": "SIMBI",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "2cfd5b4c-3126-4744-9627-3e00d22a9a86",
+    "created_at": "2026-02-06T16:44:42.295601",
+    "updated_at": "2026-02-06T16:44:42.295605",
+    "is_active": true,
+    "name": "DIOKELI",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "c7f1b7a7-314b-4e07-a5e3-df6562edcf9d",
+    "created_at": "2026-02-06T16:44:50.123338",
+    "updated_at": "2026-02-06T16:44:50.123340",
+    "is_active": true,
+    "name": "GADOUGOU 1",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "f6a3ab36-6a0a-4fd3-bb8f-81b21632f44f",
+    "created_at": "2026-02-06T16:45:05.820016",
+    "updated_at": "2026-02-06T16:45:05.820019",
+    "is_active": true,
+    "name": "BANIERE KORE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "d982e37b-5d98-418f-9418-668855e1bb5b",
+    "created_at": "2026-02-06T16:45:11.022240",
+    "updated_at": "2026-02-06T16:45:11.022246",
+    "is_active": true,
+    "name": "SEGALA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "94621b8f-698c-4eac-b757-87e03e4a3169",
+    "created_at": "2026-02-06T16:45:19.182039",
+    "updated_at": "2026-02-06T16:45:19.182042",
+    "is_active": true,
+    "name": "KOUROUKOTO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "a3efa847-df56-4448-bc02-8b74e5d4b118",
+    "created_at": "2026-02-06T16:45:27.718656",
+    "updated_at": "2026-02-06T16:45:27.718658",
+    "is_active": true,
+    "name": "SENKO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "286dea4f-a8df-4d11-969e-0d03a2ef9495",
+    "created_at": "2026-02-06T16:45:32.776888",
+    "updated_at": "2026-02-06T16:45:32.776891",
+    "is_active": true,
+    "name": "KADIABA KADIEL",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "e0f5c6d0-1013-4b67-b307-c8e740e25cfd",
+    "created_at": "2026-02-06T16:45:34.795710",
+    "updated_at": "2026-02-06T16:45:34.795712",
+    "is_active": true,
+    "name": "BADIA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "03b73287-3a0f-4046-888a-db7342d87af8",
+    "created_at": "2026-02-06T16:45:37.018942",
+    "updated_at": "2026-02-06T16:45:37.018944",
+    "is_active": true,
+    "name": "SOUMPOU",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "45d242d3-98a5-4a10-a8d0-d42df6019683",
+    "created_at": "2026-02-06T16:45:38.118517",
+    "updated_at": "2026-02-06T16:45:38.118522",
+    "is_active": true,
+    "name": "KAYES COMMUNE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "df569615-e190-4e92-8998-e1ae813cd8cc",
+    "created_at": "2026-02-06T16:45:39.293544",
+    "updated_at": "2026-02-06T16:45:39.293546",
+    "is_active": true,
+    "name": "SIRAKORO",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "76c67cc6-723c-4d0a-9dd4-52dab43e1b5b",
+    "created_at": "2026-02-06T16:45:49.108306",
+    "updated_at": "2026-02-06T16:45:49.108313",
+    "is_active": true,
+    "name": "GOMITRADOUGOU",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "160193d8-acb2-4e0a-8bdd-c4702a67ea8f",
+    "created_at": "2026-02-06T16:45:55.746319",
+    "updated_at": "2026-02-06T16:45:55.746321",
+    "is_active": true,
+    "name": "FEGUI",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "fcbfe606-821b-4ae8-b362-4cda11911da5",
+    "created_at": "2026-02-06T16:45:56.051693",
+    "updated_at": "2026-02-06T16:45:56.051695",
+    "is_active": true,
+    "name": "DABIA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "0cec4b3c-3bff-4d3f-80df-aff1e150d98e",
+    "created_at": "2026-02-06T16:46:05.890411",
+    "updated_at": "2026-02-06T16:46:05.890413",
+    "is_active": true,
+    "name": "KOTOUBA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "57d70b43-39f8-4f56-835f-37ff100282c2",
+    "created_at": "2026-02-06T16:46:11.020938",
+    "updated_at": "2026-02-06T16:46:11.020941",
+    "is_active": true,
+    "name": "COMMUNE DE KITA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "9a26ffba-e855-4d84-a643-1652b18446e7",
+    "created_at": "2026-02-06T16:46:17.213622",
+    "updated_at": "2026-02-06T16:46:17.213625",
+    "is_active": true,
+    "name": "GUENEGORE",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "5e606e84-a803-4110-a631-c16a3ebc24bb",
+    "created_at": "2026-02-06T16:46:26.459238",
+    "updated_at": "2026-02-06T16:46:26.459240",
+    "is_active": true,
+    "name": "OUALIA",
+    "region_id": "c0c3aea2-9c4c-4e01-b9ae-2b40d7643c0c"
+  },
+  {
+    "id": "991ca3ef-4389-4948-944a-f90d36bd243e",
+    "created_at": "2026-02-06T16:46:40.542686",
+    "updated_at": "2026-02-06T16:46:40.542691",
+    "is_active": true,
+    "name": "PELENGANA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "1d9e25a3-489e-48a3-8f45-4fc26d59553a",
+    "created_at": "2026-02-06T16:46:49.292917",
+    "updated_at": "2026-02-06T16:46:49.292920",
+    "is_active": true,
+    "name": "DIORA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "ba692873-28ef-4dfa-bb04-d834360897f1",
+    "created_at": "2026-02-06T16:46:55.917581",
+    "updated_at": "2026-02-06T16:46:55.917583",
+    "is_active": true,
+    "name": "SOMO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "da69d01a-cbda-4439-b9de-85358a812fdf",
+    "created_at": "2026-02-06T16:47:00.065317",
+    "updated_at": "2026-02-06T16:47:00.065321",
+    "is_active": true,
+    "name": "SAMA FOULALA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "b8296d8d-9997-414d-a6c2-f3d07687017c",
+    "created_at": "2026-02-06T16:47:02.104492",
+    "updated_at": "2026-02-06T16:47:02.104494",
+    "is_active": true,
+    "name": "KAVA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "62c086ef-3241-4232-a0ee-cfee7029081b",
+    "created_at": "2026-02-06T16:47:10.378178",
+    "updated_at": "2026-02-06T16:47:10.378182",
+    "is_active": true,
+    "name": "FOLOMANA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "b1d30c6d-a488-4ae4-9eae-0645d35b24db",
+    "created_at": "2026-02-06T16:47:16.369109",
+    "updated_at": "2026-02-06T16:47:16.369112",
+    "is_active": true,
+    "name": "SAKOIBA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "4901e71d-bddc-426f-8208-19067dfcb6d0",
+    "created_at": "2026-02-06T16:47:25.487518",
+    "updated_at": "2026-02-06T16:47:25.487520",
+    "is_active": true,
+    "name": "TOUNA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "91aa65d2-b768-48b1-873b-5af13d2e501b",
+    "created_at": "2026-02-06T16:47:32.973620",
+    "updated_at": "2026-02-06T16:47:32.973623",
+    "is_active": true,
+    "name": "SAMINE",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "d2019301-956c-4675-8471-6dbfd731f439",
+    "created_at": "2026-02-06T16:47:36.350247",
+    "updated_at": "2026-02-06T16:47:36.350257",
+    "is_active": true,
+    "name": "SIBILA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "d923df76-9534-4d35-9ff7-a751a9e251d1",
+    "created_at": "2026-02-06T16:47:41.125400",
+    "updated_at": "2026-02-06T16:47:41.125403",
+    "is_active": true,
+    "name": "SOMASSO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "71a70288-7ecf-44ef-a43f-aa363ac6f4b3",
+    "created_at": "2026-02-06T16:47:45.646532",
+    "updated_at": "2026-02-06T16:47:45.646534",
+    "is_active": true,
+    "name": "OUOLON",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "07e0fe83-953c-4745-84da-e1f297c5cf29",
+    "created_at": "2026-02-06T16:47:50.950156",
+    "updated_at": "2026-02-06T16:47:50.950158",
+    "is_active": true,
+    "name": "FANI",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "6fc2cde6-60af-47ed-9a89-7b1ed8a80adb",
+    "created_at": "2026-02-06T16:47:55.481741",
+    "updated_at": "2026-02-06T16:47:55.481743",
+    "is_active": true,
+    "name": "BOIDIE",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "fcc6f67b-a4ec-44a2-b59d-87cac867b7fa",
+    "created_at": "2026-02-06T16:48:04.095339",
+    "updated_at": "2026-02-06T16:48:04.095343",
+    "is_active": true,
+    "name": "BOUSSIN",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "74a9d15e-5483-4704-94c9-693d153a7b52",
+    "created_at": "2026-02-06T16:48:08.012599",
+    "updated_at": "2026-02-06T16:48:08.012601",
+    "is_active": true,
+    "name": "DOGOFRY",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "b6dfe723-a7a2-4b63-98f7-22810d39d1ff",
+    "created_at": "2026-02-06T16:48:13.775405",
+    "updated_at": "2026-02-06T16:48:13.775408",
+    "is_active": true,
+    "name": "DIENA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "ff998893-1419-45b0-9996-211785f1d3e3",
+    "created_at": "2026-02-06T16:48:15.315382",
+    "updated_at": "2026-02-06T16:48:15.315384",
+    "is_active": true,
+    "name": "NIAMANA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "a2929aac-61dd-4f47-b88a-82920f1b4f94",
+    "created_at": "2026-02-06T16:48:19.433776",
+    "updated_at": "2026-02-06T16:48:19.433778",
+    "is_active": true,
+    "name": "SOUROUNTOUNA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "21e97f48-9ea8-41f4-98ea-fadb03fc6e2b",
+    "created_at": "2026-02-06T16:48:28.129417",
+    "updated_at": "2026-02-06T16:48:28.129419",
+    "is_active": true,
+    "name": "DIOUNA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "8981e3df-990b-4a2b-a206-34c5afbc77d5",
+    "created_at": "2026-02-06T16:48:32.331718",
+    "updated_at": "2026-02-06T16:48:32.331720",
+    "is_active": true,
+    "name": "FARAKOU MASSA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "cac0f8fa-9c6c-448b-b6f6-56e79fee3de7",
+    "created_at": "2026-02-06T16:48:35.087459",
+    "updated_at": "2026-02-06T16:48:35.087462",
+    "is_active": true,
+    "name": "N'GARA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "09fa3c25-a28f-4006-8cb6-7d1998d3c733",
+    "created_at": "2026-02-06T16:48:39.165430",
+    "updated_at": "2026-02-06T16:48:39.165433",
+    "is_active": true,
+    "name": "SALOBA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "fcd937c7-a003-4b5e-a7fa-d9168b0e30f4",
+    "created_at": "2026-02-06T16:48:59.400385",
+    "updated_at": "2026-02-06T16:48:59.400388",
+    "is_active": true,
+    "name": "MARIKO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "9ff2ef44-c03b-4d25-ab5f-66dc2dff7b47",
+    "created_at": "2026-02-06T16:49:07.468821",
+    "updated_at": "2026-02-06T16:49:07.468824",
+    "is_active": true,
+    "name": "TIEMENA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "7232a16c-9b77-45bf-b755-da65600f4d1d",
+    "created_at": "2026-02-06T16:49:12.410540",
+    "updated_at": "2026-02-06T16:49:12.410542",
+    "is_active": true,
+    "name": "BELLEN",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "6947629b-1e45-47f9-83d1-07395b33c072",
+    "created_at": "2026-02-06T16:49:16.050565",
+    "updated_at": "2026-02-06T16:49:16.050567",
+    "is_active": true,
+    "name": "TENENI",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "76c43dfe-1a0e-426e-a5de-0d1f2cf434ac",
+    "created_at": "2026-02-06T16:49:17.392334",
+    "updated_at": "2026-02-06T16:49:17.392337",
+    "is_active": true,
+    "name": "KOLONGO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "50862e9e-ecd3-4a49-b71f-be6124c89777",
+    "created_at": "2026-02-06T16:49:30.067387",
+    "updated_at": "2026-02-06T16:49:30.067390",
+    "is_active": true,
+    "name": "OUAN",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "b8c3b259-a16a-465d-a281-004a536992c0",
+    "created_at": "2026-02-06T16:49:33.997703",
+    "updated_at": "2026-02-06T16:49:33.997705",
+    "is_active": true,
+    "name": "SANEKUY",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "cead6a2a-3692-47e8-a112-30f3ffe601fc",
+    "created_at": "2026-02-06T16:49:40.165982",
+    "updated_at": "2026-02-06T16:49:40.165985",
+    "is_active": true,
+    "name": "KOKRY",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "0000194b-0312-40c6-bc30-6b7a82425c69",
+    "created_at": "2026-02-06T16:49:44.809340",
+    "updated_at": "2026-02-06T16:49:44.809342",
+    "is_active": true,
+    "name": "NONIMPEBOUGOU",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "23aadf36-ad98-476f-bda4-522ff3f632a2",
+    "created_at": "2026-02-06T16:50:03.793994",
+    "updated_at": "2026-02-06T16:50:03.793997",
+    "is_active": true,
+    "name": "TONGUE",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "10fff391-46c8-4e42-866a-aee06a74c17d",
+    "created_at": "2026-02-06T16:50:06.635078",
+    "updated_at": "2026-02-06T16:50:06.635082",
+    "is_active": true,
+    "name": "TORIDAGA-KO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "3a3fd477-1c83-47ce-aa52-9f8fce104cb1",
+    "created_at": "2026-02-06T16:50:15.201771",
+    "updated_at": "2026-02-06T16:50:15.201775",
+    "is_active": true,
+    "name": "MASSALA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "fef0d6b4-918a-4c36-966a-4819d01aae28",
+    "created_at": "2026-02-06T16:50:17.844741",
+    "updated_at": "2026-02-06T16:50:17.844743",
+    "is_active": true,
+    "name": "BARAOUELI",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "3b76075c-2482-4448-b577-87dd59e04c77",
+    "created_at": "2026-02-06T16:50:32.898316",
+    "updated_at": "2026-02-06T16:50:32.898318",
+    "is_active": true,
+    "name": "FALO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "58601c3d-d12a-4eb9-80e1-0c9272d20e42",
+    "created_at": "2026-02-06T16:50:47.228496",
+    "updated_at": "2026-02-06T16:50:47.228498",
+    "is_active": true,
+    "name": "SIRIFILA BOUNDY",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "d2bddca7-8a90-4ec5-9fba-9321272bd407",
+    "created_at": "2026-02-06T16:50:51.160366",
+    "updated_at": "2026-02-06T16:50:51.160371",
+    "is_active": true,
+    "name": "N'TOROSSO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "369f9615-bef6-492f-806b-21271ee0872f",
+    "created_at": "2026-02-06T16:50:55.718989",
+    "updated_at": "2026-02-06T16:50:55.718991",
+    "is_active": true,
+    "name": "SOUBA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "f53e9891-d0be-4dfd-8a17-f8fc94d834d8",
+    "created_at": "2026-02-06T16:51:03.313260",
+    "updated_at": "2026-02-06T16:51:03.313262",
+    "is_active": true,
+    "name": "FION",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "00d7c5d5-b971-4fa1-98e1-441e0910ef4b",
+    "created_at": "2026-02-06T16:51:05.529665",
+    "updated_at": "2026-02-06T16:51:05.529671",
+    "is_active": true,
+    "name": "COMMUNE DE SAN",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "c0dd0757-539d-4de8-8314-b8218d62626c",
+    "created_at": "2026-02-06T16:51:10.413170",
+    "updated_at": "2026-02-06T16:51:10.413174",
+    "is_active": true,
+    "name": "DOUGABOUGOU",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "59852f94-bb0f-4c38-a4e2-0619559ec87f",
+    "created_at": "2026-02-06T16:51:13.493076",
+    "updated_at": "2026-02-06T16:51:13.493078",
+    "is_active": true,
+    "name": "POGO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "9ac63a49-7355-42b3-9fec-e0c8b4f50288",
+    "created_at": "2026-02-06T16:51:23.042603",
+    "updated_at": "2026-02-06T16:51:23.042605",
+    "is_active": true,
+    "name": "N'KOUMANDOUGOU",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "f84f0629-1f33-49b1-97b8-a304204f30f7",
+    "created_at": "2026-02-06T16:51:28.515817",
+    "updated_at": "2026-02-06T16:51:28.515819",
+    "is_active": true,
+    "name": "DAH",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "50339462-6cf8-4265-bbd9-fcd56cd3fff2",
+    "created_at": "2026-02-06T16:51:36.916032",
+    "updated_at": "2026-02-06T16:51:36.916034",
+    "is_active": true,
+    "name": "TESSERELA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "4f73f8ae-bb1c-4741-9713-c701072c4eaa",
+    "created_at": "2026-02-06T16:51:39.793850",
+    "updated_at": "2026-02-06T16:51:39.793853",
+    "is_active": true,
+    "name": "Ségou",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "8e6cdc21-aa71-488e-b847-35469f5cf656",
+    "created_at": "2026-02-06T16:51:40.068723",
+    "updated_at": "2026-02-06T16:51:40.068726",
+    "is_active": true,
+    "name": "FATINE",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "6bc0262d-7d4d-4d98-a143-48c5a52431ae",
+    "created_at": "2026-02-06T16:51:49.999937",
+    "updated_at": "2026-02-06T16:51:49.999941",
+    "is_active": true,
+    "name": "YASSO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "326e97a5-af2a-4260-aba4-10363af56bc0",
+    "created_at": "2026-02-06T16:51:55.418831",
+    "updated_at": "2026-02-06T16:51:55.418836",
+    "is_active": true,
+    "name": "BOKY WERE",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "9afd6c32-5e47-4fd5-bd55-5922a31c7d09",
+    "created_at": "2026-02-06T16:52:00.976646",
+    "updated_at": "2026-02-06T16:52:00.976650",
+    "is_active": true,
+    "name": "KAMIANDOUGOU",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "7b0ac3c0-0f07-4bff-ba83-31a0f2e981d2",
+    "created_at": "2026-02-06T16:52:10.387088",
+    "updated_at": "2026-02-06T16:52:10.387090",
+    "is_active": true,
+    "name": "SANANDO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "f2762ea3-7ff5-4d35-bcd3-1c1605d05dde",
+    "created_at": "2026-02-06T16:52:21.841694",
+    "updated_at": "2026-02-06T16:52:21.841696",
+    "is_active": true,
+    "name": "MANDIAKUY)",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "048d358b-7546-4944-b7e0-bdb73edf1bae",
+    "created_at": "2026-02-06T16:52:31.000965",
+    "updated_at": "2026-02-06T16:52:31.000970",
+    "is_active": true,
+    "name": "DIAKOUROUNA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "124e4ea7-8fbf-4769-b43f-d77a857e6549",
+    "created_at": "2026-02-06T16:52:38.434208",
+    "updated_at": "2026-02-06T16:52:38.434210",
+    "is_active": true,
+    "name": "BENENA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "8fde5ec2-c153-4b37-8eb7-259cdb3da1c5",
+    "created_at": "2026-02-06T16:52:45.313290",
+    "updated_at": "2026-02-06T16:52:45.313292",
+    "is_active": true,
+    "name": "NIONO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "8acd6ee4-578a-4f09-af49-aff0aacd3c39",
+    "created_at": "2026-02-06T16:52:50.776624",
+    "updated_at": "2026-02-06T16:52:50.776626",
+    "is_active": true,
+    "name": "MATOMO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "cb94f60e-b0e2-4f79-a873-7e2ef80f3854",
+    "created_at": "2026-02-06T16:52:57.876137",
+    "updated_at": "2026-02-06T16:52:57.876140",
+    "is_active": true,
+    "name": "TAMANI",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "c411d731-5589-4289-afba-515df6eb7953",
+    "created_at": "2026-02-06T16:53:02.650601",
+    "updated_at": "2026-02-06T16:53:02.650604",
+    "is_active": true,
+    "name": "SY",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "1142bb3d-0495-4aa3-bbb8-ae4c2fba2be6",
+    "created_at": "2026-02-06T16:53:07.500485",
+    "updated_at": "2026-02-06T16:53:07.500488",
+    "is_active": true,
+    "name": "N'GASSOLA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "bcae7e43-868d-4230-a529-65beead4f28d",
+    "created_at": "2026-02-06T16:53:10.459547",
+    "updated_at": "2026-02-06T16:53:10.459552",
+    "is_active": true,
+    "name": "NIALA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "f3af1ff4-7372-4753-b05d-10f3a7d330c5",
+    "created_at": "2026-02-06T16:53:15.983378",
+    "updated_at": "2026-02-06T16:53:15.983382",
+    "is_active": true,
+    "name": "DJEGUENA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "ecf79067-4aa1-480d-97e6-5c04b446ffca",
+    "created_at": "2026-02-06T16:53:18.271520",
+    "updated_at": "2026-02-06T16:53:18.271522",
+    "is_active": true,
+    "name": "SOIGNEBOUGOU",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "39570643-6677-40d3-9687-969f3f48d346",
+    "created_at": "2026-02-06T16:53:20.294143",
+    "updated_at": "2026-02-06T16:53:20.294145",
+    "is_active": true,
+    "name": "MACINA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "c12f840e-f950-4991-8231-54bd8c15eab7",
+    "created_at": "2026-02-06T16:53:48.608343",
+    "updated_at": "2026-02-06T16:53:48.608349",
+    "is_active": true,
+    "name": "TOURAKOLOMBA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "8fd8fda1-641a-4ce0-8817-c34ca392125f",
+    "created_at": "2026-02-06T16:53:55.417367",
+    "updated_at": "2026-02-06T16:53:55.417370",
+    "is_active": true,
+    "name": "DIEDOUGOU",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "b95c128c-2471-4896-b6e1-ae580c7549c0",
+    "created_at": "2026-02-06T16:54:07.719460",
+    "updated_at": "2026-02-06T16:54:07.719464",
+    "is_active": true,
+    "name": "KONOBOUGOU",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "661ad651-5071-4e02-83c8-f340d07e68e0",
+    "created_at": "2026-02-06T16:54:28.536477",
+    "updated_at": "2026-02-06T16:54:28.536481",
+    "is_active": true,
+    "name": "TENE",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "cd4f8bf7-8ce4-47cb-acd4-a410c7120b1f",
+    "created_at": "2026-02-06T16:54:35.755512",
+    "updated_at": "2026-02-06T16:54:35.755515",
+    "is_active": true,
+    "name": "BLA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "5956a366-0b4d-4cb4-ba7b-c4c34cc1a498",
+    "created_at": "2026-02-06T16:54:46.045014",
+    "updated_at": "2026-02-06T16:54:46.045016",
+    "is_active": true,
+    "name": "KOULANDOUGOU",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "ecb40387-00bc-498e-9ad8-8483af299843",
+    "created_at": "2026-02-06T16:54:49.170278",
+    "updated_at": "2026-02-06T16:54:49.170280",
+    "is_active": true,
+    "name": "DIELI",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "4b43842e-0c9c-4ba1-a31f-8db1d7e41ecf",
+    "created_at": "2026-02-06T16:54:58.807009",
+    "updated_at": "2026-02-06T16:54:58.807012",
+    "is_active": true,
+    "name": "BEGUENE",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "4507e13a-e623-47ec-a51b-ef06cd5ea19a",
+    "created_at": "2026-02-06T16:55:03.396556",
+    "updated_at": "2026-02-06T16:55:03.396559",
+    "is_active": true,
+    "name": "N'GOA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "a718f681-35d1-4043-96b5-49f151f3f88e",
+    "created_at": "2026-02-06T16:55:08.820210",
+    "updated_at": "2026-02-06T16:55:08.820213",
+    "is_active": true,
+    "name": "MORIBILA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "1f1f1bdd-db94-45cf-8cdf-88728bc50f31",
+    "created_at": "2026-02-06T16:55:17.336440",
+    "updated_at": "2026-02-06T16:55:17.336442",
+    "is_active": true,
+    "name": "TOGOU",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "cfb3c7a3-7705-410c-97a2-35eb1a397bc2",
+    "created_at": "2026-02-06T16:55:20.686664",
+    "updated_at": "2026-02-06T16:55:20.686668",
+    "is_active": true,
+    "name": "YANGASSO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "feef7c4a-1897-47fc-9249-cce51ced6e53",
+    "created_at": "2026-02-06T16:55:29.534269",
+    "updated_at": "2026-02-06T16:55:29.534271",
+    "is_active": true,
+    "name": "KANIEGUE",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "55dee61f-b5fd-46a3-a1bf-e710e3aafe98",
+    "created_at": "2026-02-06T16:55:34.890744",
+    "updated_at": "2026-02-06T16:55:34.890746",
+    "is_active": true,
+    "name": "FARAKO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "bb359bdf-038a-4e38-8d83-0d54c238cd6f",
+    "created_at": "2026-02-06T16:55:38.213929",
+    "updated_at": "2026-02-06T16:55:38.213931",
+    "is_active": true,
+    "name": "DIORO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "2ec4b779-8284-4aa3-9a67-b2a3f3f4650a",
+    "created_at": "2026-02-06T16:55:50.993300",
+    "updated_at": "2026-02-06T16:55:50.993303",
+    "is_active": true,
+    "name": "SANSANDING",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "d68ab35d-81e2-4f58-ad73-ebaae0069f07",
+    "created_at": "2026-02-06T16:55:58.646307",
+    "updated_at": "2026-02-06T16:55:58.646309",
+    "is_active": true,
+    "name": "SAMABOGO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "1b19dede-ef41-4206-b9d2-dfe764dd4faf",
+    "created_at": "2026-02-06T16:56:06.843741",
+    "updated_at": "2026-02-06T16:56:06.843743",
+    "is_active": true,
+    "name": "BARAMANDOUGOU",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "6d57e137-d349-4b49-99c0-65016829588d",
+    "created_at": "2026-02-06T16:56:10.181225",
+    "updated_at": "2026-02-06T16:56:10.181227",
+    "is_active": true,
+    "name": "KONODIMINI",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "7319fed7-22a9-412e-8d06-fb79a83784e5",
+    "created_at": "2026-02-06T16:56:18.543524",
+    "updated_at": "2026-02-06T16:56:18.543537",
+    "is_active": true,
+    "name": "COMMUNE DE SEGOU",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "c6220230-eccf-4d4d-a6ce-dcaf7400b90f",
+    "created_at": "2026-02-06T16:56:23.995571",
+    "updated_at": "2026-02-06T16:56:23.995573",
+    "is_active": true,
+    "name": "MAFOUNE",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "dc177259-705f-46ba-9983-2b282ed49b1a",
+    "created_at": "2026-02-06T16:56:38.807468",
+    "updated_at": "2026-02-06T16:56:38.807472",
+    "is_active": true,
+    "name": "KALA SIGUIDA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "87c93d21-abb5-45e8-aeda-41b8e7a916d0",
+    "created_at": "2026-02-06T16:56:47.152369",
+    "updated_at": "2026-02-06T16:56:47.152372",
+    "is_active": true,
+    "name": "TOMINIAN",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "927d4cac-dec7-4060-a7b4-ab0f7e1a34da",
+    "created_at": "2026-02-06T16:56:59.264936",
+    "updated_at": "2026-02-06T16:56:59.264939",
+    "is_active": true,
+    "name": "KEMENI",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "1ea3730b-85e9-4a86-bfdb-a572c10abbc2",
+    "created_at": "2026-02-06T16:57:09.175401",
+    "updated_at": "2026-02-06T16:57:09.175403",
+    "is_active": true,
+    "name": "YEREDON SANIONA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "7f923035-6744-43f6-82eb-fe706942bb89",
+    "created_at": "2026-02-06T16:57:13.081464",
+    "updated_at": "2026-02-06T16:57:13.081469",
+    "is_active": true,
+    "name": "WAKY",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "90cb37d1-53e0-47ee-b125-9f8c30dfe8fe",
+    "created_at": "2026-02-06T16:57:17.845068",
+    "updated_at": "2026-02-06T16:57:17.845071",
+    "is_active": true,
+    "name": "KORODOUGOU",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "f4200fcc-ae8a-4516-9fa5-eb5c2af758e4",
+    "created_at": "2026-02-06T16:57:24.433742",
+    "updated_at": "2026-02-06T16:57:24.433745",
+    "is_active": true,
+    "name": "SANA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "df6d6b4d-7218-48d3-a060-c9cfac901e78",
+    "created_at": "2026-02-06T16:57:39.861183",
+    "updated_at": "2026-02-06T16:57:39.861185",
+    "is_active": true,
+    "name": "KATIENA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "cc130cd0-6550-4156-aa30-d73e58a29d78",
+    "created_at": "2026-02-06T16:57:39.881011",
+    "updated_at": "2026-02-06T16:57:39.881013",
+    "is_active": true,
+    "name": "FANGASSO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "275507c0-4772-4e6d-8dba-c1bc63414846",
+    "created_at": "2026-02-06T16:57:52.135956",
+    "updated_at": "2026-02-06T16:57:52.135958",
+    "is_active": true,
+    "name": "KAZANGASSO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "e86b8dc0-bfd8-4bc3-8400-a522e74d36f7",
+    "created_at": "2026-02-06T16:57:57.806265",
+    "updated_at": "2026-02-06T16:57:57.806269",
+    "is_active": true,
+    "name": "DOUGOUFIE",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "86feecaf-fa4b-4414-bd39-5e199d299df2",
+    "created_at": "2026-02-06T16:58:02.246092",
+    "updated_at": "2026-02-06T16:58:02.246098",
+    "is_active": true,
+    "name": "KARABA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "ae5cbb90-8cf7-4c41-a01d-8f64301dc33c",
+    "created_at": "2026-02-06T16:58:08.570552",
+    "updated_at": "2026-02-06T16:58:08.570554",
+    "is_active": true,
+    "name": "TIMISSA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "82c9b12a-3a8c-4b60-8fbc-9fe06e28baa7",
+    "created_at": "2026-02-06T16:58:22.090393",
+    "updated_at": "2026-02-06T16:58:22.090401",
+    "is_active": true,
+    "name": "MARKALA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "28223f8a-7c0a-4b2a-8ec4-64c449b02a1f",
+    "created_at": "2026-02-06T16:58:32.975057",
+    "updated_at": "2026-02-06T16:58:32.975060",
+    "is_active": true,
+    "name": "CINZANA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "73b391b7-1bba-4ef0-bffa-c9e4a7caadce",
+    "created_at": "2026-02-06T16:58:59.771497",
+    "updated_at": "2026-02-06T16:58:59.771500",
+    "is_active": true,
+    "name": "SOULEYE",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "8ad34d63-0b68-4dc4-9be5-bc1f34aa3e96",
+    "created_at": "2026-02-06T16:59:14.859163",
+    "updated_at": "2026-02-06T16:59:14.859165",
+    "is_active": true,
+    "name": "SIRIBALA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "b7efb06c-d8e7-4342-a575-537ca022d24a",
+    "created_at": "2026-02-06T16:59:24.193287",
+    "updated_at": "2026-02-06T16:59:24.193291",
+    "is_active": true,
+    "name": "DOUGOUOLO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "aa349e9c-7423-4c83-bb06-cedcf9543cc0",
+    "created_at": "2026-02-06T16:59:28.432486",
+    "updated_at": "2026-02-06T16:59:28.432489",
+    "is_active": true,
+    "name": "SOKOLO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "f6c74e7c-e37e-45c2-9411-cc7bce34a7f6",
+    "created_at": "2026-02-06T16:59:35.644732",
+    "updated_at": "2026-02-06T16:59:35.644736",
+    "is_active": true,
+    "name": "KOULA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "12a1facb-3ac3-4dee-800d-277f66e6ae1b",
+    "created_at": "2026-02-06T16:59:49.694994",
+    "updated_at": "2026-02-06T16:59:49.694999",
+    "is_active": true,
+    "name": "LANFIALA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "bdb70f15-68d1-489d-856e-2813c16ca9bb",
+    "created_at": "2026-02-06T16:59:55.300863",
+    "updated_at": "2026-02-06T16:59:55.300865",
+    "is_active": true,
+    "name": "BAGUINDADOUGOU",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "5a599db1-82a6-4311-820f-8d9d4e6f4fab",
+    "created_at": "2026-02-06T17:00:02.874251",
+    "updated_at": "2026-02-06T17:00:02.874254",
+    "is_active": true,
+    "name": "DIGANIBOUGOU",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "43868fcb-43ad-455c-8be9-e6d8c2b60e1f",
+    "created_at": "2026-02-06T17:00:12.103078",
+    "updated_at": "2026-02-06T17:00:12.103083",
+    "is_active": true,
+    "name": "KALAKE",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "47f55867-793b-4038-8d84-242f09ca00ce",
+    "created_at": "2026-02-06T17:00:23.959984",
+    "updated_at": "2026-02-06T17:00:23.959989",
+    "is_active": true,
+    "name": "GOUENDO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "61e9efb4-2e54-4633-af06-5a8341d2e3fe",
+    "created_at": "2026-02-06T17:00:29.431729",
+    "updated_at": "2026-02-06T17:00:29.431732",
+    "is_active": true,
+    "name": "NAMPALARI",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "9c57dbda-5e69-492a-8976-5ae959f82319",
+    "created_at": "2026-02-06T17:00:40.828770",
+    "updated_at": "2026-02-06T17:00:40.828772",
+    "is_active": true,
+    "name": "KASSOROLA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "1d1445ba-4eec-4d26-9a9d-7caca0e16ed3",
+    "created_at": "2026-02-06T17:00:59.489546",
+    "updated_at": "2026-02-06T17:00:59.489550",
+    "is_active": true,
+    "name": "DIARAMANA",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "7d885d09-41ff-4ae4-9e3b-2502d3dbaedd",
+    "created_at": "2026-02-06T17:01:21.101900",
+    "updated_at": "2026-02-06T17:01:21.101902",
+    "is_active": true,
+    "name": "SIADOUGOU",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "f4b8935c-28af-463f-b034-7597cde4b302",
+    "created_at": "2026-02-06T17:01:30.272799",
+    "updated_at": "2026-02-06T17:01:30.272801",
+    "is_active": true,
+    "name": "SEBOUGOU",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "070b96a2-ce90-466b-93a6-949de2bf40fd",
+    "created_at": "2026-02-06T17:01:33.327118",
+    "updated_at": "2026-02-06T17:01:33.327120",
+    "is_active": true,
+    "name": "DIABALY",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  },
+  {
+    "id": "185f4b6d-5b6e-47b8-8960-811b17667a1f",
+    "created_at": "2026-02-06T17:01:51.823874",
+    "updated_at": "2026-02-06T17:01:51.823877",
+    "is_active": true,
+    "name": "NIASSO",
+    "region_id": "80c1fb92-f089-49d7-b391-261294ca4a48"
+  }
+]

@@ -55,47 +55,22 @@ export const api: AxiosInstance = axios.create({
 // In your api.ts, update the request interceptor
 api.interceptors.request.use(
     (config) => {
-        console.log(`📤 REQUEST: ${config.method?.toUpperCase()} ${config.baseURL}${config.url}`);
-        console.log('📤 Request config:', {
-            baseURL: config.baseURL,
-            url: config.url,
-            headers: config.headers,
-            timeout: config.timeout,
-            withCredentials: config.withCredentials
-        });
+        const token = localStorage.getItem("sira_tanga_token");
+        if (token) {
+            config.headers.Authorization = `Bearer ${token}`;
+        }
         return config;
     },
-    (error) => {
-        console.error('📤 REQUEST ERROR:', error);
-        return Promise.reject(error);
-    }
+    (error) => Promise.reject(error)
 );
 
 api.interceptors.response.use(
     (response) => {
-        console.log(`📥 RESPONSE SUCCESS: ${response.status} ${response.config.url}`);
-        console.log('📥 Response data sample:', {
-            type: typeof response.data,
-            isArray: Array.isArray(response.data),
-            length: Array.isArray(response.data) ? response.data.length : 'N/A',
-            firstItem: Array.isArray(response.data) && response.data.length > 0 ? response.data[0] : 'N/A'
-        });
+
         return response;
     },
     (error) => {
-        console.error('📥 RESPONSE ERROR FULL:', {
-            message: error.message,
-            code: error.code,
-            name: error.name,
-            stack: error.stack
-        });
-        console.error('📥 Error config:', {
-            url: error.config?.url,
-            baseURL: error.config?.baseURL,
-            method: error.config?.method
-        });
-        console.error('📥 Error response:', error.response);
-        console.error('📥 Error request:', error.request);
+
 
         return Promise.reject(error);
     }

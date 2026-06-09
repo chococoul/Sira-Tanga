@@ -1,0 +1,17 @@
+from pydantic import BaseModel
+from typing import List
+from .role_schema import RoleResponse
+
+
+class UserResponse(BaseModel):
+    id: str
+    first_name: str
+    last_name: str
+    email: str
+    phone_number1: str | None = None
+    phone_number2: str | None = None
+    address: str | None = None
+    roles: List[RoleResponse] = []
+
+    class Config:
+        orm_mode = True

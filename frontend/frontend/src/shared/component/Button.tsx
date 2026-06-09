@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from "react";
 import Spinners from "../../helpers/Spinners";
-import { IButtonData } from "../../type";
 
 
 interface ButtonProps {

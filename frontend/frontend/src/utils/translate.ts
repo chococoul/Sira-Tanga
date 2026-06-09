@@ -1,9 +1,4 @@
-// src/utils/translations.ts
-/**
- * Fonctions utilitaires pour gérer la traduction entre backend (anglais) et frontend (français)
- */
 
-import { IRobot } from "../type";
 
 // Mapping des types de mission
 export const missionTypeMapping = {

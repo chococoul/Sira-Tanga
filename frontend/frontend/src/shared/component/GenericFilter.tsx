@@ -1,29 +1,37 @@
-import React, { useState, useMemo, useEffect } from "react";
-import { FilterTerm } from "../../type";
+import { useState, useMemo, useEffect, useRef } from "react"
 
 interface GenericFilterTableProps<T> {
     data: T[];
     columns: string[];
+    filterData: ColumnConfig[]
     onFilteredDataChange?: (filtered: T[]) => void;
     onActiveColumnsChange?: (activeCols: string[], lastSelected: string, isAdded: boolean) => void;
     filters?: FilterTerm[];
     columnDescription?: Record<string, string>,
     activeFilterKeys?: string[];
     isConfiguringFilter?: boolean; // Add this prop
+    valueMapper?: Record<string, (row: T) => string>;
 }
 
 export function GenericFilterTable<T extends object>({
     data,
     columns,
+    filterData,
     onFilteredDataChange,
     onActiveColumnsChange,
     columnDescription,
     filters = [],
     activeFilterKeys: activeFilterKeysProp = [],
-    isConfiguringFilter = false // Default to false
+    isConfiguringFilter = false, // Default to false
+    valueMapper
 }: GenericFilterTableProps<T>) {
     const [activeFilterKeys, setActiveFilterKeys] = useState<string[]>(activeFilterKeysProp);
     const [pendingSelection, setPendingSelection] = useState<string | null>(null);
+
+    const onFilteredRef = useRef(onFilteredDataChange);
+    // useEffect(() => {
+    //     onFilteredRef.current = onFilteredDataChange;
+    // }, [onFilteredDataChange]);
 
     useEffect(() => {
         if (
@@ -35,7 +43,6 @@ export function GenericFilterTable<T extends object>({
         }
     }, [activeFilterKeysProp]);
 
-    // Clear pending selection when not configuring a filter
     useEffect(() => {
         if (!isConfiguringFilter) {
             setPendingSelection(null);
@@ -44,7 +51,6 @@ export function GenericFilterTable<T extends object>({
 
     const handleCheckboxToggle = (colKey: string) => {
         if (pendingSelection && pendingSelection !== colKey) {
-            // Don't allow selecting another filter while one is pending
             return;
         }
 
@@ -78,6 +84,9 @@ export function GenericFilterTable<T extends object>({
                 if (!f.value || (Array.isArray(f.value) && f.value.length === 0)) return true;
 
                 const fieldVal = getNestedValue(item, f.key);
+                const mappedVal = valueMapper?.[f.key]?.(item);
+                const colConfig = filterData?.find(c => c.value === f.key);
+                const colType = colConfig?.fieldType ?? "string";
 
                 if (typeof f.value === "object" && "start" in f.value && "end" in f.value) {
                     const itemDate = new Date(String(fieldVal));
@@ -96,14 +105,27 @@ export function GenericFilterTable<T extends object>({
                     }
                 }
 
-                return String(fieldVal).trim().toLowerCase().includes(String(f.value).trim().toLowerCase());
-            })
-        );
-    }, [data, filters]);
+                if (colType === "select") {
+                    return String(fieldVal).trim() === String(f.value).trim();
+                }
 
-    useEffect(() => {
-        onFilteredDataChange?.(filteredData);
-    }, [filteredData, onFilteredDataChange]);
+
+                const valForCompare = mappedVal ?? fieldVal;
+
+                return String(valForCompare ?? "")
+                    .trim()
+                    .toLowerCase()
+                    .includes(String(f.value).trim().toLowerCase());
+            })
+
+            // return String(fieldVal).trim().toLowerCase().includes(String(f.value).trim().toLowerCase());
+
+        );
+    }, [data, filters, filterData, valueMapper]);
+
+    // useEffect(() => {
+    //     onFilteredDataChange?.(filteredData);
+    // }, [filteredData, onFilteredDataChange]);
 
     return (
         <div className="btn-group">

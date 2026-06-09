@@ -1,5 +1,5 @@
 import React from "react";
-import { ITabData } from "../../type";
+// import { ITabData } from "../../type";
 
 
 

@@ -1,131 +1,86 @@
-# backend/src/main.py - MODIFICATIONS
-from fastapi import FastAPI, WebSocket, WebSocketDisconnect
+from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from contextlib import asynccontextmanager
-import uvicorn
-from datetime import datetime
 
-# Import des routeurs (sans simulation)
-from src.routes import robots, missions, alerts, auth
-from src.routes import robots_extended, missions_extended, alerts_extended
+# ✅ WebSocket & EventBus
+from src.routes.ws import router as ws_router
+from src.application.event_bus.event_dispatcher import EventBus
+from src.domain.alerts.events.alert_created_event import AlertCreatedEvent
+from src.application.subscribers.websocket_listener import on_alert_created
 
-from src.services.websocket_manager import manager
-from src.services.robot_service import robot_service  # CHANGÉ ICI
-from src.database import init_databases
-# Add after other imports
-from src.routes import test
 
-@asynccontextmanager
-async def lifespan(app: FastAPI):
-    # Startup
-    print("🚀 Démarrage de Sira Tanga API...")
-    
-    # Initialiser les bases de données
-    databases = init_databases(data_dir="data")
-    
-    if databases.get("status") == "initialized":
-        print(f"✅ Bases de données initialisées:")
-        print(f"   🤖 Robots: {databases.get('robots').count() if databases.get('robots') else 0} entrées")
-        print(f"   🎯 Missions: {databases.get('missions').count() if databases.get('missions') else 0} entrées")
-        print(f"   ⚠️ Alertes: {databases.get('alerts').count() if databases.get('alerts') else 0} entrées")
-    else:
-        print("⚠️ Mode développement sans persistance activé")
-        print(f"   - Message: {databases.get('message', 'Unknown error')}")
-    
-    # NE DÉMARREZ PAS LA SIMULATION
-    # Le service robot_service n'a pas de simulation en arrière-plan
-    
-    print("✅ Service robot initialisé")
-    print("🔗 Endpoints disponibles:")
-    print(f"   - Base: /robots, /missions, /alerts, /auth")
-    print(f"   - Étendus: /robots/v2, /missions/v2, /alerts/v2")
-    
-    yield
-    
-    # Shutdown
-    print("👋 Arrêt de Sira Tanga API...")
-
-# Create FastAPI app
+# ✅ 1) CREATE APP
 app = FastAPI(
-    title="Sira Tanga API",
-    description="API pour le système de gestion de robots urbains autonomes",
-    version="2.0.0",
-    lifespan=lifespan
+    title="Sira Tanga API (SQL Server)",
+    version="3.0.0"
 )
 
-# ==================== CORS MIDDLEWARE ====================
+
+# ✅ 2) EVENTBUS STARTUP
+@app.on_event("startup")
+async def app_startup():
+    await EventBus.subscribe(AlertCreatedEvent.event_type, on_alert_created)
+
+
+# ✅ 3) CORS
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # Simplifié pour le développement
+    allow_origins=["*"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
-# ==================== ROUTES PRINCIPALES ====================
-app.include_router(auth.router, prefix="/auth", tags=["Authentication"])
-app.include_router(robots.router, prefix="/robots", tags=["Robots"])
-app.include_router(missions.router, prefix="/missions", tags=["Missions"])
-app.include_router(alerts.router, prefix="/alerts", tags=["Alerts"])
-# NE PAS INCLURE LA SIMULATION
 
-# ==================== ROUTES ÉTENDUES ====================
-app.include_router(robots_extended.router, prefix="/robots", tags=["Robots - Étendu"])
-app.include_router(missions_extended.router, prefix="/missions", tags=["Missions - Étendu"])
-app.include_router(alerts_extended.router, prefix="/alerts", tags=["Alerts - Étendu"])
-# Add after other routers
-app.include_router(test.router, prefix="/test", tags=["Test"])
+# ✅ 4) IMPORT ROUTERS (ALL MODULES)
+from src.routes.alerts import router as alerts_router
+from src.routes.missions import router as missions_router
+from src.routes.robots import router as robots_router
+from src.routes.locations import router as locations_router
 
-# ==================== WEB SOCKET ====================
-@app.websocket("/ws")
-async def websocket_endpoint(websocket: WebSocket):
-    await manager.connect(websocket, "dashboard")
-    try:
-        while True:
-            data = await websocket.receive_text()
-            # Handle incoming messages if needed
-    except WebSocketDisconnect:
-        manager.disconnect(websocket, "dashboard")
+# ✅ NEW RBAC ROUTES
+from src.routes.auth_routes import router as auth_router
+from src.routes.users import router as users_router
+from src.routes.roles import router as roles_router
+from src.routes.permissions import router as permissions_router
+from src.routes.citizen_reports import router as citizen_reports_router  # ✅ CORRECT
 
-# ==================== HEALTH CHECK ====================
+# ✅ 5) REGISTER ROUTES
+app.include_router(auth_router)
+app.include_router(users_router,      prefix="/users",      tags=["Users"])
+app.include_router(roles_router)
+app.include_router(permissions_router)
+
+app.include_router(locations_router, prefix="/locations", tags=["Locations"])
+app.include_router(robots_router,    prefix="/robots",    tags=["Robots"])
+app.include_router(missions_router,  prefix="/missions",  tags=["Missions"])
+app.include_router(alerts_router,    prefix="/alerts",    tags=["Alerts"])
+
+# ✅ Citizen Reports (UNDP)
+app.include_router(citizen_reports_router)  # ✅ CORRECT - pas besoin de prefix car déjà dans le router
+
+# ✅ WebSocket AFTER app
+app.include_router(ws_router, prefix="/ws", tags=["Websocket"])
+
+
+# ✅ 6) BASIC INFO ROUTES
 @app.get("/")
 async def root():
     return {
-        "message": "Sira Tanga API",
-        "version": "2.0.0",
-        "description": "Système de gestion de robots urbains autonomes",
+        "message": "✅ Sira Tanga API — SQL Server mode",
+        "version": "3.0.0",
         "docs": "/docs",
-        "endpoints": {
-            "robots": "/robots",
-            "missions": "/missions", 
-            "alerts": "/alerts",
-            "auth": "/auth",
-            "websocket": "/ws"
-        }
+        "status": "running"
     }
+
 
 @app.get("/health")
-async def health_check():
-    from src.database import get_database
-    
-    robots_repo = get_database("robots_repo")
-    missions_repo = get_database("missions_repo")
-    alerts_repo = get_database("alerts_repo")
-    
-    return {
-        "status": "healthy",
-        "timestamp": datetime.utcnow().isoformat(),
-        "database": {
-            "robots": robots_repo is not None,
-            "missions": missions_repo is not None,
-            "alerts": alerts_repo is not None
-        },
-        "service": {
-            "robots_in_memory": len(robot_service.robots),
-            "missions_in_memory": len(robot_service.missions),
-            "alerts_in_memory": len(robot_service.alerts)
-        }
-    }
+async def health():
+    return {"status": "healthy", "database": "SQL Server"}
 
-if __name__ == "__main__":
-    uvicorn.run("src.main:app", host="0.0.0.0", port=8000, reload=True)
+
+# ✅ 7) SHUTDOWN (FERME LES CONNEXIONS SQL)
+from src.database.sql_database import engine
+
+@app.on_event("shutdown")
+async def shutdown_event():
+    await engine.dispose()

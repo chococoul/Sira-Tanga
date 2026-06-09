@@ -1,82 +1,133 @@
 import React, { useState, useEffect } from 'react';
-import { Container, Typography, Button, Alert, Box } from '@mui/material';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import MainLayout from './layouts/MainLayout';
-import { IRobot } from './type';
+// import { IRobot } from './type';
 import Robots from './features/robots/Robots';
 import TestRobotForm from './tests/TestRobotForm';
+import MissionPage from './features/missions/MissionPage';
+import Locations from './features/locations/Locations';
+import MissionsMapPage from './features/missions/MissionsMapPage';
+import AlertPage from './features/alertes/AlertPage';
+import { Dashboard } from '@mui/icons-material';
+import DashboardPage from './features/dashboard/DashboardPage';
+import RobotDetailPage from './features/robots/RobotDetailPage';
+import MissionDetailPage from './features/missions/MissionDetailPage';
+import AlertDetailsPage from './features/alertes/AlertDetailsPage';
+import { UsersPage } from './features/User/UserPage';
+import PermissionsPage from './features/Roles/PermissionPage';
+
+import { useAppDispatch } from "./app/hooks";
+import { loadMeAsync } from "./features/auth/authSlice";
+import { SigninPage } from './features/User/SigninPage';
+import ProtectedRoute from './routes/ProtectedRoute';
+import CitizenReportsPage from './features/citizen-reports/CitizenReportsPage';
+import OpenDataPortalPage from './features/open-data/OpenDataPortalPage';
 
 function App() {
   const [apiStatus, setApiStatus] = useState('Test en cours...');
   const [robots, setRobots] = useState<IRobot[]>([]);
 
+  const dispatch = useAppDispatch();
+
+  // ✅ ADD THIS EFFECT (SESSION RESTORE)
+  useEffect(() => {
+    if (localStorage.getItem("sira_tanga_token")) {
+      dispatch(loadMeAsync());
+    }
+  }, [dispatch]);
+
+
 
   return (
+    // <BrowserRouter>
+    //   <MainLayout>
+    //     <Routes>
+    //       <Route path="/login" element={<SigninPage />} />
+    //       <Route
+    //         path="/robots"
+    //         element={<Robots />}
+    //       />
+    //       <Route
+    //         path="/robots/details/:id"
+    //         element={<RobotDetailPage />}
+    //       />
+    //       <Route
+    //         path="/dashboard"
+    //         element={<DashboardPage />}
+    //       />
+    //       <Route
+    //         path="/missions"
+    //         element={<MissionPage />}
+    //       />
+    //       <Route
+    //         path="/missions/details/:id"
+    //         element={<MissionDetailPage />}
+    //       />
+    //       <Route
+    //         path="/map"
+    //         element={<MissionsMapPage />}
+    //       />
+    //       <Route
+    //         path="/alerts"
+    //         element={<AlertPage />}
+    //       />
+    //       <Route
+    //         path="/users"
+    //         element={<UsersPage />}
+    //       />
+    //       <Route
+    //         path="/permissions"
+    //         element={<PermissionsPage />}
+    //       />
+    //       <Route
+    //         path="/alerts/details/:id"
+    //         element={<AlertDetailsPage />}
+    //       />
+    //       <Route path="/locations" element={<Locations />} />
+    //       <Route path="/test-robot-api" element={<TestRobotForm />} />
+    //     </Routes>
+    //   </MainLayout>
+    // </BrowserRouter>
+
+
+
     <BrowserRouter>
-      <MainLayout>
-        <Routes>
-          <Route
-            path="/robots"
-            element={<Robots />}
-          />
+      <Routes>
+
+        {/* ✅ ROUTE PUBLIQUE */}
+        <Route path="/login" element={<SigninPage />} />
+
+        {/* ✅ ZONE PROTÉGÉE */}
+        <Route
+          element={
+            <ProtectedRoute>
+              <MainLayout />
+            </ProtectedRoute>
+          }
+        >
+          <Route path="/dashboard" element={<DashboardPage />} />
+
+          <Route path="/robots" element={<Robots />} />
+          <Route path="/robots/details/:id" element={<RobotDetailPage />} />
+
+          <Route path="/missions" element={<MissionPage />} />
+          <Route path="/missions/details/:id" element={<MissionDetailPage />} />
+
+          <Route path="/alerts" element={<AlertPage />} />
+          <Route path="/alerts/details/:id" element={<AlertDetailsPage />} />
+
+          <Route path="/map" element={<MissionsMapPage />} />
+          <Route path="/locations" element={<Locations />} />
+          <Route path="/users" element={<UsersPage />} />
+          <Route path="/permissions" element={<PermissionsPage />} />
+
           <Route path="/test-robot-api" element={<TestRobotForm />} />
-        </Routes>
-      </MainLayout>
+          // Dans votre App.tsx, à l'intérieur du ProtectedRoute
+          <Route path="/open-data" element={<OpenDataPortalPage />} />
+          <Route path="/citizen-reports" element={<CitizenReportsPage />} />
+        </Route>
+      </Routes>
     </BrowserRouter>
-
-
-
-    // <Container maxWidth="md" sx={{ py: 4 }}>
-    //   <Box textAlign="center">
-    //     <Typography variant="h3" gutterBottom>
-    //       🚀 Sira Tanga - Test de Connexion
-    //     </Typography>
-
-    //     <Alert severity={apiStatus.includes('✅') ? "success" : "error"} sx={{ mb: 3 }}>
-    //       {apiStatus}
-    //     </Alert>
-
-    //     <Button
-    //       variant="contained"
-    //       onClick={testAPIConnection}
-    //       sx={{ mb: 3 }}
-    //     >
-    //       Tester la Connexion API
-    //     </Button>
-
-    //     {robots.length > 0 && (
-    //       <Box>
-    //         <Typography variant="h5" gutterBottom>
-    //           Robots Connectés :
-    //         </Typography>
-    //         {robots.map(robot => (
-    //           <Box
-    //             key={robot.id}
-    //             sx={{
-    //               p: 2,
-    //               mb: 2,
-    //               border: '1px solid #ddd',
-    //               borderRadius: 2
-    //             }}
-    //           >
-    //             <Typography variant="h6">{robot.name}</Typography>
-    //             <Typography>Batterie: {robot.battery_level}%</Typography>
-    //             <Typography>Statut: {robot.status}</Typography>
-    //             <Typography>Position: {robot.latitude}, {robot.longitude}</Typography>
-    //           </Box>
-    //         ))}
-    //       </Box>
-    //     )}
-
-    //     <Box sx={{ mt: 4, pt: 3, borderTop: 1, borderColor: 'divider' }}>
-    //       <Typography variant="body2" color="text.secondary">
-    //         Frontend: http://localhost:3001<br />
-    //         Backend: http://localhost:8000<br />
-    //         WebSocket: ws://localhost:8000/ws
-    //       </Typography>
-    //     </Box>
-    //   </Box>
-    // </Container>
   );
 }
 

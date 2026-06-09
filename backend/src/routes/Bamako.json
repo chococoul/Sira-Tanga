@@ -1,0 +1,144 @@
+{
+  "id": "26172193-2a2f-4c71-b1ee-bde8b3dfa950",
+  "name": "Bamako",
+  "lat": 12.649319,
+  "lon": -8.000337,
+  "towns": [
+    {
+      "id": "5320bbc0-9efa-437c-bf94-16d847d3c4eb",
+      "name": "Kati",
+      "lat": 12.669500,
+      "lon": -8.040200,
+      "districts": [
+        { "id": "ae19a29b-cb52-40a8-93e0-09a92b167e59", "name": "NIAMANA", "lat": 12.603910, "lon": -7.936210 },
+        { "id": "4229c01f-1eb9-4a08-8248-4a0c87f502d9", "name": "MISSALABOUGOU", "lat": 12.616720, "lon": -7.978340 },
+        { "id": "6a6d3b78-e2e3-49e1-86e9-664cb54191ee", "name": "SANGAREBOUGOU", "lat": 12.630745, "lon": -7.884680 },
+        { "id": "6c87c5c4-581c-4a3e-bc29-87d5c35568e7", "name": "Kati", "lat": 12.670863, "lon": -8.006819 },
+        { "id": "650b2bfd-0214-441e-a10b-8ee6d7e1cd4c", "name": "TITIBOUGOU", "lat": 12.669328, "lon": -7.913400 },
+        { "id": "b99238a5-e9e3-4054-ac9e-9b6012d2b2a2", "name": "N'Tabacoro ATT Bougou", "lat": 12.647810, "lon": -7.970210 },
+        { "id": "8f96d607-34a8-4a27-a0c0-b03160963485", "name": "MORIBABOUGOU", "lat": 12.684848, "lon": -7.880653 },
+        { "id": "3bbcd777-5bd3-4cfd-868d-bb6c5381e290", "name": "SOLOMANIBOUGOU", "lat": 12.659840, "lon": -8.015300 },
+        { "id": "92f47fa9-42ab-4cac-b80f-e6f00c6248d2", "name": "SARAMBOUGOU", "lat": 12.673950, "lon": -8.021410 }
+      ]
+    },
+
+    {
+      "id": "6d46937a-c64d-4809-87f1-451dc1815b28",
+      "name": "Commune III",
+      "lat": 12.645800,
+      "lon": -8.005900,
+      "districts": [
+        { "id": "75dc219f-3401-4d74-a670-085f82840212", "name": "BAMAKO-COURA", "lat": 12.643112, "lon": -7.993280 },
+        { "id": "ddc4308d-fb69-4008-bb36-0ad38ccab5a0", "name": "DRAVELA", "lat": 12.639881, "lon": -7.996220 },
+        { "id": "e21cc872-5c8e-4426-aada-132f0fc3bd66", "name": "DARSALAM", "lat": 12.642170, "lon": -7.989800 },
+        { "id": "c99d8476-1082-458a-98a9-202d0f7c0469", "name": "BAMAKO-COURA BOLIBANA EX-BASE", "lat": 12.640311, "lon": -7.992810 },
+        { "id": "f80f6c06-45cb-4484-bf8f-2ffedb4ee06e", "name": "SOGONAFIN/MINKOUNGO", "lat": 12.646810, "lon": -8.003420 },
+        { "id": "877fb7a1-75c3-4613-b70b-37df36f13018", "name": "N'TOMINKOROBOUGOU", "lat": 12.652110, "lon": -8.010120 },
+        { "id": "87461c5a-febd-48bb-a1f4-39e1e46eeb75", "name": "OUOLOFOBOUGOU", "lat": 12.644611, "lon": -7.987910 },
+        { "id": "3540f09b-b520-451f-ac55-3da7113ed1a2", "name": "KOULOUBA/KOULOUBA-VILLAGE", "lat": 12.648212, "lon": -7.971220 },
+        { "id": "5aa5534d-56d0-40fd-9a27-5350b514cd78", "name": "BADIALAN 1", "lat": 12.643980, "lon": -7.989510 },
+        { "id": "f8c62f94-953b-45d7-b7ae-55b18ea5f60f", "name": "KODABOUGOU", "lat": 12.651120, "lon": -8.008310 },
+        { "id": "278bec99-d699-4009-988f-5db5cd1f6828", "name": "OUOLOFOBOUGOU BOLIBANA", "lat": 12.643500, "lon": -7.986710 },
+        { "id": "23a79970-cd84-430b-b1d4-7747c375aa5d", "name": "CENTRE COMMERCIAL", "lat": 12.642215, "lon": -7.992111 },
+        { "id": "88c3a63a-cac7-432b-af54-9a87bd3611d5", "name": "DRAVELA BOLIBANA", "lat": 12.640012, "lon": -7.994810 },
+        { "id": "2f7258c1-9c6e-4ca2-b681-9bddeb3b250a", "name": "BADIALAN 2", "lat": 12.642612, "lon": -7.988810 },
+        { "id": "8fafade2-6189-47f1-bfde-9d402609273c", "name": "SAME", "lat": 12.646110, "lon": -7.997112 },
+        { "id": "bab4721f-bee1-48f9-bc53-c6738d44f1f3", "name": "NIOMIRAMBOUGOU", "lat": 12.648912, "lon": -7.997512 },
+        { "id": "2a478361-aefc-49f8-85f6-e14d1d8597f5", "name": "BADIALAN 3", "lat": 12.641212, "lon": -7.987410 },
+        { "id": "c00b21ca-b944-43fb-9642-f0d8f28e0a09", "name": "POINT G", "lat": 12.658212, "lon": -7.966510 }
+      ]
+    },
+
+    {
+      "id": "5fd46241-302d-4dc1-a2b2-4aff47a2ac84",
+      "name": "Commune V",
+      "lat": 12.611900,
+      "lon": -7.983800,
+      "districts": [
+        { "id": "2e7aedd2-3d68-4921-a996-4c4e6f6b9af5", "name": "BADALABOUGOU", "lat": 12.616012, "lon": -7.999312 },
+        { "id": "854caff5-ca1d-44ff-b1c2-671d5fff4f82", "name": "FLABOUGOU-DAOUDABOUGOU", "lat": 12.605910, "lon": -7.999210 },
+        { "id": "4d066274-f356-41aa-88d9-7d10f90521c4", "name": "QUARTIER SEMA", "lat": 12.602115, "lon": -7.988910 },
+        { "id": "18db2c21-71b0-4f8e-8b18-97f3daa0eda6", "name": "SABALIBOUGOU", "lat": 12.608712, "lon": -7.950710 },
+        { "id": "57122456-c15e-4e2e-9e70-a61a4df4cad0", "name": "TOROKOROBOUGOU", "lat": 12.602512, "lon": -7.975712 },
+        { "id": "ea4af0c0-dfbe-491c-ab0c-ab0e94ef9e7f", "name": "KALABANCOURA", "lat": 12.599212, "lon": -7.954312 },
+        { "id": "6a6076f9-6e5a-42b1-b427-c25bdeefa21b", "name": "QUARTIER MALI", "lat": 12.611212, "lon": -7.964512 },
+        { "id": "d324ad00-67de-43a7-943f-ea3938c09da3", "name": "SEMA II", "lat": 12.603512, "lon": -7.990812 },
+        { "id": "dc5bfe6a-711f-49b9-83ce-f47dc5b1cc58", "name": "BACO-DJIKORONI", "lat": 12.606812, "lon": -8.003112 }
+      ]
+    },
+
+    {
+      "id": "e30d6517-f09d-4f07-9dbb-7583efd65079",
+      "name": "Commune I",
+      "lat": 12.654300,
+      "lon": -7.980200,
+      "districts": [
+        { "id": "7bca6137-b107-4397-b253-1fda06150b4e", "name": "BANCONI", "lat": 12.658512, "lon": -7.985112 },
+        { "id": "fc36074e-3a9c-41a5-833a-94b13627d9a0", "name": "SIKORONI (MEKIN SICORO)", "lat": 12.653710, "lon": -7.975010 },
+        { "id": "625e00e0-48ad-47fb-8f61-a3e04ad9cc02", "name": "DIELIBOUGOU", "lat": 12.657012, "lon": -7.986212 },
+        { "id": "2075e2ca-02dd-4200-a7e5-ababfae272c2", "name": "FADJIGUILA", "lat": 12.662212, "lon": -7.991712 },
+        { "id": "add824ae-24c2-4f91-aeb5-b24dfab76718", "name": "BOULKASSOUMBOUGOU", "lat": 12.650512, "lon": -7.976212 },
+        { "id": "37129f81-b396-43e0-ae9b-b5e5ba1ada27", "name": "SOTUBA", "lat": 12.641112, "lon": -7.918012 },
+        { "id": "e58ae82c-54b6-4b21-9cf9-c2a2014f7452", "name": "KOROFINA SUD", "lat": 12.648512, "lon": -7.980812 },
+        { "id": "c24cf323-e4e4-4ff6-b757-c808180d521a", "name": "KOROFINA NORD", "lat": 12.653812, "lon": -7.976512 },
+        { "id": "67bbfe35-5d5f-4680-a1a0-d7f7b5c4441f", "name": "DOUMAZANA", "lat": 12.633512, "lon": -7.926212 }
+      ]
+    },
+
+    {
+      "id": "099380d2-f2fb-4e03-a587-a88c4b656d2e",
+      "name": "Commune VI",
+      "lat": 12.594900,
+      "lon": -7.928900,
+      "districts": [
+        { "id": "89e37a7b-45d8-486d-b1d2-15d9f50903e9", "name": "FALADIE", "lat": 12.610000, "lon": -7.947889 },
+        { "id": "f7b095a5-f479-4ad4-8b41-57a03bbd2919", "name": "BANANKABOUGOU", "lat": 12.597817, "lon": -7.936788 },
+        { "id": "5dd5efa9-3c35-42a6-aec2-58d2e5ff7288", "name": "YIRIMADJO", "lat": 12.616765, "lon": -7.901934 },
+        { "id": "097ee067-2c8b-4b2a-93de-69bd605149d0", "name": "NIAMAKORO", "lat": 12.597910, "lon": -7.931110 },
+        { "id": "bd45fa37-3b93-411e-b5d5-840098a14c0b", "name": "MISSABOUGOU", "lat": 12.607310, "lon": -7.942910 },
+        { "id": "d74b1c1c-a21c-4105-b8d0-acd375ffc491", "name": "MAGNAMBOUGOU", "lat": 12.626410, "lon": -7.938710 },
+        { "id": "74431432-4e1b-4afd-8e07-bf65befccbfe", "name": "SENOU", "lat": 12.532912, "lon": -7.949012 },
+        { "id": "50fc7bb0-5afd-439f-8cf8-cd884a64b914", "name": "DIANEGUELA", "lat": 12.611412, "lon": -7.933112 },
+        { "id": "5cc73149-f1ba-4651-ae8d-ec4e37e6c4da", "name": "SOKORODJI", "lat": 12.574112, "lon": -7.911912 },
+        { "id": "e4472587-a286-4f73-971c-fd8dd7acf787", "name": "SOGONIKO", "lat": 12.621212, "lon": -7.976512 }
+      ]
+    },
+
+    {
+      "id": "bb3fabdd-7dda-4975-ac35-b8cf1ec7513f",
+      "name": "Commune II",
+      "lat": 12.652100,
+      "lon": -7.993000,
+      "districts": [
+        { "id": "fe313e91-2091-4d73-8960-085f92c380dd", "name": "T-S-F", "lat": 12.646512, "lon": -7.984210 },
+        { "id": "97d96286-75ed-496e-8c7c-1388f7e2075f", "name": "BAKARIBOUGOU", "lat": 12.647012, "lon": -7.997012 },
+        { "id": "cf1f7f3e-0c70-4e18-9240-3bb506b9b81a", "name": "BOZOLA", "lat": 12.649510, "lon": -7.992510 },
+        { "id": "9e3df7e3-7be1-44ae-b8b7-4225097e9c5d", "name": "MEDINA-COURA", "lat": 12.648112, "lon": -7.990812 },
+        { "id": "72d94f98-e994-458e-be43-7dc694edffde", "name": "BAGADADJI", "lat": 12.643510, "lon": -7.993210 },
+        { "id": "710931fa-6789-491a-88b3-7f62a7abb7e6", "name": "ZONE INDUSTRIELLE + BOUGOUBA", "lat": 12.646012, "lon": -7.998010 },
+        { "id": "c27f4176-abc1-496b-a4e7-7ffeba459b1f", "name": "NIARELA", "lat": 12.640110, "lon": -7.992010 },
+        { "id": "faf83c61-c3ad-4aab-b003-a8cf6b65c9cb", "name": "HIPPODROME", "lat": 12.629410, "lon": -7.990110 },
+        { "id": "d0bbceb6-c250-451b-a61f-a918ce143f1c", "name": "BOUGOUBA", "lat": 12.642110, "lon": -7.994310 },
+        { "id": "0c802bdf-4dde-4380-99c1-d92d1d249c18", "name": "QUINZAMBOUGOU", "lat": 12.653112, "lon": -7.999610 },
+        { "id": "c3010e7e-e603-4420-af5b-fd19310a6642", "name": "MISSIRA", "lat": 12.649812, "lon": -7.987412 }
+      ]
+    },
+
+    {
+      "id": "e7beff49-6e55-4c10-aede-c6b79bf521ec",
+      "name": "Commune IV",
+      "lat": 12.648500,
+      "lon": -8.022600,
+      "districts": [
+        { "id": "e9606ea3-28f9-4cd6-aca6-0576d80f445a", "name": "HAMDALLAYE", "lat": 12.646743, "lon": -8.032350 },
+        { "id": "8cf100b5-683a-4fd7-9fb8-21856ad37525", "name": "LASSA", "lat": 12.643212, "lon": -8.010012 },
+        { "id": "f987cffe-05ef-403d-8f7e-35f465fa55de", "name": "TALICO", "lat": 12.657212, "lon": -8.019012 },
+        { "id": "bb259f73-dad9-436b-8b3a-398c0add97c7", "name": "SEBENINKORO", "lat": 12.655212, "lon": -8.028712 },
+        { "id": "5790703d-32be-4922-912b-5c97cbd48961", "name": "DOGODOUMA", "lat": 12.651212, "lon": -8.036212 },
+        { "id": "1ae62abd-5f32-4e52-863b-b19129b55d8b", "name": "LAFIABOUGOU", "lat": 12.641212, "lon": -8.007212 },
+        { "id": "f06ed896-07fb-4404-bf03-d7bd2f20bb46", "name": "DJIKORONI-PARA", "lat": 12.639212, "lon": -8.014512 },
+        { "id": "d9b76b24-c740-4047-ae2c-e7104b53c913", "name": "KALABAMBOUGOU", "lat": 12.637212, "lon": -8.032112 }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,4 @@
 import React from "react";
-import { IBreadcrumbData } from "../type";
 
 interface BreadcrumbProps {
     data: IBreadcrumbData;

@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import Alerts from "../../helpers/Alerts";
 import Spinners from "../../helpers/Spinners";
-import { IResponse } from "../../type";
+// import { IResponse } from "../../type";
 
 interface ConfirmModalProps {
     title: string;

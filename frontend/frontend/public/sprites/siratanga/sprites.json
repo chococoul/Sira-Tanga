@@ -1,0 +1,81 @@
+{
+    "robot_idle": {
+        "x": 0,
+        "y": 0,
+        "width": 64,
+        "height": 64,
+        "pixelRatio": 1
+    },
+    "robot_mission": {
+        "x": 64,
+        "y": 0,
+        "width": 64,
+        "height": 64
+    },
+    "robot_error": {
+        "x": 128,
+        "y": 0,
+        "width": 64,
+        "height": 64
+    },
+    "robot_battery_low": {
+        "x": 192,
+        "y": 0,
+        "width": 64,
+        "height": 64
+    },
+    "mission_pending": {
+        "x": 0,
+        "y": 64,
+        "width": 64,
+        "height": 64
+    },
+    "mission_running": {
+        "x": 64,
+        "y": 64,
+        "width": 64,
+        "height": 64
+    },
+    "mission_done": {
+        "x": 128,
+        "y": 64,
+        "width": 64,
+        "height": 64
+    },
+    "mission_cancelled": {
+        "x": 192,
+        "y": 64,
+        "width": 64,
+        "height": 64
+    },
+    "alert_waste": {
+        "x": 0,
+        "y": 128,
+        "width": 64,
+        "height": 64
+    },
+    "alert_security": {
+        "x": 64,
+        "y": 128,
+        "width": 64,
+        "height": 64
+    },
+    "alert_flood": {
+        "x": 128,
+        "y": 128,
+        "width": 64,
+        "height": 64
+    },
+    "alert_robot": {
+        "x": 192,
+        "y": 128,
+        "width": 64,
+        "height": 64
+    },
+    "alert_critical": {
+        "x": 256,
+        "y": 128,
+        "width": 64,
+        "height": 64
+    }
+}

@@ -1,39 +1,50 @@
-import axios from "axios";
 import { api } from "../../services/api";
-import { IMission } from "../../type";
+// import { IMission, IMissionCreate, IMissionUpdate } from "../../type";
 
+// LIST
+export async function listMissions(): Promise<IMission[]> {
+    const res = await api.get<IMission[]>("/missions/");
+    return res.data;
+}
 
+// GET ONE
+export async function getMission(id: string): Promise<IMission> {
+    const res = await api.get<IMission>(`/missions/${id}`);
+    return res.data;
+}
 
-export function getMissions() {
-    return new Promise<{ data: IMission[]; status: number }>((resolve, reject) => {
-        axios
-            .get(api + "/Accounting/account/list")
-            .then((res: any) => {
-                if (res.data) {
-                    resolve({ data: res.data, status: res.status });
-                }
-            })
-            .catch((error: any) => {
-                reject(error);
-            });
-    });
+// CREATE
+export async function createMission(data: IMissionCreate): Promise<IMission> {
+    const res = await api.post<IMission>("/missions/", data);
+    return res.data;
+}
+
+// UPDATE
+export async function updateMission(id: string, data: IMissionUpdate): Promise<IMission> {
+    const res = await api.patch<IMission>(`/missions/${id}`, data);
+    return res.data;
+}
+
+// DELETE
+export async function deleteMission(id: string): Promise<void> {
+    await api.delete(`/missions/${id}`);
 }
 
 
+export async function startMission(id: string): Promise<{ message: string; mission: IMission } | IMission> {
+    const res = await api.post<{ message?: string; mission?: IMission }>(`/missions/${id}/start`);
+    // Certains back renvoient { message, mission }, d’autres directement la mission
+    return (res.data?.mission as IMission) ?? (res.data as any);
+}
 
-// export function createAccountOperation(data: IAccountOperation) {
-//     return new Promise<{ data: string; status: number }>((resolve, reject) => {
-//         axios
-//             .post(api + "/Accounting/account/accountOperation/create", data)
-//             .then((res: any) => {
-//                 if (res.data) {
-//                     resolve({ data: res.data, status: res.status });
-//                 }
-//             })
-//             .catch((error: any) => {
-//                 console.error("error", error);
-//                 reject(error);
-//             });
-//     });
-// }
+/** Terminer une mission */
+export async function completeMission(id: string): Promise<{ message: string; mission: IMission } | IMission> {
+    const res = await api.post<{ message?: string; mission?: IMission }>(`/missions/${id}/complete`);
+    return (res.data?.mission as IMission) ?? (res.data as any);
+}
 
+/** Annuler une mission */
+export async function cancelMission(id: string): Promise<{ message: string; mission: IMission } | IMission> {
+    const res = await api.post<{ message?: string; mission?: IMission }>(`/missions/${id}/cancel`);
+    return (res.data?.mission as IMission) ?? (res.data as any);
+}

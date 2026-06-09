@@ -1,46 +1,38 @@
-import React, { ReactNode } from "react";
-import { useLocation } from "react-router-dom";
-// import Footer from "./Footer";
+import { Outlet, useLocation } from "react-router-dom";
 import Header from "./Header";
 import Sidebar from "./SideBar";
 import Footer from "./Footer";
-// import Sidebar from "./Sidebar";
 
-interface MainLayoutProps {
-    children: ReactNode;
-}
+const MainLayout = () => {
+    const location = useLocation();
+    const isLoginPage = location.pathname.includes("login");
 
-const MainLayout: React.FC<MainLayoutProps> = ({ children }) => {
+    // ✅ LOGIN PAGE (no layout)
+    if (isLoginPage) {
+        return <Outlet />;
+    }
 
-    const usePathname = () => {
-        const location = useLocation();
-        return location.pathname;
-    };
-
+    // ✅ FULL APP LAYOUT
     return (
         <>
-            {!usePathname().includes("login") ?
-                <>
-                    <div id="main-wrapper">
-                        <Sidebar />
-                        <div className="page-wrapper">
-                            <Header />
-                            <div className="body-wrapper">
-                                {children}
-                                <Footer />
-                            </div>
-                        </div>
-                    </div>
-                    <div className="dark-transparent sidebarToggler"></div>
-                </>
-                :
-                <>
-                    {children}
-                </>
-            }
+            <div id="main-wrapper">
+                <Sidebar />
 
+                <div className="page-wrapper">
+                    <Header />
+
+                    <div className="body-wrapper">
+                        {/* ✅ ROUTED PAGES */}
+                        <Outlet />
+
+                        <Footer />
+                    </div>
+                </div>
+            </div>
+
+            <div className="dark-transparent sidebarToggler" />
         </>
-    )
-}
+    );
+};
 
 export default MainLayout;

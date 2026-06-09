@@ -39,19 +39,39 @@ export function useFilterableList<T>(
         if (searchTerm.trim() !== "" && searchableFields.length > 0) {
             const term = searchTerm.toLowerCase();
 
+            // tempData = tempData.filter(item =>
+            //     searchableFields.some(field => {
+            //         const value = valueMapper?.[field]?.(item) ?? getNestedValue(item, field);
+            //         const valuesToCheck = extractValues(value);
+
+            //         return valuesToCheck.some(
+            //             v =>
+            //                 v !== null &&
+            //                 v !== undefined &&
+            //                 v.toString().toLowerCase().includes(term)
+            //         );
+            //     })
+            // );
             tempData = tempData.filter(item =>
                 searchableFields.some(field => {
                     const value = valueMapper?.[field]?.(item) ?? getNestedValue(item, field);
                     const valuesToCheck = extractValues(value);
 
-                    return valuesToCheck.some(
-                        v =>
-                            v !== null &&
-                            v !== undefined &&
-                            v.toString().toLowerCase().includes(term)
-                    );
+                    return valuesToCheck.some(v => {
+                        if (v === null || v === undefined) return false;
+
+                        // If the field is "paiement" or any select, use exact match
+                        if (field === "paymentsLabel") { // or any other select field
+                            return String(v).trim().toLowerCase() === searchTerm.trim().toLowerCase()
+
+                        }
+
+                        // Otherwise fallback to partial match
+                        return v.toString().toLowerCase().includes(searchTerm.toLowerCase());
+                    });
                 })
             );
+
         }
 
         return tempData;

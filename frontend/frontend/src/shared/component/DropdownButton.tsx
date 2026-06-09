@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { IDropdownButtonData } from "../../type";
+// import { IDropdownButtonData } from "../../type";
 
 interface DropdownButtonProps {
     data?: IDropdownButtonData;

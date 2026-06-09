@@ -4,7 +4,7 @@ import { useAppSelector } from "../../app/hooks";
 // import { selectAuthUserPermissions } from "../../features/user/userSlice";
 import Alerts from "../../helpers/Alerts";
 import Button from "./Button";
-import { IButtonData, IField, IModalData, IResponse } from "../../type";
+// import { IButtonData, IField, IModalData, IResponse } from "../../type";
 
 interface ModalProps {
     data: IModalData;

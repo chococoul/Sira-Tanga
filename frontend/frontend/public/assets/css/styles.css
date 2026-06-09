@@ -1,5 +1,7 @@
 @charset "UTF-8";
 @import url(https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap);
+@import "leaflet/dist/leaflet.css";
+@import "leaflet-draw/dist/leaflet.draw.css";
 
 /*!
  * Tabler Icons 1.112.0 by tabler - https://tabler.io
@@ -48241,4 +48243,349 @@ body .connect-sorting-content {
 .data-table-actions .dropdown-menu {
     z-index: 1060;
     /* Above Bootstrap modal (1050) and cards */
+}
+
+.modern-popup .maplibregl-popup-content {
+    padding: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+    font-family: Inter, system-ui, sans-serif;
+}
+
+.popup-card {
+    padding: 16px 18px;
+    background: white;
+    min-width: 260px;
+}
+
+.popup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.popup-title {
+    font-weight: 600;
+    font-size: 15px;
+    color: #111827;
+}
+
+.popup-status {
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.popup-status.on_mission {
+    background: #e0f2fe;
+    color: #0369a1;
+}
+
+.popup-status.idle {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+.popup-body {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.popup-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #4b5563;
+}
+
+.popup-row strong {
+    color: #111827;
+    font-weight: 600;
+}
+
+/* ROBOT MARKER - Dynamic status colors */
+.robot-marker {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 2px solid white;
+    box-shadow: 0 0 4px rgba(0, 0, 0, .4);
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.robot-marker:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 8px rgba(0, 0, 0, .5);
+}
+
+/* Robot status-specific colors */
+.robot-status-idle {
+    background: #28a745;
+    animation: none;
+}
+
+.robot-status-on_mission {
+    background: #0d6efd;
+    animation: pulse-blue 1.5s infinite;
+}
+
+.robot-status-charging {
+    background: #ffc107;
+    animation: pulse-yellow 1.5s infinite;
+}
+
+.robot-status-maintenance {
+    background: #fd7e14;
+}
+
+.robot-status-error {
+    background: #dc3545;
+    animation: shake 0.5s ease-in-out infinite;
+}
+
+.mission-marker {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 2px solid white;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.mission-marker:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Mission marker animations */
+.mission-in_progress {
+    background: #0d6efd;
+    animation: pulse-blue 1.5s infinite;
+    box-shadow: 0 0 8px rgba(13, 110, 253, 0.5);
+}
+
+.mission-pending {
+    background: #6c757d;
+    animation: pulse-gray 2s infinite;
+}
+
+.mission-completed {
+    background: #198754;
+    animation: none;
+}
+
+.mission-cancelled {
+    background: #dc3545;
+    animation: none;
+}
+
+/* Alert marker enhancements */
+/* Alert markers */
+.alert-marker {
+    width: 22px;
+    height: 22px;
+    border: 2px solid white;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.alert-marker:hover {
+    transform: scale(1.2);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Alert severity colors */
+.alert-critical {
+    background: #dc3545;
+    animation: pulse-red 1s infinite;
+}
+
+.alert-high {
+    background: #fd7e14;
+    animation: pulse-orange 1.5s infinite;
+}
+
+.alert-medium {
+    background: #ffc107;
+}
+
+.alert-low {
+    background: #20c997;
+}
+
+.alert-info {
+    background: #0dcaf0;
+}
+
+/* Add a warning icon inside critical alerts */
+.alert-critical::after {
+    content: "⚠️";
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    font-size: 12px;
+    background: white;
+    border-radius: 50%;
+    width: 16px;
+    height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+/* Animations */
+@keyframes pulse-blue {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+        box-shadow: 0 0 0 0 rgba(13, 110, 253, 0.7);
+    }
+
+    50% {
+        transform: scale(1.1);
+        opacity: 0.9;
+        box-shadow: 0 0 0 8px rgba(13, 110, 253, 0);
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+        box-shadow: 0 0 0 0 rgba(13, 110, 253, 0);
+    }
+}
+
+@keyframes pulse-gray {
+    0% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+
+    50% {
+        transform: scale(1.05);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+}
+
+@keyframes pulse-yellow {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(255, 193, 7, 0.7);
+    }
+
+    50% {
+        transform: scale(1.1);
+        box-shadow: 0 0 0 8px rgba(255, 193, 7, 0);
+    }
+
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(255, 193, 7, 0);
+    }
+}
+
+@keyframes shake {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-2px);
+    }
+
+    75% {
+        transform: translateX(2px);
+    }
+}
+
+/* Popup animations for better UX */
+.modern-popup {
+    animation: fadeInUp 0.2s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Button hover effects in popups */
+button[data-action] {
+    transition: all 0.2s ease;
+}
+
+button[data-action]:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.05);
+}
+
+button[data-action]:active {
+    transform: translateY(1px);
+}
+
+
+
+
+/* Animations */
+@keyframes pulse-red {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(220, 53, 69, 0.7);
+    }
+
+    50% {
+        transform: scale(1.1);
+        box-shadow: 0 0 0 8px rgba(220, 53, 69, 0);
+    }
+
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(220, 53, 69, 0);
+    }
+}
+
+@keyframes pulse-orange {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(253, 126, 20, 0.7);
+    }
+
+    50% {
+        transform: scale(1.1);
+        box-shadow: 0 0 0 8px rgba(253, 126, 20, 0);
+    }
+
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(253, 126, 20, 0);
+    }
 }

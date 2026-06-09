@@ -7,7 +7,6 @@ import {
     selectFilteredRobots,
     selectError,
     setFilters,
-    setSelectedRobot,
     toggleRobotSelection,
     selectSelectedRobotIds,
     startRobotMissionAsync,
@@ -24,12 +23,12 @@ import Button from "../../shared/component/Button";
 import Spinners from '../../helpers/Spinners';
 import SearchBox from '../../helpers/SearchBox';
 import { useFilterableList } from '../../shared/component/UserFilterableList';
-import { IResponse, IRobot, IRobotCreate } from '../../type';
+// import { IResponse, IRobot, IRobotCreate } from '../../type';
 import FormModal from '../../shared/component/FormModal';
 import ConfirmModal from '../../shared/component/ConfirmModal';
 import Toastr from '../../shared/component/Toastr';
 import { useNavigate } from 'react-router-dom';
-
+import { UNDP_TAGS, UNDP_TAG_LABELS, hasUNDPTag } from '../../types/undp-tags';
 const Robots: React.FC = () => {
     const dispatch = useAppDispatch();
     const navigate = useNavigate();
@@ -49,7 +48,7 @@ const Robots: React.FC = () => {
     // Add these state variables
     const [isEditModalOpen, setEditModalOpen] = useState<boolean>(false);
     const [editingRobot, setEditingRobot] = useState<IRobot | null>(null);
-    // const [editRobotFields, setEditRobotFields] = useState<any[]>([]);
+    const MIN_BATTERY_TO_START = 30; // Minimum battery level to start a mission
     useEffect(() => {
         dispatch(fetchRobotsAsync());
     }, [dispatch]);
@@ -165,19 +164,25 @@ const Robots: React.FC = () => {
         },
         {
             name: "tags",
-            label: "Tags",
+            label: "Tags (Zones d'impact)",
             type: "select",
             options: [
+                // Tags techniques
                 { label: "Urbain", value: "urban" },
                 { label: "Autonome", value: "autonomous" },
                 { label: "Solaire", value: "solar" },
-                { label: "Test", value: "test" },
-                { label: "Production", value: "production" },
+
+                // 🌟 Tags UNDP avec labels automatiques
+                { label: UNDP_TAG_LABELS[UNDP_TAGS.MARKET_ZONE], value: UNDP_TAGS.MARKET_ZONE },
+                { label: UNDP_TAG_LABELS[UNDP_TAGS.CITIZEN_REPORTS], value: UNDP_TAGS.CITIZEN_REPORTS },
+                { label: UNDP_TAG_LABELS[UNDP_TAGS.FLOOD_PRONE], value: UNDP_TAGS.FLOOD_PRONE },
+                { label: UNDP_TAG_LABELS[UNDP_TAGS.OPEN_DATA], value: UNDP_TAGS.OPEN_DATA },
+                { label: UNDP_TAG_LABELS[UNDP_TAGS.WOMEN_SAFETY], value: UNDP_TAGS.WOMEN_SAFETY },
+                { label: UNDP_TAG_LABELS[UNDP_TAGS.SANITATION_CRITICAL], value: UNDP_TAGS.SANITATION_CRITICAL },
             ],
             isMulti: true,
             required: false,
-
-        },
+        }
         // Remove the systems field from the form - let the backend handle defaults
         // OR create a simpler way to handle systems
 
@@ -260,14 +265,21 @@ const Robots: React.FC = () => {
         },
         {
             name: "tags",
-            label: "Tags",
+            label: "Tags (Zones d'impact)",
             type: "select",
             options: [
+                // Tags techniques existants
                 { label: "Urbain", value: "urban" },
                 { label: "Autonome", value: "autonomous" },
                 { label: "Solaire", value: "solar" },
                 { label: "Test", value: "test" },
                 { label: "Production", value: "production" },
+
+                // 🌟 NOUVEAUX TAGS UNDP - Impact Social
+                { label: "🛡️ Zone Marché (Genre)", value: "market_zone" },
+                { label: "📱 Signalements Citoyens", value: "citizen_reports" },
+                { label: "🌊 Zone Inondable", value: "flood_prone" },
+                { label: "📊 Open Data", value: "open_data" },
             ],
             isMulti: true,
             required: false,
@@ -426,9 +438,18 @@ const Robots: React.FC = () => {
         dispatch(startRobotMissionAsync(robotId));
     };
 
-    const handleStopMission = (robotId: string) => {
-        dispatch(stopRobotMissionAsync(robotId));
+    const handleStopMission = async (robotId: string) => {
+        try {
+            await dispatch(stopRobotMissionAsync(robotId)).unwrap();
+            setToastrTitle('Succès'); setToastrMessage('Mission arrêtée.');
+            setToastrType('success'); setShowToastr(true);
+            dispatch(fetchRobotsAsync());
+        } catch (err: any) {
+            setToastrTitle('Erreur'); setToastrMessage(err?.message || 'Échec de l’arrêt.');
+            setToastrType('error'); setShowToastr(true);
+        }
     };
+
 
     const handleCharge = (robotId: string) => {
         dispatch(chargeRobotAsync(robotId));
@@ -549,8 +570,6 @@ const Robots: React.FC = () => {
     }, [selectedRobot]);
 
 
-    // Put these above your component or in a small utils file.
-
     const statusToBadgeClass: Record<IRobot['status'], string> = {
         idle: 'text-bg-success',       // Disponible
         on_mission: 'text-bg-primary', // En mission
@@ -567,67 +586,70 @@ const Robots: React.FC = () => {
         error: 'Erreur',
     };
 
-    // Define columns for DataTable
+    const tryStartMission = async (robot: IRobot) => {
+        if (robot.status !== 'idle') {
+            setToastrTitle('Action non permise');
+            setToastrMessage(`Le robot doit être "Disponible" pour démarrer une mission.`);
+            setToastrType('warning'); setShowToastr(true);
+            return;
+        }
+        if (robot.battery_level < MIN_BATTERY_TO_START) {
+            setToastrTitle('Batterie insuffisante');
+            setToastrMessage(`La batterie (${robot.battery_level}%) est trop faible pour démarrer.`);
+            setToastrType('warning'); setShowToastr(true);
+            return;
+        }
+
+        try {
+            await dispatch(startRobotMissionAsync(robot.id)).unwrap();
+            setToastrTitle('Succès'); setToastrMessage(`Mission démarrée pour "${robot.name}".`);
+            setToastrType('success'); setShowToastr(true);
+            dispatch(fetchRobotsAsync());
+        } catch (err: any) {
+            setToastrTitle('Erreur'); setToastrMessage(err?.message || 'Échec du démarrage.');
+            setToastrType('error'); setShowToastr(true);
+        }
+    };
+
     const columns = useMemo(
         () => [
-            {
-                name: (
-                    <input
-                        type="checkbox"
-                        className="rounded border-gray-300"
-                        checked={selectedIds.length === robots.length && robots.length > 0}
-                        onChange={(e) => {
-                            if (e.target.checked) {
-                                robots.forEach(robot => {
-                                    if (!selectedIds.includes(robot.id)) {
-                                        dispatch(toggleRobotSelection(robot.id));
-                                    }
-                                });
-                            } else {
-                                robots.forEach(robot => {
-                                    if (selectedIds.includes(robot.id)) {
-                                        dispatch(toggleRobotSelection(robot.id));
-                                    }
-                                });
-                            }
-                        }}
-                    />
-                ),
-                cell: (row: any) => (
-                    <input
-                        type="checkbox"
-                        className="rounded border-gray-300"
-                        checked={selectedIds.includes(row.id)}
-                        onChange={() => dispatch(toggleRobotSelection(row.id))}
-                    />
-                ),
-                width: '60px',
-                center: true,
-                sortable: false,
-                wrap: true,
-            },
+
             {
                 name: 'Nom',
                 selector: (row: any) => row.name,
                 sortable: true,
                 wrap: true,
                 cell: (row: any) => (
-                    <div
-                        className="flex items-center cursor-pointer"
-                        onClick={() => { setSelectedRobot(row) }}
-                    >
-                        <div className="h-10 w-10 rounded-full bg-gradient-to-r from-blue-500 to-purple-600 flex items-center justify-center">
-                            <span className="text-white font-bold">
-                                {row.name.charAt(0)}
-                            </span>
+                    <div className="d-flex align-items-center" style={{ cursor: 'pointer' }} onClick={() => setSelectedRobot(row)}>
+                        <div className="me-3" style={{
+                            height: '40px', width: '40px', borderRadius: '50%',
+                            background: 'linear-gradient(45deg, #3b82f6, #9333ea)',
+                            display: 'flex', alignItems: 'center', justifyContent: 'center'
+                        }}>
+                            <span className="text-white fw-bold">{row.name.charAt(0)}</span>
                         </div>
-                        <div className="ml-4">
-                            <div className="text-sm font-medium text-gray-900">
+                        <div>
+                            <div className="fw-bold text-dark d-flex align-items-center flex-wrap gap-1">
                                 {row.name}
+
+                                {/* 🌟 Badges UNDP avec les constantes */}
+                                {hasUNDPTag(row.tags, UNDP_TAGS.MARKET_ZONE) && (
+                                    <span className="badge bg-light text-purple border" title="Zone sensible au genre">
+                                        <i className="ti ti-shield-lock"></i> Genre
+                                    </span>
+                                )}
+                                {hasUNDPTag(row.tags, UNDP_TAGS.CITIZEN_REPORTS) && (
+                                    <span className="badge bg-light text-primary border" title="Signalements citoyens">
+                                        <i className="ti ti-message-circle"></i> Citoyen
+                                    </span>
+                                )}
+                                {hasUNDPTag(row.tags, UNDP_TAGS.FLOOD_PRONE) && (
+                                    <span className="badge bg-light text-info border" title="Zone inondable">
+                                        <i className="ti ti-cloud-rain"></i> Inondation
+                                    </span>
+                                )}
                             </div>
-                            <div className="text-sm text-gray-500">
-                                {row.model || 'Sira-Tanga V1'}
-                            </div>
+                            <div className="text-muted small">{row.model || 'Sira-Tanga V1'}</div>
                         </div>
                     </div>
                 ),
@@ -836,17 +858,17 @@ const Robots: React.FC = () => {
                     return (
                         <div className="action-btn d-flex align-items-center gap-1 data-table-actions">
                             {/* Quick view */}
-                            <a
+                            {/* <a
                                 href="#"
                                 className="text-info"
                                 title="Voir détails"
                                 onClick={(e) => { e.preventDefault(); setSelectedRobot(row); }}
                             >
                                 <i className="ti ti-eye fs-5" />
-                            </a>
+                            </a> */}
 
                             {/* Edit */}
-                            <a
+                            {/* <a
                                 href="#"
                                 className="text-warning"
                                 title="Modifier"
@@ -857,6 +879,14 @@ const Robots: React.FC = () => {
                                 }}
                             >
                                 <i className="ti ti-edit fs-5" />
+                            </a> */}
+                            <a
+                                className="text-dark edit"
+                                onClick={() => {
+                                    navigate(`/robots/details/${row.id}`);
+                                }}
+                            >
+                                <i className="ti ti-pencil fs-5"></i>
                             </a>
 
                             {/* Status-aware quick actions */}
@@ -903,176 +933,7 @@ const Robots: React.FC = () => {
                             )}
 
                             {/* More actions: dropdown */}
-                            <div className="dropdown d-inline">
-                                <a
-                                    href="#"
-                                    className="text-secondary dropdown-toggle"
-                                    data-bs-toggle="dropdown"
-                                    onClick={(e) => e.preventDefault()}
-                                    title="Plus d'actions"
-                                >
-                                    <i className="ti ti-dots-vertical fs-5" />
-                                </a>
-                                <ul className="dropdown-menu dropdown-menu-end">
-                                    {/* Navigation / Mission */}
-                                    {isIdle && (
-                                        <>
-                                            <li>
-                                                <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); openMissionPlanner(row); }}>
-                                                    <i className="ti ti-route me-2" /> Planifier une mission…
-                                                </a>
-                                            </li>
-                                            <li>
-                                                <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); openGeofenceEditor(row); }}>
-                                                    <i className="ti ti-fence me-2" /> Gérer géo‑clôtures
-                                                </a>
-                                            </li>
-                                            <li>
-                                                <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); simulateRoute(row.id); }}>
-                                                    <i className="ti ti-map me-2" /> Simuler l’itinéraire
-                                                </a>
-                                            </li>
-                                        </>
-                                    )}
 
-                                    {isOnMission && (
-                                        <>
-                                            <li>
-                                                <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); rerouteMission(row.id); }}>
-                                                    <i className="ti ti-arrows-exchange-2 me-2" /> Rerouter
-                                                </a>
-                                            </li>
-                                            <li>
-                                                <a className="dropdown-item text-danger" href="#" onClick={(e) => { e.preventDefault(); confirmEmergencyStop(row.id); }}>
-                                                    <i className="ti ti-alert-triangle me-2" /> Arrêt d’urgence
-                                                </a>
-                                            </li>
-                                        </>
-                                    )}
-
-                                    {isCharging && (
-                                        <li>
-                                            <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); schedulePostChargeTask(row.id); }}>
-                                                <i className="ti ti-calendar-time me-2" /> Planifier après charge
-                                            </a>
-                                        </li>
-                                    )}
-
-                                    {isMaint && (
-                                        <>
-                                            <li>
-                                                <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); openMaintenanceScheduler(row); }}>
-                                                    <i className="ti ti-tools me-2" /> Planifier maintenance
-                                                </a>
-                                            </li>
-                                            <li>
-                                                <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); markMaintenanceDone(row.id); }}>
-                                                    <i className="ti ti-circle-check me-2" /> Marquer maintenance effectuée
-                                                </a>
-                                            </li>
-                                        </>
-                                    )}
-
-                                    {isError && (
-                                        <>
-                                            <li>
-                                                <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); runDiagnostics(row.id); }}>
-                                                    <i className="ti ti-stethoscope me-2" /> Diagnostiquer
-                                                </a>
-                                            </li>
-                                            <li>
-                                                <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); restartSubsystems(row.id); }}>
-                                                    <i className="ti ti-rotate-clockwise me-2" /> Redémarrer systèmes
-                                                </a>
-                                            </li>
-                                            <li>
-                                                <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); createIncidentTicket(row); }}>
-                                                    <i className="ti ti-ticket me-2" /> Créer un ticket
-                                                </a>
-                                            </li>
-                                        </>
-                                    )}
-
-                                    <li><hr className="dropdown-divider" /></li>
-
-                                    {/* Firmware / Config */}
-                                    <li>
-                                        <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); openOtaModal(row); }}>
-                                            <i className="ti ti-cloud-upload me-2" /> Mettre à jour firmware (OTA)
-                                        </a>
-                                    </li>
-                                    <li className="dropend">
-                                        <a className="dropdown-item dropdown-toggle" href="#" data-bs-toggle="dropdown" onClick={(e) => e.preventDefault()}>
-                                            <i className="ti ti-settings me-2" /> Configuration
-                                        </a>
-                                        <ul className="dropdown-menu">
-                                            <li>
-                                                <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); exportConfig(row.id); }}>
-                                                    <i className="ti ti-download me-2" /> Exporter la configuration
-                                                </a>
-                                            </li>
-                                            <li>
-                                                <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); importConfig(row.id); }}>
-                                                    <i className="ti ti-upload me-2" /> Importer une configuration
-                                                </a>
-                                            </li>
-                                            <li>
-                                                <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); duplicateRobot(row.id); }}>
-                                                    <i className="ti ti-copy me-2" /> Dupliquer le robot
-                                                </a>
-                                            </li>
-                                            <li>
-                                                <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); manageTags(row); }}>
-                                                    <i className="ti ti-tags me-2" /> Gérer tags / capacités
-                                                </a>
-                                            </li>
-                                        </ul>
-                                    </li>
-
-                                    {/* Telemetry / Logs */}
-                                    <li className="dropend">
-                                        <a className="dropdown-item dropdown-toggle" href="#" data-bs-toggle="dropdown" onClick={(e) => e.preventDefault()}>
-                                            <i className="ti ti-activity me-2" /> Télémétrie & Logs
-                                        </a>
-                                        <ul className="dropdown-menu">
-                                            <li>
-                                                <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); openLiveLogs(row.id); }}>
-                                                    <i className="ti ti-wave-sine me-2" /> Logs temps réel
-                                                </a>
-                                            </li>
-                                            <li>
-                                                <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); downloadLogs(row.id); }}>
-                                                    <i className="ti ti-file-download me-2" /> Télécharger logs
-                                                </a>
-                                            </li>
-                                            <li>
-                                                <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); replayLastMission(row.id); }}>
-                                                    <i className="ti ti-player-record me-2" /> Rejouer mission
-                                                </a>
-                                            </li>
-                                            <li>
-                                                <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); centerOnMap(row.id); }}>
-                                                    <i className="ti ti-map-pin me-2" /> Afficher sur carte
-                                                </a>
-                                            </li>
-                                        </ul>
-                                    </li>
-
-                                    <li><hr className="dropdown-divider" /></li>
-
-                                    {/* Dangerous actions */}
-                                    <li>
-                                        <a className="dropdown-item text-danger" href="#" onClick={(e) => { e.preventDefault(); confirmEmergencyStop(row.id); }}>
-                                            <i className="ti ti-alert-octagon me-2" /> Arrêt d’urgence
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <a className="dropdown-item text-danger" href="#" onClick={(e) => { e.preventDefault(); setSelectedRobot(row); setDeleteModalOpen(true); }}>
-                                            <i className="ti ti-trash me-2" /> Supprimer
-                                        </a>
-                                    </li>
-                                </ul>
-                            </div>
                         </div>
                     );
                 },
@@ -1082,42 +943,7 @@ const Robots: React.FC = () => {
         [dispatch, robots, selectedIds, handleStartMission, handleStopMission, handleCharge]
     );
 
-    // Custom styles for DataTable
-    // const customStyles = {
-    //     headCells: {
-    //         style: {
-    //             backgroundColor: '#f9fafb',
-    //             fontWeight: '600',
-    //             fontSize: '0.75rem',
-    //             textTransform: 'uppercase',
-    //             color: '#6b7280',
-    //             paddingTop: '0.75rem',
-    //             paddingBottom: '0.75rem',
-    //             paddingLeft: '1.5rem',
-    //             paddingRight: '1.5rem',
-    //         },
-    //     },
-    //     cells: {
-    //         style: {
-    //             paddingTop: '1rem',
-    //             paddingBottom: '1rem',
-    //             paddingLeft: '1.5rem',
-    //             paddingRight: '1.5rem',
-    //         },
-    //     },
-    //     rows: {
-    //         style: {
-    //             '&:hover': {
-    //                 backgroundColor: '#f9fafb',
-    //             },
-    //         },
-    //         selectedHighlightStyle: {
-    //             backgroundColor: '#eff6ff',
-    //         },
-    //     },
-    // };
 
-    // Handle row selection
     const handleRowSelected = useMemo(() => ({
         onSelectedRowsChange: ({ selectedRows }: { selectedRows: any[] }) => {
             selectedRows.forEach(row => {
@@ -1194,7 +1020,7 @@ const Robots: React.FC = () => {
 
                         <SearchBox filterText={filterText} onSearch={handleSearchRobots} placeholder="Rechercher un robot..." />
                         {/* DataTable */}
-                        <DataTable
+                        {/* <DataTable
                             columns={columns}
                             data={filteredRobots!}
                             striped={true}
@@ -1203,7 +1029,34 @@ const Robots: React.FC = () => {
                             paginationRowsPerPageOptions={paginationOptions}
                             className="datatable_overflow"
 
+                        /> */}
+                        <DataTable
+                            columns={columns}
+                            data={filteredRobots!}
+                            striped
+                            pagination={isPaginationEnabled}
+                            paginationPerPage={paginationPerPage}
+                            paginationRowsPerPageOptions={paginationOptions}
+                            className="datatable_overflow"
+
+                            // 👇 Active la sélection “native” du DataTable
+                            selectableRows
+                            onSelectedRowsChange={({ selectedRows }) => {
+                                // Met à jour Redux avec les ids sélectionnés
+                                const selectedIdsFromTable = selectedRows.map((r: IRobot) => r.id);
+                                // Synchronise en ajoutant les nouveaux et retirant les anciens
+                                robots.forEach(robot => {
+                                    const shouldBeSelected = selectedIdsFromTable.includes(robot.id);
+                                    const isSelected = selectedIds.includes(robot.id);
+                                    if (shouldBeSelected !== isSelected) {
+                                        dispatch(toggleRobotSelection(robot.id));
+                                    }
+                                });
+                            }}
+                            // Permet au tableau d'afficher les cases cochées selon Redux
+                            selectableRowSelected={(row: IRobot) => selectedIds.includes(row.id)}
                         />
+
                     </div>
                 )}
             </div>
@@ -1233,7 +1086,7 @@ const Robots: React.FC = () => {
 
             <ConfirmModal
                 title="Confirmation"
-                message={`Êtes-vous sûr de vouloir supprimer ce client: ${selectedRobot?.name}`}
+                message={`Êtes-vous sûr de vouloir supprimer ce robot: ${selectedRobot?.name}`}
                 isOpen={isDeleteModalOpen}
                 id="deleteRobotModal"
                 onConfirm={() => handleDeleteRobot(selectedRobot?.id!)}
@@ -1250,3 +1103,172 @@ const Robots: React.FC = () => {
 };
 
 export default Robots;
+
+
+
+
+{/* <div className="dropdown d-inline">
+    <a
+        href="#"
+        className="text-secondary dropdown-toggle"
+        data-bs-toggle="dropdown"
+        onClick={(e) => e.preventDefault()}
+        title="Plus d'actions"
+    >
+        <i className="ti ti-dots-vertical fs-5" />
+    </a>
+    <ul className="dropdown-menu dropdown-menu-end">
+        {isIdle && (
+            <>
+                <li>
+                    <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); openMissionPlanner(row); }}>
+                        <i className="ti ti-route me-2" /> Planifier une mission…
+                    </a>
+                </li>
+                <li>
+                    <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); openGeofenceEditor(row); }}>
+                        <i className="ti ti-fence me-2" /> Gérer géo‑clôtures
+                    </a>
+                </li>
+                <li>
+                    <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); simulateRoute(row.id); }}>
+                        <i className="ti ti-map me-2" /> Simuler l’itinéraire
+                    </a>
+                </li>
+            </>
+        )}
+
+        {isOnMission && (
+            <>
+                <li>
+                    <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); rerouteMission(row.id); }}>
+                        <i className="ti ti-arrows-exchange-2 me-2" /> Rerouter
+                    </a>
+                </li>
+                <li>
+                    <a className="dropdown-item text-danger" href="#" onClick={(e) => { e.preventDefault(); confirmEmergencyStop(row.id); }}>
+                        <i className="ti ti-alert-triangle me-2" /> Arrêt d’urgence
+                    </a>
+                </li>
+            </>
+        )}
+
+        {isCharging && (
+            <li>
+                <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); schedulePostChargeTask(row.id); }}>
+                    <i className="ti ti-calendar-time me-2" /> Planifier après charge
+                </a>
+            </li>
+        )}
+
+        {isMaint && (
+            <>
+                <li>
+                    <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); openMaintenanceScheduler(row); }}>
+                        <i className="ti ti-tools me-2" /> Planifier maintenance
+                    </a>
+                </li>
+                <li>
+                    <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); markMaintenanceDone(row.id); }}>
+                        <i className="ti ti-circle-check me-2" /> Marquer maintenance effectuée
+                    </a>
+                </li>
+            </>
+        )}
+
+        {isError && (
+            <>
+                <li>
+                    <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); runDiagnostics(row.id); }}>
+                        <i className="ti ti-stethoscope me-2" /> Diagnostiquer
+                    </a>
+                </li>
+                <li>
+                    <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); restartSubsystems(row.id); }}>
+                        <i className="ti ti-rotate-clockwise me-2" /> Redémarrer systèmes
+                    </a>
+                </li>
+                <li>
+                    <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); createIncidentTicket(row); }}>
+                        <i className="ti ti-ticket me-2" /> Créer un ticket
+                    </a>
+                </li>
+            </>
+        )}
+
+        <li><hr className="dropdown-divider" /></li>
+
+        <li>
+            <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); openOtaModal(row); }}>
+                <i className="ti ti-cloud-upload me-2" /> Mettre à jour firmware (OTA)
+            </a>
+        </li>
+        <li className="dropend">
+            <a className="dropdown-item dropdown-toggle" href="#" data-bs-toggle="dropdown" onClick={(e) => e.preventDefault()}>
+                <i className="ti ti-settings me-2" /> Configuration
+            </a>
+            <ul className="dropdown-menu">
+                <li>
+                    <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); exportConfig(row.id); }}>
+                        <i className="ti ti-download me-2" /> Exporter la configuration
+                    </a>
+                </li>
+                <li>
+                    <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); importConfig(row.id); }}>
+                        <i className="ti ti-upload me-2" /> Importer une configuration
+                    </a>
+                </li>
+                <li>
+                    <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); duplicateRobot(row.id); }}>
+                        <i className="ti ti-copy me-2" /> Dupliquer le robot
+                    </a>
+                </li>
+                <li>
+                    <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); manageTags(row); }}>
+                        <i className="ti ti-tags me-2" /> Gérer tags / capacités
+                    </a>
+                </li>
+            </ul>
+        </li>
+
+        <li className="dropend">
+            <a className="dropdown-item dropdown-toggle" href="#" data-bs-toggle="dropdown" onClick={(e) => e.preventDefault()}>
+                <i className="ti ti-activity me-2" /> Télémétrie & Logs
+            </a>
+            <ul className="dropdown-menu">
+                <li>
+                    <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); openLiveLogs(row.id); }}>
+                        <i className="ti ti-wave-sine me-2" /> Logs temps réel
+                    </a>
+                </li>
+                <li>
+                    <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); downloadLogs(row.id); }}>
+                        <i className="ti ti-file-download me-2" /> Télécharger logs
+                    </a>
+                </li>
+                <li>
+                    <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); replayLastMission(row.id); }}>
+                        <i className="ti ti-player-record me-2" /> Rejouer mission
+                    </a>
+                </li>
+                <li>
+                    <a className="dropdown-item" href="#" onClick={(e) => { e.preventDefault(); centerOnMap(row.id); }}>
+                        <i className="ti ti-map-pin me-2" /> Afficher sur carte
+                    </a>
+                </li>
+            </ul>
+        </li>
+
+        <li><hr className="dropdown-divider" /></li>
+        <li>
+            <a className="dropdown-item text-danger" href="#" onClick={(e) => { e.preventDefault(); confirmEmergencyStop(row.id); }}>
+                <i className="ti ti-alert-octagon me-2" /> Arrêt d’urgence
+            </a>
+        </li>
+        <li>
+            <a className="dropdown-item text-danger" href="#" onClick={(e) => { e.preventDefault(); setSelectedRobot(row); setDeleteModalOpen(true); }}>
+                <i className="ti ti-trash me-2" /> Supprimer
+            </a>
+        </li>
+    </ul>
+</div> */}

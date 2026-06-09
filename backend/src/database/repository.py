@@ -310,7 +310,9 @@ class JSONRepository(Generic[T, C, U]):
     def read(self, item_id: str) -> Optional[T]:
         """Lit une entrée par ID."""
         return self.db.get_by_id(item_id)
-    
+    def get_by_id(self, item_id: str) -> Optional[T]:
+        """Compatibilité avec alert routes."""
+        return self.read(item_id)
     def read_all(self, limit: int = 100, skip: int = 0) -> List[T]:
         """Lit toutes les entrées avec pagination."""
         return self.db.get_all(limit=limit, skip=skip)

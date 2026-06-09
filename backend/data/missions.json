@@ -1,1 +1,357 @@
-[]
+[
+  {
+    "id": "d8aa9ac3-107a-4e24-b408-a55d489d7d8e",
+    "created_at": "2026-02-15T17:55:24.028210",
+    "updated_at": "2026-02-15T17:55:24.046035",
+    "is_active": true,
+    "name": "Mission 1",
+    "mission_type": "cleaning",
+    "priority": "medium",
+    "status": "pending",
+    "robot_id": "5822b29a-c486-4a0a-807e-2777ee1a3eed",
+    "scheduled_for": "2026-02-16T00:00:00+00:00",
+    "estimated_duration": 120,
+    "started_at": null,
+    "completed_at": null,
+    "actual_duration": null,
+    "route_coordinates": null,
+    "region_id": "26172193-2a2f-4c71-b1ee-bde8b3dfa950",
+    "town_id": "5320bbc0-9efa-437c-bf94-16d847d3c4eb",
+    "district_id": "6c87c5c4-581c-4a3e-bc29-87d5c35568e7",
+    "mission_data": null
+  },
+  {
+    "id": "258a4d91-e8f2-45fe-bc9d-f1c54ce9d76e",
+    "created_at": "2026-02-19T02:02:16.773298",
+    "updated_at": "2026-02-19T02:02:16.778812",
+    "is_active": true,
+    "name": "Mission 2",
+    "mission_type": "watering",
+    "priority": "urgent",
+    "status": "pending",
+    "robot_id": "b0075532-7bba-4c3b-8815-ac9d1977229c",
+    "scheduled_for": "2026-02-19T00:00:00+00:00",
+    "estimated_duration": 120,
+    "started_at": null,
+    "completed_at": null,
+    "actual_duration": null,
+    "route_coordinates": null,
+    "region_id": "26172193-2a2f-4c71-b1ee-bde8b3dfa950",
+    "town_id": "5320bbc0-9efa-437c-bf94-16d847d3c4eb",
+    "district_id": "6c87c5c4-581c-4a3e-bc29-87d5c35568e7",
+    "mission_data": {
+      "version": 1,
+      "intent": {
+        "task": "watering",
+        "objective": null,
+        "kpis": null,
+        "priority_policy": null
+      },
+      "environment": {
+        "mode": "point",
+        "point": {
+          "lat": 12.7389091,
+          "lng": -8.0684052
+        },
+        "semantic_layers": null,
+        "no_go_zones": null,
+        "start_point": null
+      },
+      "resources": null,
+      "constraints": null,
+      "decision_policy": null,
+      "adaptation": null,
+      "telemetry": null
+    }
+  },
+  {
+    "id": "4cf99ffd-ed28-4bd1-adf7-660a62eb93dc",
+    "created_at": "2026-02-19T02:11:52.728081",
+    "updated_at": "2026-02-19T02:11:52.730169",
+    "is_active": true,
+    "name": "Mission d'arrosage",
+    "mission_type": "watering",
+    "priority": "medium",
+    "status": "pending",
+    "robot_id": "d4e69b19-c4f1-4862-9d2d-09efcab46ce5",
+    "scheduled_for": "2026-02-19T00:00:00+00:00",
+    "estimated_duration": 60,
+    "started_at": null,
+    "completed_at": null,
+    "actual_duration": null,
+    "route_coordinates": null,
+    "region_id": "26172193-2a2f-4c71-b1ee-bde8b3dfa950",
+    "town_id": "5fd46241-302d-4dc1-a2b2-4aff47a2ac84",
+    "district_id": "6a6076f9-6e5a-42b1-b427-c25bdeefa21b",
+    "mission_data": {
+      "version": 1,
+      "intent": {
+        "task": "watering",
+        "objective": null,
+        "kpis": null,
+        "priority_policy": null
+      },
+      "environment": {
+        "mode": "area",
+        "area": [
+          {
+            "lat": 12.649535565605419,
+            "lng": -7.998558158950061
+          },
+          {
+            "lat": 12.649357602342278,
+            "lng": -8.000328416899293
+          },
+          {
+            "lat": 12.650132265049251,
+            "lng": -8.000103111339598
+          },
+          {
+            "lat": 12.649535565605419,
+            "lng": -7.998558158950061
+          }
+        ],
+        "semantic_layers": null,
+        "no_go_zones": null,
+        "start_point": null
+      },
+      "resources": null,
+      "constraints": null,
+      "decision_policy": null,
+      "adaptation": null,
+      "telemetry": null
+    }
+  },
+  {
+    "id": "7f4f553f-291a-4ade-9560-613f65cb0065",
+    "created_at": "2026-02-19T02:57:09.891015",
+    "updated_at": "2026-02-19T02:57:09.891091",
+    "is_active": true,
+    "name": "Sougouni coura Arrosage",
+    "mission_type": "watering",
+    "priority": "urgent",
+    "status": "pending",
+    "robot_id": "b0075532-7bba-4c3b-8815-ac9d1977229c",
+    "scheduled_for": "2026-02-19T00:00:00+00:00",
+    "estimated_duration": 120,
+    "started_at": null,
+    "completed_at": null,
+    "actual_duration": null,
+    "route_coordinates": null,
+    "region_id": "26172193-2a2f-4c71-b1ee-bde8b3dfa950",
+    "town_id": "bb3fabdd-7dda-4975-ac35-b8cf1ec7513f",
+    "district_id": "c3010e7e-e603-4420-af5b-fd19310a6642",
+    "mission_data": {
+      "version": 1,
+      "intent": {
+        "task": "watering",
+        "objective": null,
+        "kpis": null,
+        "priority_policy": null
+      },
+      "environment": {
+        "mode": "area",
+        "area": [
+          {
+            "lat": 12.661271735210406,
+            "lng": -7.9867341322410255
+          },
+          {
+            "lat": 12.660842549221925,
+            "lng": -7.987184743355186
+          },
+          {
+            "lat": 12.66065412587757,
+            "lng": -7.986369351815142
+          },
+          {
+            "lat": 12.661271735210406,
+            "lng": -7.9867341322410255
+          }
+        ],
+        "semantic_layers": null,
+        "no_go_zones": null,
+        "start_point": null
+      },
+      "resources": null,
+      "constraints": null,
+      "decision_policy": null,
+      "adaptation": null,
+      "telemetry": null
+    }
+  },
+  {
+    "id": "1f25578c-b5a1-4720-b4c6-65f21a285c35",
+    "created_at": "2026-02-19T15:23:50.617762",
+    "updated_at": "2026-02-19T15:23:50.618153",
+    "is_active": true,
+    "name": "Mission de nettoyage de Dravela",
+    "mission_type": "cleaning",
+    "priority": "high",
+    "status": "pending",
+    "robot_id": "5822b29a-c486-4a0a-807e-2777ee1a3eed",
+    "scheduled_for": "2026-02-19T00:00:00+00:00",
+    "estimated_duration": 120,
+    "started_at": null,
+    "completed_at": null,
+    "actual_duration": null,
+    "route_coordinates": null,
+    "region_id": "26172193-2a2f-4c71-b1ee-bde8b3dfa950",
+    "town_id": "6d46937a-c64d-4809-87f1-451dc1815b28",
+    "district_id": "ddc4308d-fb69-4008-bb36-0ad38ccab5a0",
+    "mission_data": {
+      "version": 1,
+      "intent": {
+        "task": "cleaning",
+        "objective": null,
+        "kpis": null,
+        "priority_policy": null
+      },
+      "environment": {
+        "mode": "area",
+        "area": [
+          {
+            "lat": 12.646466559516455,
+            "lng": -8.00516440714074
+          },
+          {
+            "lat": 12.64580704005057,
+            "lng": -8.007235072500151
+          },
+          {
+            "lat": 12.645388296647809,
+            "lng": -8.005464814550919
+          },
+          {
+            "lat": 12.646466559516455,
+            "lng": -8.00516440714074
+          }
+        ],
+        "semantic_layers": null,
+        "no_go_zones": null,
+        "start_point": null
+      },
+      "resources": null,
+      "constraints": null,
+      "decision_policy": null,
+      "adaptation": null,
+      "telemetry": null
+    }
+  },
+  {
+    "id": "37c96a69-4287-4c08-a076-869b4ed661c4",
+    "created_at": "2026-02-19T15:40:04.127449",
+    "updated_at": "2026-02-19T15:40:04.127535",
+    "is_active": true,
+    "name": "Mission 3",
+    "mission_type": "watering",
+    "priority": "urgent",
+    "status": "pending",
+    "robot_id": "d4e69b19-c4f1-4862-9d2d-09efcab46ce5",
+    "scheduled_for": "2026-02-20T00:00:00+00:00",
+    "estimated_duration": 120,
+    "started_at": null,
+    "completed_at": null,
+    "actual_duration": null,
+    "route_coordinates": null,
+    "region_id": "26172193-2a2f-4c71-b1ee-bde8b3dfa950",
+    "town_id": "6d46937a-c64d-4809-87f1-451dc1815b28",
+    "district_id": "877fb7a1-75c3-4613-b70b-37df36f13018",
+    "mission_data": {
+      "version": 1,
+      "intent": {
+        "task": "watering",
+        "objective": null,
+        "kpis": null,
+        "priority_policy": null
+      },
+      "environment": {
+        "mode": "area",
+        "area": [
+          {
+            "lat": 12.653280886620038,
+            "lng": -8.018959459030015
+          },
+          {
+            "lat": 12.655877223307911,
+            "lng": -8.019672710256145
+          },
+          {
+            "lat": 12.65571662592862,
+            "lng": -8.025131825409915
+          },
+          {
+            "lat": 12.653280886620038,
+            "lng": -8.018959459030015
+          }
+        ],
+        "semantic_layers": null,
+        "no_go_zones": null,
+        "start_point": null
+      },
+      "resources": null,
+      "constraints": null,
+      "decision_policy": null,
+      "adaptation": null,
+      "telemetry": null
+    }
+  },
+  {
+    "id": "3249bbe4-93bc-495e-81a1-ed771d04e9ed",
+    "created_at": "2026-02-23T11:47:29.102345",
+    "updated_at": "2026-02-23T11:47:29.102887",
+    "is_active": true,
+    "name": "Mission d'arrosage 4",
+    "mission_type": "watering",
+    "priority": "high",
+    "status": "pending",
+    "robot_id": "d4e69b19-c4f1-4862-9d2d-09efcab46ce5",
+    "scheduled_for": "2026-02-23T00:00:00+00:00",
+    "estimated_duration": 90,
+    "started_at": null,
+    "completed_at": null,
+    "actual_duration": null,
+    "route_coordinates": null,
+    "region_id": "26172193-2a2f-4c71-b1ee-bde8b3dfa950",
+    "town_id": "e7beff49-6e55-4c10-aede-c6b79bf521ec",
+    "district_id": "1ae62abd-5f32-4e52-863b-b19129b55d8b",
+    "mission_data": {
+      "version": 1,
+      "intent": {
+        "task": "watering",
+        "objective": null,
+        "kpis": null,
+        "priority_policy": null
+      },
+      "environment": {
+        "mode": "area",
+        "area": [
+          {
+            "lat": 12.637941007790829,
+            "lng": -8.043052443354327
+          },
+          {
+            "lat": 12.638213199015567,
+            "lng": -8.043728360026705
+          },
+          {
+            "lat": 12.637511782578002,
+            "lng": -8.044854887812505
+          },
+          {
+            "lat": 12.637941007790829,
+            "lng": -8.043052443354327
+          }
+        ],
+        "semantic_layers": null,
+        "no_go_zones": null,
+        "start_point": null
+      },
+      "resources": null,
+      "constraints": null,
+      "decision_policy": null,
+      "adaptation": null,
+      "telemetry": null
+    }
+  }
+]
